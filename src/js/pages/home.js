@@ -231,36 +231,133 @@ function wireParallax(view) {
  * step. Perfect radial symmetry is what makes a background look machine-made.
  * ---------------------------------------------------------------------- */
 
-/** The six essences that flow in, each with its own path and tint. */
-const ESSENCES = [
-  { d: "M -40 120 C 110 96, 196 150, 252 214", c: "citrus", dur: 7.3, delay: 0 },
-  { d: "M 580 92 C 430 86, 352 158, 296 216", c: "floral", dur: 8.9, delay: 1.4 },
-  { d: "M -30 330 C 90 318, 184 282, 250 232", c: "woody", dur: 9.7, delay: 2.9 },
-  { d: "M 570 322 C 452 330, 356 286, 298 234", c: "spicy", dur: 8.1, delay: 0.8 },
-  { d: "M 120 520 C 158 430, 212 320, 256 238", c: "aquatic", dur: 11.3, delay: 4.1 },
-  { d: "M 430 508 C 396 424, 332 324, 294 240", c: "amber", dur: 10.1, delay: 2.2 },
+/**
+ * The six raw materials standing around the flacon, each drawn as itself —
+ * a rose, a citrus slice, a cedar shaving, a star anise, a drop of water and
+ * a piece of amber. Every one sends its essence down a curve into the neck.
+ *   art    which drawing in <defs> to place
+ *   x, y   where it sits, in scene coordinates
+ *   fam    its scent family, which colours both the drawing and its essence
+ *   bob    how long it takes to breathe once (all different, so they never sync)
+ *   d      the path its essence travels into the bottle
+ */
+const INGREDIENTS = [
+  { art: "Rose",   fam: "floral",  x: 78,  y: 118, s: 1.4, bob: 6.1, dur: 7.3,  delay: 0,
+    d: "M 106 136 C 154 156, 206 174, 248 198" },
+  { art: "Citrus", fam: "citrus",  x: 454, y: 98,  s: 1.34,  bob: 7.4, dur: 8.9,  delay: 1.4,
+    d: "M 436 120 C 386 144, 326 170, 294 198" },
+  { art: "Cedar",  fam: "woody",   x: 54,  y: 292, s: 1.34,  bob: 8.3, dur: 9.7,  delay: 2.9,
+    d: "M 86 282 C 132 260, 198 230, 246 204" },
+  { art: "Anise",  fam: "spicy",   x: 478, y: 274, s: 1.28, bob: 6.8, dur: 8.1,  delay: 0.8,
+    d: "M 458 266 C 408 248, 338 224, 294 204" },
+  { art: "Water",  fam: "aquatic", x: 92,  y: 432, s: 1.34,  bob: 5.6, dur: 11.3, delay: 4.1,
+    d: "M 114 412 C 150 356, 206 272, 244 212" },
+  { art: "Amber",  fam: "amber",   x: 456, y: 414, s: 1.34,  bob: 7.9, dur: 10.1, delay: 2.2,
+    d: "M 436 396 C 400 344, 332 272, 296 212" },
 ];
 
-function heroScene() {
-  const trails = ESSENCES.map(
-    (e, i) => `<path class="lx-trail lx-t-${e.c}" id="lxP${i}" d="${e.d}"/>`
+/** Line-art for each raw material, drawn once in <defs> and placed with <use>.
+ *  Everything uses currentColor so the family class on the <use> tints it. */
+function ingredientArt() {
+  const anisePetals = Array.from({ length: 8 }, (_, i) =>
+    `<ellipse cx="0" cy="-11.5" rx="4.4" ry="7.6" transform="rotate(${i * 45})"/>`
   ).join("");
 
-  // SMIL keeps the droplets in the SVG's own coordinate space, so they stay
-  // glued to their curve at every screen size without any JS.
-  const drops = ESSENCES.map(
-    (e, i) => `
-      <circle class="lx-drop lx-d-${e.c}" r="5">
-        <animateMotion dur="${e.dur}s" begin="-${e.delay}s" repeatCount="indefinite"
-                       keyPoints="0;1" keyTimes="0;1" calcMode="spline"
-                       keySplines="0.42 0 0.35 1">
+  return `
+  <!-- A rose seen from above. The first attempt was a bare spiral and read as
+       a snail; a lobed bloom outline with petal separations is what makes it
+       legible at this size. -->
+  <g id="lxRose" fill="none" stroke="currentColor" stroke-width="1.7"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -3 20 C -4 27, -9 31, -16 32" stroke-opacity=".75"/>
+    <path d="M -7 26 C -13 24, -19 26, -21 31 C -14 34, -9 31, -7 26 Z"
+          fill="currentColor" fill-opacity=".22"/>
+    <path d="M 0 -18 C 9 -21, 18 -14, 17 -5 C 24 -1, 23 9, 15 14
+             C 14 22, 4 25, -3 20 C -11 24, -19 18, -18 9
+             C -25 4, -23 -7, -15 -11 C -15 -19, -7 -22, 0 -18 Z"
+          fill="currentColor" fill-opacity=".13"/>
+    <path d="M -1 -9 C 5 -11, 11 -7, 10 0 C 9 7, 2 10, -3 7
+             C -9 3, -8 -6, -1 -9 Z" stroke-opacity=".85"/>
+    <path d="M 2 -4 C 6 -5, 8 -1, 6 2 C 4 5, 0 4, -1 2" stroke-opacity=".65"
+          stroke-width="1.3"/>
+    <path d="M 0 -18 L -1 -9 M 17 -5 L 10 0 M 15 14 L 5 7
+             M -3 20 L -3 7 M -18 9 L -8 4 M -15 -11 L -6 -7"
+          stroke-opacity=".3" stroke-width="1.1"/>
+  </g>
+
+  <g id="lxCitrus" fill="none" stroke="currentColor" stroke-width="1.6">
+    <circle r="17"/>
+    <circle r="12.4" stroke-opacity=".55"/>
+    <g stroke-opacity=".7" stroke-width="1.2">
+      <path d="M 0 0 V -12.4"/><path d="M 0 0 L 10.7 -6.2"/><path d="M 0 0 L 10.7 6.2"/>
+      <path d="M 0 0 V 12.4"/><path d="M 0 0 L -10.7 6.2"/><path d="M 0 0 L -10.7 -6.2"/>
+    </g>
+  </g>
+
+  <g id="lxCedar" fill="none" stroke="currentColor" stroke-width="1.6"
+     stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -20 -9 L 13 -15 C 18 -16, 22 -13, 21 -8 L 17 9
+             C 16 14, 12 17, 7 16 L -19 11 C -23 10, -25 6, -24 2 Z"
+          fill="currentColor" fill-opacity=".12"/>
+    <path d="M -16 -5 C -4 -7, 8 -9, 18 -9" stroke-opacity=".5" stroke-width="1.1"/>
+    <path d="M -18 1 C -6 -1, 7 -3, 19 -3" stroke-opacity=".5" stroke-width="1.1"/>
+    <path d="M -17 7 C -5 5, 6 3, 16 3" stroke-opacity=".5" stroke-width="1.1"/>
+  </g>
+
+  <g id="lxAnise" fill="none" stroke="currentColor" stroke-width="1.4">
+    <g fill="currentColor" fill-opacity=".1">${anisePetals}</g>
+    <circle r="3.6" fill="currentColor" fill-opacity=".35" stroke="none"/>
+  </g>
+
+  <g id="lxWater" fill="none" stroke="currentColor" stroke-width="1.7"
+     stroke-linecap="round">
+    <path d="M 0 -17 C 7 -6, 13 1, 13 7 C 13 14, 7 19, 0 19
+             C -7 19, -13 14, -13 7 C -13 1, -7 -6, 0 -17 Z"
+          fill="currentColor" fill-opacity=".12"/>
+    <path d="M -5 7 C -5 11, -2 14, 1 14" stroke-opacity=".55" stroke-width="1.2"/>
+    <path d="M -21 25 C -13 22, 13 22, 21 25" stroke-opacity=".35" stroke-width="1.2"/>
+  </g>
+
+  <g id="lxAmber" fill="none" stroke="currentColor" stroke-width="1.6"
+     stroke-linejoin="round">
+    <path d="M -14 -6 L -4 -17 L 10 -14 L 16 -1 L 9 13 L -6 16 L -15 6 Z"
+          fill="currentColor" fill-opacity=".18"/>
+    <path d="M -4 -17 L -1 -2 L 16 -1 M -1 -2 L -6 16 M -1 -2 L -14 -6"
+          stroke-opacity=".45" stroke-width="1.1"/>
+  </g>`;
+}
+
+function heroScene() {
+  const streams = INGREDIENTS.map(
+    (g, i) => `<path class="lx-stream lx-t-${g.fam}" id="lxP${i}" d="${g.d}"/>`
+  ).join("");
+
+  const pieces = INGREDIENTS.map(
+    (g) => `<use class="lx-ing lx-t-${g.fam}" href="#lx${g.art}"
+                 transform="translate(${g.x} ${g.y}) scale(${g.s})"
+                 style="--bob:${g.bob}s"/>`
+  ).join("");
+
+  // SMIL keeps the essence droplets in the SVG's own coordinate space, so they
+  // stay glued to their curve at every screen size without any JS. Two per
+  // stream, half a cycle apart, so each ingredient reads as "still flowing".
+  const drops = INGREDIENTS.flatMap((g, i) =>
+    [0, g.dur / 2].map(
+      (off) => `
+      <circle class="lx-drop lx-d-${g.fam}" r="4.5">
+        <animateMotion dur="${g.dur}s" begin="-${(g.delay + off).toFixed(2)}s"
+                       repeatCount="indefinite" calcMode="spline"
+                       keyPoints="0;1" keyTimes="0;1" keySplines="0.42 0 0.35 1">
           <mpath href="#lxP${i}"/>
         </animateMotion>
-        <animate attributeName="r" dur="${e.dur}s" begin="-${e.delay}s"
-                 repeatCount="indefinite" values="2;5.5;4.5;0" keyTimes="0;0.2;0.78;1"/>
-        <animate attributeName="opacity" dur="${e.dur}s" begin="-${e.delay}s"
-                 repeatCount="indefinite" values="0;1;0.9;0" keyTimes="0;0.16;0.74;1"/>
+        <animate attributeName="r" dur="${g.dur}s"
+                 begin="-${(g.delay + off).toFixed(2)}s" repeatCount="indefinite"
+                 values="1.5;5;4;0" keyTimes="0;0.2;0.78;1"/>
+        <animate attributeName="opacity" dur="${g.dur}s"
+                 begin="-${(g.delay + off).toFixed(2)}s" repeatCount="indefinite"
+                 values="0;1;0.9;0" keyTimes="0;0.16;0.74;1"/>
       </circle>`
+    )
   ).join("");
 
   // The scent lifting off the flacon. It starts just above the cap and is
@@ -325,15 +422,18 @@ function heroScene() {
           <filter id="lxHaze" x="-90%" y="-90%" width="280%" height="280%">
             <feGaussianBlur stdDeviation="9"/>
           </filter>
+          ${ingredientArt()}
         </defs>
 
         <!-- ambient bloom, off-centre to the upper left (the key light) -->
         <ellipse cx="236" cy="330" rx="230" ry="210" fill="url(#lxBloom)"/>
 
-        <!-- the essences, behind the glass. No blur filter on the trails —
-             blurring a 1px stroke in a 540-unit viewBox turns it into a neon
-             tube once the SVG is scaled up. Hairlines read as drawn ink. -->
-        <g class="lx-trails">${trails}</g>
+        <!-- the raw materials and the essence they send into the flacon.
+             No blur filter on the streams — blurring a 1px stroke in a
+             540-unit viewBox turns it into a neon tube once the SVG is scaled
+             up. Hairlines read as drawn ink. -->
+        <g class="lx-streams">${streams}</g>
+        <g class="lx-ingredients">${pieces}</g>
         <g class="lx-drops">${drops}</g>
 
         <!-- light pooling under the flacon, so it stands on something -->

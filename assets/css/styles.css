@@ -755,19 +755,32 @@ html[lang="en"] body { font-family: "Poppins", "Vazirmatn", system-ui, -apple-sy
 }
 .lx-scene { width: 100%; height: 100%; overflow: visible; }
 
-/* --- the incoming essences --- */
-.lx-trail {
-  fill: none; stroke-width: 1; stroke-linecap: round; stroke-opacity: .13;
+/* --- the raw materials and their essence --- */
+.lx-stream {
+  fill: none; stroke-width: 1; stroke-linecap: round; stroke-opacity: .14;
   stroke-dasharray: 2 7;
+}
+.lx-ing {
+  opacity: .72;
+  filter: drop-shadow(0 0 9px currentColor);
+  transform-box: fill-box; transform-origin: 50% 50%;
+  animation: lxbob var(--bob, 7s) ease-in-out infinite;
+}
+/* each one breathes on its own clock, so the still life never pulses in unison */
+@keyframes lxbob {
+  0%, 100% { translate: 0 0;     opacity: .62; }
+  50%      { translate: 0 -7px;  opacity: .95; }
 }
 .lx-drops circle { filter: drop-shadow(0 0 6px currentColor); }
 /* trails are stroked only — never give these a fill, the path would flood */
-.lx-t-citrus  { stroke: #f0c35e; }
-.lx-t-floral  { stroke: #e39ab0; }
-.lx-t-woody   { stroke: #bd8750; }
-.lx-t-spicy   { stroke: #d87f4e; }
-.lx-t-aquatic { stroke: #79bcc7; }
-.lx-t-amber   { stroke: #d9ad6a; }
+/* `color` as well as `stroke`: the same class tints the ingredient drawing,
+   whose own paths are all currentColor so one value drives the whole piece */
+.lx-t-citrus  { stroke: #f0c35e; color: #f0c35e; }
+.lx-t-floral  { stroke: #e39ab0; color: #e39ab0; }
+.lx-t-woody   { stroke: #bd8750; color: #c08d55; }
+.lx-t-spicy   { stroke: #d87f4e; color: #d87f4e; }
+.lx-t-aquatic { stroke: #79bcc7; color: #79bcc7; }
+.lx-t-amber   { stroke: #d9ad6a; color: #d9ad6a; }
 /* droplets are filled */
 .lx-d-citrus  { fill: #f5d281; color: #f0c35e; }
 .lx-d-floral  { fill: #efb8c8; color: #e39ab0; }
@@ -840,9 +853,17 @@ html[lang="en"] body { font-family: "Poppins", "Vazirmatn", system-ui, -apple-sy
 <rect width='180' height='180' filter='url(%23n)'/></svg>");
 }
 
+/* On a phone the hero buttons stack, so the copy block grows and the scene
+   starts climbing into it. Smaller still life, more room beneath the text. */
+@media (max-width: 560px) {
+  .lx-hero { padding-block: clamp(2.4rem, 2rem + 4vw, 3.4rem) 26rem; }
+  .lx-hero-aura { width: min(300px, 80vw); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .lx-drops, .lx-plumes { display: none; }
-  .lx-juice, .lx-juice-gloss, .lx-spec { animation: none; }
+  .lx-ing { animation: none; opacity: .8; }
+  .lx-juice, .lx-juice-gloss, .lx-spec, .lx-pool { animation: none; }
   .lx-depth { transition: none; transform: none; }
 }
 
