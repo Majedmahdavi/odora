@@ -611,7 +611,14 @@
     "filterSeason": "Season",
     "filterFamily": "Scent family",
     "filterStrength": "Strength",
-    "any": "Any"
+    "any": "Any",
+    "loading": "Loading the library…",
+    "showMore": "Show more",
+    "scope": {
+      "curated": "Odora picks",
+      "library": "Full library",
+      "both": "Everything"
+    }
   },
   "perfume": {
     "notesTitle": "Main Notes",
@@ -634,7 +641,12 @@
     "giftMessage": "Your message (optional)",
     "giftCopy": "Copy gift link",
     "giftCopied": "Gift link copied!",
-    "wear": "Est. longevity"
+    "wear": "Est. longevity",
+    "year": "Released",
+    "rating": "Community rating",
+    "outOf10": "/10",
+    "votes": "votes",
+    "perfumer": "Perfumer"
   },
   "favorites": {
     "title": "My Favorites",

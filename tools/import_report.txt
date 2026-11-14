@@ -1,0 +1,20 @@
+Odora ROBO library import — report
+========================================
+source rows                 59325
+  dropped: no name/brand    0
+  dropped: gender unknown   53939
+  dropped: not a perfume    644
+  dropped: <3 known notes   1577
+  dropped: no heart/base    0
+  dropped: no profile       0
+  dropped: already curated  21
+  dropped: dupe in source   323
+individual notes rejected   1658 (not in the whitelist)
+----------------------------------------
+IMPORTED                    2821
+  recommendable (picks)     510
+  catalogue-only (rest)     2311
+distinct notes used         530 of 530 in the lexicon
+gender split                Counter({'masculine': 1685, 'feminine': 1136})
+season split                Counter({'all': 1266, 'warm': 800, 'cold': 755})
+strength split              Counter({'medium': 1236, 'strong': 974, 'light': 611})

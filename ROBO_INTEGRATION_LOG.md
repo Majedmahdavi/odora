@@ -229,6 +229,137 @@ content unchanged).
 
 ---
 
+## Stage 3 (delivered) — The catalog expansion, unblocked
+
+Stage 2 parked the import because gender could not be trusted. Stage 3 found a
+source of gender that is **evidence, not inference**, and shipped 2,821 perfumes.
+
+### 3.1 The unblocking idea
+
+A large share of perfumes state their gender **in the product name itself** —
+"pour Homme", "for Her", "Donna", "Mujer", "pour Femme". That is not a guess
+about chemistry; it is the manufacturer's own label, read verbatim.
+
+| filter | rows |
+| --- | ---: |
+| raw catalog (Parfumo via TidyTuesday 2024-12-10) | 59,325 |
+| gender provable from the name | 5,387 |
+| − not a perfume (after-shave, body mist, soap, deodorant…) | −644 |
+| − no usable note pyramid | −1,577 |
+| − already one of Odora's curated 100 | −21 |
+| − duplicate of another row in the source | −323 |
+| **imported** | **2,821** |
+
+### 3.2 A data-quality problem found en route
+
+While building the Persian note vocabulary, 1,384 source rows (2.3 %) turned out
+to carry **fabricated note names** — `flibtix`, `zorplox`, `moplonk`, `blimfark`,
+`vorplaxa`, `snorplax` and others — injected into records of genuine houses
+(Loewe, Azzaro, Bond No. 9, Avon). 125 of them sit in the well-rated tier. The
+dataset also carries deliberate joke/disgust notes from art perfumery
+(`foulness`, `putridity`, `manure`, `sewer`).
+
+A blacklist would never be complete, so the import uses a **whitelist** instead:
+`tools/note_lexicon.json`, 530 hand-written real perfumery ingredients, each with
+its Persian name, English name and family mapping. A note not in that file is
+dropped; a perfume left with fewer than 3 recognised notes is dropped entirely.
+**1,658 individual junk notes were rejected this way.** A fabricated token can
+never reach the site, now or when the source is refreshed.
+
+### 3.3 Persian descriptions — why they are generated, not translated
+
+The brief asked whether the copy could be taken from a site like Fragrantica and
+translated. It is not done, for two reasons: Fragrantica's descriptive text is
+copyrighted editorial writing (translating ~2,800 of them is wholesale copying of
+their content), and the site is behind Cloudflare, so 2,800 fetches would be both
+blocked and slow.
+
+Instead every description is **composed from the record's own facts** — the real
+note pyramid, the derived family profile, the release year, the community rating.
+This is more accurate than a translated marketing blurb, because it names the
+exact ingredients the source lists. Four sentence shapes, selected by a stable
+hash of the id, keep the catalog from reading like one sentence repeated 2,821
+times. Each perfume gets both a Persian and an English description; Persian
+copy uses Persian digits.
+
+> «پرقدرت و ادویه‌ای-چوبی؛ از جوز هندی و نارنگی تا زنبق، دانهٔ تونکا و وانیل.
+> برای فصل سرد. امتیاز ۸.۶ از ۱۰ با ۵۴۶ رأی.»  — Valentino Uomo Intense
+
+### 3.4 Derived fields, and how they were calibrated
+
+`season` and `strength` are not in the source, so they are derived — and the
+first attempt was **wrong**: only 17 of 3,165 perfumes came out "warm" because
+the threshold sat far from where the data actually lives. Both were then
+calibrated against the real distribution:
+
+- **season** — geometric mean of each note's warm/cold evaporation ratio, taken
+  from the same Clausius–Clapeyron anchors as `notePhysics.js` (top 3.33,
+  heart 1.24, base 0.42). Median 1.00, range 0.50–1.80; the quartile cuts
+  (≥1.10 warm, ≤0.90 cold) give 800 warm / 1,266 all-year / 755 cold.
+  A name the house itself marks ("Eau Fraîche", "Intense") overrides the estimate
+  — that is what fixed *Versace Man Eau Fraîche* being filed as a winter scent.
+- **strength** — the stated concentration wins; failing that the name is read
+  ("Extrait", "Cologne"); failing that a density score cut at its own quartiles.
+  Result: 611 light / 1,236 medium / 974 strong.
+- **occasion** — rule-based from the family profile and strength.
+
+### 3.5 Two tiers, as asked
+
+| tier | count | where it appears |
+| --- | ---: | --- |
+| recommendable ("picks", rating ≥ 7.0 from ≥ 50 votes) | 510 | quiz results + گنجینه |
+| catalogue-only | 2,311 | گنجینه only |
+| curated (unchanged) | 100 | everywhere, as before |
+
+### 3.6 App wiring
+
+- `src/js/data/library-picks.json` (555 KB) and `library-rest.json` (2.2 MB) —
+  **nothing is loaded on boot.** Picks are fetched when a results page needs
+  them; the heavy file only when a visitor opens the full library in گنجینه.
+- `src/js/data/library.js` — lazy loader + id registry, fails soft (a failed
+  fetch simply falls back to the curated 100).
+- `src/js/data/noteNames.js` (generated) + `noteLabel.js` — 530 note names in
+  fa/en. Deliberate, documented deviation from the "all text in the locale
+  files" convention: these are ingredient *data*, and 530 × 2 entries would
+  swamp the UI locale files. A hand-tuned `notes.*` key in fa.json/en.json
+  still wins over the lexicon.
+- `pages/catalog.js` — a scope switch (گزیدهٔ اودورا | کتابخانهٔ بزرگ | همه),
+  paging at 48 cards, and ranking by a **Bayesian average** rather than the raw
+  score. That last point mattered: raw sorting put "Luck Limitless for Him"
+  (Avon, ★9.7 from a handful of votes) above everything; with shrinkage toward
+  the dataset mean the first page is Valentino Uomo Intense, YSL Opium pour
+  Homme, D&G By Man, Gucci Envy for Men.
+- `matching/index.js` — the recommendation pool is now the curated 100 plus the
+  510 picks; `similarTo()` draws on whatever is loaded.
+- `pages/perfume.js` — async lookup so a library link opened cold still works,
+  plus real-data chips (year, community rating + vote count, concentration,
+  perfumer).
+- `ui/perfumeCard.js` — ★ rating on cards that have one.
+
+### 3.7 Verified in a real browser
+
+Full click-through on the test fork (localhost:5599), zero console errors:
+- گنجینه → "کتابخانهٔ بزرگ" loads 1,685 masculine perfumes, 48 per page.
+- Detail page of a library perfume renders the generated Persian copy, the
+  Persian note pyramid, the rating chip and the estimated wear time.
+- Quiz → results mixes library picks (**Rasasi Hawas #3, Tabac Man Gravity #5**)
+  in with curated Sauvage / Aventus / Bleu de Chanel.
+- EN toggle: English descriptions, English note names, Latin digits.
+- 215 i18n keys resolve in both locales; fa/en structures identical.
+- All 2,821 records structurally valid (family keys, 0–5 range, a dominant
+  family, valid season/strength/occasion, unique ids).
+
+### 3.8 Known limits
+
+- Only 8.8 % of the source names state a gender, so ~54k perfumes remain out of
+  reach. Still blocked on a real gender column.
+- `library-rest.json` is 2.2 MB uncompressed (~350 KB gzipped by nginx). Fine
+  on the VPS; worth splitting if the library grows much further.
+- Descriptions are factual, not evocative. A later pass could hand-write copy
+  for the top few hundred.
+
+---
+
 ## Next stages (not done — future)
-- Catalog expansion — blocked on a gender data source (see above).
-- Stage 3 (needs human-study data): cross-modal inference, trauma/hormone layer.
+- Gender for the remaining ~54k — needs a source that states it.
+- Cross-modal inference and the trauma/hormone layer — need human-study data.

@@ -1,6 +1,8 @@
 import { t, getLang } from "../i18n/index.js";
 import { getPerfumeById } from "../data/perfumes.js";
 import { DESC_EN } from "../data/perfumesEn.js";
+import { getLibraryById, findLibraryById } from "../data/library.js";
+import { noteName } from "../data/noteLabel.js";
 import { FAMILIES } from "../data/families.js";
 import { bottleIcon, heartIcon, giftIcon } from "../ui/icons.js";
 import { perfumeCard, wireFavButtons } from "../ui/perfumeCard.js";
@@ -24,21 +26,46 @@ function wearChip(pf) {
 }
 
 /**
+ * Facts the imported library carries and the curated 100 do not: release
+ * year, community rating, the perfumer, the concentration. All read straight
+ * from the source record — nothing here is estimated.
+ */
+function sourceChips(pf) {
+  if (pf.src !== "robo") return "";
+  const out = [];
+  if (pf.year) out.push(`<span class="meta-chip"><b>${t("perfume.year")}:</b> ${toFaDigits(pf.year)}</span>`);
+  if (pf.rating)
+    out.push(`<span class="meta-chip is-rating"><b>${t("perfume.rating")}:</b> ${toFaDigits(pf.rating)}${t("perfume.outOf10")}
+      <small>(${toFaDigits(pf.votes)} ${t("perfume.votes")})</small></span>`);
+  if (pf.conc) out.push(`<span class="meta-chip latin">${pf.conc}</span>`);
+  if (pf.perfumer) out.push(`<span class="meta-chip"><b>${t("perfume.perfumer")}:</b> <span class="latin">${pf.perfumer}</span></span>`);
+  return out.join("");
+}
+
+/**
  * جزئیات عطر (Step 7)
  * Larger art, description, the scent profile (7-family chart = "main notes"),
  * meta (season/occasion/strength) and a placeholder "buy" button for a later
  * phase. Everything is read from the perfume DB by :id.
  */
-export function renderPerfume(view, params) {
-  const pf = getPerfumeById(params.id);
-  if (!pf) return navigate("/catalog");
+export async function renderPerfume(view, params) {
+  // curated first, then whatever of the library is already in memory, and
+  // only then go to the network (a shared link opened cold lands here)
+  let pf = getPerfumeById(params.id) || getLibraryById(params.id);
+  if (!pf) {
+    view.innerHTML = `<section class="container perfume-detail">
+      <p class="pd-loading">${t("catalog.loading")}</p></section>`;
+    pf = await findLibraryById(params.id);
+    if (!pf) return navigate("/catalog");
+  }
 
   applyTheme(pf.gender); // the detail page reflects the perfume's own section
 
   const occasion = pf.occasion
     .map((o) => t(`quiz.questions.occasion.options.${o}`))
     .join(getLang() === "fa" ? "، " : ", ");
-  const desc = getLang() === "fa" ? pf.desc : DESC_EN[pf.id] ?? pf.desc;
+  // library records carry their own English copy; curated ones use DESC_EN
+  const desc = getLang() === "fa" ? pf.desc : pf.descEn ?? DESC_EN[pf.id] ?? pf.desc;
   const season = t(`quiz.questions.season.options.${pf.season}`);
   const strength = t(`quiz.questions.strength.options.${pf.strength}`);
 
@@ -59,7 +86,7 @@ export function renderPerfume(view, params) {
       <div class="tier-row">
         <span class="tier-label">${t(key)}</span>
         <span class="tier-chips">
-          ${pf.notes[tier].map((n) => `<span class="note-chip">${t(`notes.${n}`, n)}</span>`).join("")}
+          ${pf.notes[tier].map((n) => `<span class="note-chip">${noteName(n)}</span>`).join("")}
         </span>
       </div>`
     )
@@ -82,6 +109,7 @@ export function renderPerfume(view, params) {
             <span class="meta-chip"><b>${t("perfume.occasion")}:</b> ${occasion}</span>
             <span class="meta-chip"><b>${t("perfume.strength")}:</b> ${strength}</span>
             ${wearChip(pf)}
+            ${sourceChips(pf)}
           </div>
 
           <div class="pd-actions">

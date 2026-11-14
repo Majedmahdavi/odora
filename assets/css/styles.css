@@ -981,3 +981,50 @@ html[lang="en"] body { font-family: "Poppins", "Vazirmatn", system-ui, -apple-sy
 .weather-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; justify-content: center; margin: 0.4rem 0 1.4rem; }
 .weather-label { color: var(--text-muted); font-size: 0.9rem; }
 .weather-status { font-size: 0.85rem; }
+
+/* ------------------------------------------------------------------
+   ROBO Stage 3 — the big library
+   Scope tabs in گنجینه, the "show more" pager, card ratings and the
+   source chips on the detail page.
+   ------------------------------------------------------------------ */
+.catalog-scope {
+  display: flex;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  padding: 0.28rem;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 999px;
+  width: fit-content;
+  max-width: 100%;
+}
+.scope-tab {
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.9rem;
+  padding: 0.42rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color .2s, background-color .2s;
+}
+.scope-tab:hover { color: var(--text); }
+.scope-tab.is-active {
+  background: var(--grad-primary);
+  color: var(--on-primary);
+  font-weight: 600;
+}
+
+.catalog-more { display: flex; justify-content: center; margin: 1.4rem 0 0.4rem; }
+.pd-loading { text-align: center; color: var(--text-muted); padding: 2.2rem 0; }
+
+.card-rating {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--primary);
+  white-space: nowrap;
+}
+.meta-chip.is-rating small { color: var(--text-faint); font-size: 0.72rem; }
