@@ -23,6 +23,8 @@ const defaultState = {
   weatherCoords: null, // { lat, lon } used for background refresh
   weatherAt: null, // timestamp of the last fetch (TTL freshness)
   avoidAllergens: [], // EU Annex III allergen ids the visitor wants kept out
+  feedbackQueue: [], // recommendation ratings waiting to reach the server (DS-F2)
+  feedbackGiven: {}, // perfumeId → "up" | "down", so the UI can show its state
 };
 
 function load() {
