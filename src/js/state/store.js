@@ -22,6 +22,7 @@ const defaultState = {
   weatherSource: null, // "city" | "geo" — how the location was set (Stage 1.6)
   weatherCoords: null, // { lat, lon } used for background refresh
   weatherAt: null, // timestamp of the last fetch (TTL freshness)
+  avoidAllergens: [], // EU Annex III allergen ids the visitor wants kept out
 };
 
 function load() {

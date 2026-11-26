@@ -4,6 +4,8 @@ import { scentMatrixMatcher } from "./scentMatrixMatcher.js";
 import { aiMatcher } from "./aiMatcher.js";
 import { PERFUMES } from "../data/perfumes.js";
 import { loadPicks, loadedLibrary } from "../data/library.js";
+import { loadAllergenMap, isSafeFor } from "../data/allergens.js";
+import { getState } from "../state/store.js";
 
 /**
  * Matching facade (strategy pattern).
@@ -35,7 +37,24 @@ export async function recommend(state, { limit = 5, perfumes = null, tempC = nul
   // The curated 100 plus the library perfumes that earned a place in the
   // recommendation pool (rating ≥ 7.0 / ≥ 50 votes). If the library cannot
   // be fetched we simply recommend from the curated set, as before.
-  const pool = perfumes ?? PERFUMES.concat(await loadPicks());
+  let pool = perfumes ?? PERFUMES.concat(await loadPicks());
+
+  // An allergen the visitor told us to avoid is a hard exclusion, not a
+  // ranking penalty: a perfume that would make someone react should never be
+  // offered, however well it scores. This mirrors ROBO's `GeneticConstraint`,
+  // which treats safety as a constraint on the feasible set rather than a
+  // term in the objective. If the map cannot load, nothing is excluded.
+  const avoid = getState().avoidAllergens ?? [];
+  let excludedByAllergen = 0;
+  if (avoid.length) {
+    await loadAllergenMap();
+    const safe = pool.filter((p) => isSafeFor(p, avoid));
+    excludedByAllergen = pool.length - safe.length;
+    // never hand back an empty result set — a too-strict filter should degrade
+    // to "we could not honour this", which the caller can see in the trace
+    if (safe.length) pool = safe;
+  }
+
   const matcher = MATCHERS[activeId];
   const results = await matcher.match(profile, pool);
   return {
@@ -43,6 +62,7 @@ export async function recommend(state, { limit = 5, perfumes = null, tempC = nul
     matcherId: matcher.id,
     top: results.slice(0, limit),
     all: results,
+    excludedByAllergen, // 0 unless an allergen filter actually removed something
   };
 }
 

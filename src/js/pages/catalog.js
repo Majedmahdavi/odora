@@ -2,7 +2,11 @@ import { t } from "../i18n/index.js";
 import { PERFUMES } from "../data/perfumes.js";
 import { FAMILIES } from "../data/families.js";
 import { loadLibrary } from "../data/library.js";
-import { getState } from "../state/store.js";
+import {
+  loadAllergenMap, allergenName, allergenUi,
+  allergensPresentIn, isSafeFor,
+} from "../data/allergens.js";
+import { getState, setState } from "../state/store.js";
 import { perfumeCard, wireFavButtons } from "../ui/perfumeCard.js";
 import { toFaDigits } from "../utils/format.js";
 
@@ -38,6 +42,7 @@ export function renderCatalog(view) {
     shown: PAGE_SIZE,
     library: null, // filled in on first "library"/"both" switch
     loading: false,
+    avoid: [...(getState().avoidAllergens ?? [])], // remembered between visits
   };
 
   view.innerHTML = `
@@ -80,6 +85,17 @@ export function renderCatalog(view) {
         </select>
       </div>
 
+      <details class="allergen-box" id="allergenBox">
+        <summary>
+          <span>${allergenUi("title")}</span>
+          <span class="allergen-count" id="allergenCount"></span>
+        </summary>
+        <p class="allergen-hint">${allergenUi("hint")}</p>
+        <div class="allergen-grid" id="allergenGrid"></div>
+        <p class="allergen-caveat">${allergenUi("caveat")}</p>
+      </details>
+
+      <p class="allergen-excluded" id="allergenExcluded" hidden></p>
       <div class="perfume-grid" id="perfumeGrid"></div>
       <p class="no-results" id="noResults" hidden>${t("catalog.noResults")}</p>
       <div class="catalog-more">
@@ -94,6 +110,9 @@ export function renderCatalog(view) {
   const tabs = view.querySelector("#catalogTabs");
   const scopeTabs = view.querySelector("#catalogScope");
   const moreBtn = view.querySelector("#moreBtn");
+  const allergenGrid = view.querySelector("#allergenGrid");
+  const allergenCount = view.querySelector("#allergenCount");
+  const excludedNote = view.querySelector("#allergenExcluded");
 
   /** The collection the scope tabs select, before any filtering. */
   function source() {
@@ -122,6 +141,42 @@ export function renderCatalog(view) {
     return list;
   }
 
+  /** Perfumes dropped purely by the allergen choice, so the count is honest
+   *  about what the filter did rather than silently shrinking the grid. */
+  function applyAllergens(list) {
+    if (!state.avoid.length) return { kept: list, dropped: 0 };
+    const kept = list.filter((p) => isSafeFor(p, state.avoid));
+    return { kept, dropped: list.length - kept.length };
+  }
+
+  /** Offer only the allergens that actually occur in what is loaded, each
+   *  with its perfume count — limonene sits in ~97% of the catalogue, and a
+   *  filter that silently leaves 74 results would just look broken. */
+  function paintAllergens() {
+    const pool = source();
+    const present = allergensPresentIn(pool);
+    if (!present.length) {
+      view.querySelector("#allergenBox").hidden = true;
+      return;
+    }
+    view.querySelector("#allergenBox").hidden = false;
+    allergenGrid.innerHTML = present
+      .map(([id, n]) => {
+        const on = state.avoid.includes(id);
+        const share = n / pool.length;
+        return `<label class="allergen-item ${on ? "is-on" : ""}">
+          <input type="checkbox" data-allergen="${id}" ${on ? "checked" : ""} />
+          <span class="allergen-name">${allergenName(id)}</span>
+          <span class="allergen-n">${toFaDigits(n)}</span>
+          ${share > 0.9 ? `<span class="allergen-warn" title="${allergenUi("few")}">!</span>` : ""}
+        </label>`;
+      })
+      .join("");
+    allergenCount.textContent = state.avoid.length
+      ? toFaDigits(state.avoid.length)
+      : "";
+  }
+
   function paint() {
     if (state.loading) {
       grid.innerHTML = `<p class="pd-loading">${t("catalog.loading")}</p>`;
@@ -130,7 +185,10 @@ export function renderCatalog(view) {
       count.textContent = "";
       return;
     }
-    const list = filtered();
+    const { kept: list, dropped } = applyAllergens(filtered());
+    excludedNote.hidden = dropped === 0;
+    if (dropped)
+      excludedNote.textContent = allergenUi("hidden").replace("{n}", toFaDigits(dropped));
     // Best first inside the library — but by a confidence-weighted score, not
     // the raw rating: a 9.7 from three voters is not better than a 7.8 from
     // twelve hundred. Standard Bayesian average, pulled toward the dataset
@@ -161,6 +219,7 @@ export function renderCatalog(view) {
       state.library = await loadLibrary();
       state.loading = false;
     }
+    paintAllergens(); // the offered allergens follow the visible collection
     paint();
   }
 
@@ -171,6 +230,20 @@ export function renderCatalog(view) {
 
   moreBtn.addEventListener("click", () => {
     state.shown += PAGE_SIZE;
+    paint();
+  });
+
+  allergenGrid.addEventListener("change", (e) => {
+    const box = e.target.closest("[data-allergen]");
+    if (!box) return;
+    const id = box.dataset.allergen;
+    state.avoid = box.checked
+      ? [...state.avoid, id]
+      : state.avoid.filter((x) => x !== id);
+    setState({ avoidAllergens: state.avoid }); // remembered across pages
+    state.shown = PAGE_SIZE;
+    box.closest(".allergen-item")?.classList.toggle("is-on", box.checked);
+    allergenCount.textContent = state.avoid.length ? toFaDigits(state.avoid.length) : "";
     paint();
   });
 
@@ -204,6 +277,13 @@ export function renderCatalog(view) {
 
   wireFavButtons(grid);
   paint();
+
+  // The allergen table is small and the page is useful without it, so it is
+  // fetched after the first paint and the filter simply appears when ready.
+  loadAllergenMap().then(() => {
+    paintAllergens();
+    if (state.avoid.length) paint(); // a remembered choice must apply at once
+  });
 }
 
 function tabLabel(f) {
