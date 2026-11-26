@@ -123,13 +123,42 @@ export function allergenName(id) {
   return getLang() === "fa" ? row[0] : row[1];
 }
 
-/** Allergen ids a perfume is likely to carry, from its own note pyramid. */
+/** Longest map key that sits inside a slug as a whole word, or null. */
+const derived = new Map();
+let keysByLength = null;
+
+function inherited(slug) {
+  if (derived.has(slug)) return derived.get(slug);
+  if (!keysByLength) {
+    keysByLength = Object.keys(noteMap).sort((a, b) => b.length - a.length);
+  }
+  let hit = null;
+  for (const key of keysByLength) {
+    if (slug === key || slug.endsWith(`-${key}`) ||
+        slug.startsWith(`${key}-`) || slug.includes(`-${key}-`)) {
+      hit = key;
+      break;
+    }
+  }
+  derived.set(slug, hit);
+  return hit;
+}
+
+/**
+ * Allergen ids a perfume is likely to carry, from its own note pyramid.
+ *
+ * A variant inherits from the material it is a variant of: "lavender
+ * absolute" carries lavender's coumarin and linalool, "italian-lime" carries
+ * lime's limonene. The importer admits ~518 such variants, and without this
+ * the safety filter would quietly under-report on every one of them.
+ */
 export function allergensOf(pf) {
   if (!noteMap || !pf?.notes) return [];
   const found = new Set();
   for (const tier of ["top", "heart", "base"]) {
     for (const slug of pf.notes[tier] ?? []) {
-      for (const id of noteMap[slug] ?? []) found.add(id);
+      const key = slug in noteMap ? slug : inherited(slug);
+      for (const id of noteMap[key] ?? []) found.add(id);
     }
   }
   return [...found];

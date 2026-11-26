@@ -13,9 +13,25 @@ export const NOTE_NAMES = {
 "اقاقیا",
 "Acacia"
 ],
+"african-bitter-orange": [
+"نارنج آفریقایی",
+"African Bitter Orange"
+],
+"african-frankincense": [
+"کُندر آفریقایی",
+"African Frankincense"
+],
+"african-geranium": [
+"ژرانیوم آفریقایی",
+"African Geranium"
+],
 "african-orange-blossom": [
 "شکوفهٔ پرتقال آفریقایی",
 "African Orange Blossom"
+],
+"african-violet": [
+"بنفشه آفریقایی",
+"African Violet"
 ],
 "aged-pepper": [
 "فلفل کهنه",
@@ -41,6 +57,30 @@ export const NOTE_NAMES = {
 "شکوفهٔ بادام",
 "Almond Blossom"
 ],
+"almond-liqueur": [
+"بادام لیکور",
+"Almond Liqueur"
+],
+"almond-macaroon": [
+"بادام ماکارون",
+"Almond Macaroon"
+],
+"almond-milk": [
+"بادام شیر",
+"Almond Milk"
+],
+"almond-toffee": [
+"تافی بادام",
+"Almond Toffee"
+],
+"almond-wood": [
+"بادام چوب",
+"Almond Wood"
+],
+"alpine-rock-jasmine": [
+"یاس آلپی صخره‌ای",
+"Alpine Rock Jasmine"
+],
 "amalfi-lemon": [
 "لیموی آمالفی",
 "Amalfi Lemon"
@@ -48,6 +88,14 @@ export const NOTE_NAMES = {
 "amber": [
 "آمبر",
 "Amber"
+],
+"amber-notes": [
+"آمبر نت‌ها",
+"Amber Notes"
+],
+"amber-xtremetm": [
+"آمبر اکستریم",
+"Amber Xtreme™"
 ],
 "ambergris": [
 "عنبر",
@@ -65,6 +113,10 @@ export const NOTE_NAMES = {
 "دانهٔ مشک‌دانه",
 "Ambrette Seed"
 ],
+"ambrette-seed-absolute": [
+"دانهٔ مشک‌دانه مطلق",
+"Ambrette Seed Absolute"
+],
 "ambrofix": [
 "آمبروفیکس",
 "Ambrofix"
@@ -76,6 +128,26 @@ export const NOTE_NAMES = {
 "ambroxan": [
 "آمبروکسان",
 "Ambroxan"
+],
+"american-freesia": [
+"فریزیا آمریکایی",
+"American Freesia"
+],
+"american-orange": [
+"پرتقال آمریکایی",
+"American Orange"
+],
+"american-peppermint": [
+"نعنا فلفلی آمریکایی",
+"American Peppermint"
+],
+"american-plum": [
+"آلو آمریکایی",
+"American Plum"
+],
+"american-white-cedar": [
+"سدر سفید آمریکایی",
+"American White Cedar"
 ],
 "amyris": [
 "آمیریس",
@@ -97,6 +169,14 @@ export const NOTE_NAMES = {
 "انیسون",
 "Aniseed"
 ],
+"aniseed-flower": [
+"انیسون گل",
+"Aniseed Flower"
+],
+"anjou-pear": [
+"گلابی آنژو",
+"Anjou Pear"
+],
 "apple": [
 "سیب",
 "Apple"
@@ -105,13 +185,41 @@ export const NOTE_NAMES = {
 "شکوفهٔ سیب",
 "Apple Blossom"
 ],
+"apple-brandy": [
+"سیب براندی",
+"Apple Brandy"
+],
+"apple-liqueur": [
+"سیب لیکور",
+"Apple Liqueur"
+],
+"apple-sorbet": [
+"سیب شربت یخی",
+"Apple Sorbet"
+],
+"apple-tree": [
+"سیب درختی",
+"Apple Tree"
+],
 "apricot": [
 "زردآلو",
 "Apricot"
 ],
+"apricot-blossom": [
+"زردآلو شکوفه",
+"Apricot Blossom"
+],
+"apricot-liqueur": [
+"زردآلو لیکور",
+"Apricot Liqueur"
+],
 "apricot-nectar": [
 "شهد زردآلو",
 "Apricot Nectar"
+],
+"apricot-skin": [
+"زردآلو پوست",
+"Apricot Skin"
 ],
 "aquatic-flowers": [
 "گل‌های آبزی",
@@ -120,6 +228,14 @@ export const NOTE_NAMES = {
 "aquatic-notes": [
 "نت‌های آبی",
 "Aquatic Notes"
+],
+"arabica-coffee": [
+"قهوه عربیکا",
+"Arabica Coffee"
+],
+"arizona-cypress": [
+"سرو آریزونایی",
+"Arizona Cypress"
 ],
 "aromatic-notes": [
 "نت‌های معطر",
@@ -145,6 +261,10 @@ export const NOTE_NAMES = {
 "صنوبر بلسان",
 "Balsam Fir"
 ],
+"balsam-fir-resin": [
+"صنوبر بلسان صمغ",
+"Balsam Fir Resin"
+],
 "balsamic-notes": [
 "نت‌های بلسانی",
 "Balsamic Notes"
@@ -156,6 +276,10 @@ export const NOTE_NAMES = {
 "bamboo-leaf": [
 "برگ بامبو",
 "Bamboo Leaf"
+],
+"bamboo-sap": [
+"بامبو شیره",
+"Bamboo Sap"
 ],
 "basil": [
 "ریحان",
@@ -177,6 +301,10 @@ export const NOTE_NAMES = {
 "بنزوئین",
 "Benzoin"
 ],
+"benzoin-absolute": [
+"بنزوئین مطلق",
+"Benzoin Absolute"
+],
 "benzoin-siam": [
 "بنزوئین سیام",
 "Benzoin Siam"
@@ -184,6 +312,14 @@ export const NOTE_NAMES = {
 "bergamot": [
 "برگاموت",
 "Bergamot"
+],
+"bergamot-leaf": [
+"برگاموت برگ",
+"Bergamot Leaf"
+],
+"bergamot-tea": [
+"برگاموت چای",
+"Bergamot Tea"
 ],
 "bergamot-zest": [
 "پوست برگاموت",
@@ -197,17 +333,45 @@ export const NOTE_NAMES = {
 "توس",
 "Birch"
 ],
+"birch-bark": [
+"توس پوست",
+"Birch Bark"
+],
 "birch-leaf": [
 "برگ توس",
 "Birch Leaf"
+],
+"birch-tar": [
+"توس قطران",
+"Birch Tar"
+],
+"birch-wood": [
+"توس چوب",
+"Birch Wood"
+],
+"bitter-almond": [
+"بادام تلخ",
+"Bitter Almond"
 ],
 "bitter-orange": [
 "نارنج",
 "Bitter Orange"
 ],
+"bitter-orange-blossom": [
+"شکوفهٔ پرتقال تلخ",
+"Bitter Orange Blossom"
+],
+"bitter-orange-leaf": [
+"نارنج برگ",
+"Bitter Orange Leaf"
+],
 "black-amber": [
 "آمبر سیاه",
 "Black Amber"
+],
+"black-baccara-rose": [
+"رز سیاه باکارا",
+"Black Baccara Rose"
 ],
 "black-basil": [
 "ریحان سیاه",
@@ -216,6 +380,10 @@ export const NOTE_NAMES = {
 "black-cardamom": [
 "هل سیاه",
 "Black Cardamom"
+],
+"black-iris": [
+"زنبق سیاه",
+"Black Iris"
 ],
 "black-leather": [
 "چرم سیاه",
@@ -233,25 +401,85 @@ export const NOTE_NAMES = {
 "فلفل سیاه",
 "Black Pepper"
 ],
+"black-plum": [
+"آلو سیاه",
+"Black Plum"
+],
+"black-rose": [
+"رز سیاه",
+"Black Rose"
+],
+"black-salt": [
+"نمک سیاه",
+"Black Salt"
+],
+"black-suede": [
+"جیر سیاه",
+"Black Suede"
+],
 "black-tea": [
 "چای سیاه",
 "Black Tea"
+],
+"black-violet": [
+"بنفشه سیاه",
+"Black Violet"
 ],
 "blackberry": [
 "شاه‌توت",
 "Blackberry"
 ],
+"blackberry-leaf": [
+"شاه‌توت برگ",
+"Blackberry Leaf"
+],
+"blackberry-liqueur": [
+"شاه‌توت لیکور",
+"Blackberry Liqueur"
+],
 "blackcurrant": [
 "انگورفرنگی سیاه",
 "Blackcurrant"
+],
+"blackcurrant-absolute": [
+"انگورفرنگی سیاه مطلق",
+"Blackcurrant Absolute"
+],
+"blackcurrant-blossom": [
+"انگورفرنگی سیاه شکوفه",
+"Blackcurrant Blossom"
 ],
 "blackcurrant-bud": [
 "جوانهٔ انگورفرنگی سیاه",
 "Blackcurrant Bud"
 ],
+"blackcurrant-bud-absolute": [
+"جوانهٔ انگورفرنگی سیاه مطلق",
+"Blackcurrant Bud Absolute"
+],
 "blackcurrant-leaf": [
 "برگ انگورفرنگی سیاه",
 "Blackcurrant Leaf"
+],
+"blackcurrant-liqueur": [
+"انگورفرنگی سیاه لیکور",
+"Blackcurrant Liqueur"
+],
+"blackcurrant-sorbet": [
+"انگورفرنگی سیاه شربت یخی",
+"Blackcurrant Sorbet"
+],
+"blond-leather": [
+"چرم روشن",
+"Blond Leather"
+],
+"blond-suede": [
+"جیر روشن",
+"Blond Suede"
+],
+"blond-tobacco": [
+"توتون روشن",
+"Blond Tobacco"
 ],
 "blond-woods": [
 "چوب‌های روشن",
@@ -269,29 +497,97 @@ export const NOTE_NAMES = {
 "سدر آبی اطلس",
 "Blue Atlas Cedar"
 ],
+"blue-blossoms": [
+"شکوفه‌ها آبی",
+"Blue Blossoms"
+],
+"blue-cyclamen": [
+"سیکلامن آبی",
+"Blue Cyclamen"
+],
+"blue-freesia": [
+"فریزیا آبی",
+"Blue Freesia"
+],
+"blue-jasmine": [
+"یاس آبی",
+"Blue Jasmine"
+],
+"blue-lotus": [
+"نیلوفر آبی",
+"Blue Lotus"
+],
 "blue-rose": [
 "رز آبی",
 "Blue Rose"
+],
+"blue-sage": [
+"مریم‌گلی آبی",
+"Blue Sage"
+],
+"blue-sequoia": [
+"سکویا آبی",
+"Blue Sequoia"
 ],
 "blueberry": [
 "بلوبری",
 "Blueberry"
 ],
+"blueberry-muffin": [
+"بلوبری مافین",
+"Blueberry Muffin"
+],
+"bourbon-coffee": [
+"قهوه بوربن",
+"Bourbon Coffee"
+],
 "bourbon-geranium": [
 "ژرانیوم بوربن",
 "Bourbon Geranium"
+],
+"bourbon-pepper": [
+"فلفل بوربن",
+"Bourbon Pepper"
+],
+"bourbon-rose": [
+"رز بوربن",
+"Bourbon Rose"
 ],
 "bourbon-vanilla": [
 "وانیل بوربن",
 "Bourbon Vanilla"
 ],
+"bourbon-vanilla-absolute": [
+"مطلق وانیل بوربن",
+"Bourbon Vanilla Absolute"
+],
+"bourbon-vetiver": [
+"وتیور بوربن",
+"Bourbon Vetiver"
+],
 "brazilian-gardenia": [
 "گاردنیای برزیلی",
 "Brazilian Gardenia"
 ],
+"brazilian-green-mandarin-orange": [
+"نارنگی سبز برزیلی",
+"Brazilian Green Mandarin Orange"
+],
+"brazilian-mandarin-orange": [
+"نارنگی برزیلی",
+"Brazilian Mandarin Orange"
+],
 "brazilian-orange": [
 "پرتقال برزیلی",
 "Brazilian Orange"
+],
+"brazilian-passion-fruit": [
+"میوهٔ پشن برزیلی",
+"Brazilian Passion Fruit"
+],
+"brazilian-peppermint": [
+"نعنا فلفلی برزیلی",
+"Brazilian Peppermint"
 ],
 "brazilian-rosewood": [
 "چوب رز برزیلی",
@@ -301,6 +597,10 @@ export const NOTE_NAMES = {
 "دانهٔ تونکای برزیلی",
 "Brazilian Tonka Bean"
 ],
+"brazilian-vetiver": [
+"وتیور برزیلی",
+"Brazilian Vetiver"
+],
 "brine": [
 "آب‌نمک",
 "Brine"
@@ -309,17 +609,61 @@ export const NOTE_NAMES = {
 "گل جارو",
 "Broom"
 ],
+"broom-absolute": [
+"گل جارو مطلق",
+"Broom Absolute"
+],
+"brown-oakmoss": [
+"خزهٔ بلوط قهوه‌ای",
+"Brown Oakmoss"
+],
+"brown-sugar": [
+"شکر قهوه‌ای",
+"Brown Sugar"
+],
 "bulgarian-rose": [
 "رز بلغاری",
 "Bulgarian Rose"
+],
+"bulgarian-rose-absolute": [
+"رز بلغاری مطلق",
+"Bulgarian Rose Absolute"
+],
+"bulgarian-rose-otto": [
+"رز بلغاری اتو",
+"Bulgarian Rose Otto"
+],
+"bunch-flowered-narcissus": [
+"نرگس خوشه‌ای گل‌دار",
+"Bunch Flowered Narcissus"
 ],
 "cactus-blossom": [
 "شکوفهٔ کاکتوس",
 "Cactus Blossom"
 ],
+"cade-juniper": [
+"سرو کوهی کاد",
+"Cade Juniper"
+],
+"cade-juniper-wood": [
+"سرو کوهی کاد چوب",
+"Cade Juniper Wood"
+],
 "calabrian-bergamot": [
 "برگاموت کالابریا",
 "Calabrian Bergamot"
+],
+"calabrian-citron": [
+"بالنگ کالابریا",
+"Calabrian Citron"
+],
+"calabrian-green-mandarin-orange": [
+"نارنگی سبز کالابریا",
+"Calabrian Green Mandarin Orange"
+],
+"calabrian-lemon": [
+"لیمو کالابریا",
+"Calabrian Lemon"
 ],
 "calabrian-mandarin-orange": [
 "نارنگی کالابریا",
@@ -328,6 +672,18 @@ export const NOTE_NAMES = {
 "calamondin": [
 "کالاموندین",
 "Calamondin"
+],
+"california-bay-laurel": [
+"برگ بو کالیفرنیایی خلیجی",
+"California Bay Laurel"
+],
+"californian-lilac": [
+"یاس بنفش کالیفرنیایی",
+"Californian Lilac"
+],
+"californian-orange": [
+"پرتقال کالیفرنیایی",
+"Californian Orange"
 ],
 "calone": [
 "کالون",
@@ -341,6 +697,42 @@ export const NOTE_NAMES = {
 "کاملیا",
 "Camellia"
 ],
+"canadian-cedar": [
+"سدر کانادایی",
+"Canadian Cedar"
+],
+"canadian-fir-balsam": [
+"بلسان صنوبر کانادایی",
+"Canadian Fir Balsam"
+],
+"candied-apple": [
+"سیب شکری",
+"Candied Apple"
+],
+"candied-blossoms": [
+"شکوفه‌ها شکری",
+"Candied Blossoms"
+],
+"candied-fruits": [
+"میوه‌ها شکری",
+"Candied Fruits"
+],
+"candied-ginger": [
+"زنجبیل شکری",
+"Candied Ginger"
+],
+"candied-pineapple": [
+"آناناس شکری",
+"Candied Pineapple"
+],
+"candied-violet": [
+"بنفشه شکری",
+"Candied Violet"
+],
+"cane-sugar": [
+"شکر نیشکر",
+"Cane Sugar"
+],
 "cannabis": [
 "شاهدانه",
 "Cannabis"
@@ -353,6 +745,10 @@ export const NOTE_NAMES = {
 "کارامل",
 "Caramel"
 ],
+"caramel-syrup": [
+"کارامل شربت",
+"Caramel Syrup"
+],
 "caraway": [
 "زیرهٔ سبز",
 "Caraway"
@@ -360,6 +756,14 @@ export const NOTE_NAMES = {
 "cardamom": [
 "هل",
 "Cardamom"
+],
+"caribbean-lemon": [
+"لیمو کارائیبی",
+"Caribbean Lemon"
+],
+"caribbean-magnolia": [
+"مگنولیا کارائیبی",
+"Caribbean Magnolia"
 ],
 "carnation": [
 "میخک گلی",
@@ -401,6 +805,10 @@ export const NOTE_NAMES = {
 "کاستوریوم",
 "Castoreum"
 ],
+"cayenne-pepper": [
+"فلفل کاین",
+"Cayenne Pepper"
+],
 "cedar": [
 "سدر",
 "Cedar"
@@ -409,9 +817,25 @@ export const NOTE_NAMES = {
 "برگ سدر",
 "Cedar Leaf"
 ],
+"cedar-needle": [
+"سدر سوزن",
+"Cedar Needle"
+],
+"cedar-root": [
+"سدر ریشه",
+"Cedar Root"
+],
 "cedarwood": [
 "چوب سدر",
 "Cedarwood"
+],
+"cedarwood-absolute": [
+"چوب سدر مطلق",
+"Cedarwood Absolute"
+],
+"cedarwood-orpur": [
+"چوب سدر",
+"Cedarwood Orpur®"
 ],
 "celery": [
 "کرفس",
@@ -424,6 +848,14 @@ export const NOTE_NAMES = {
 "ceylon-cinnamon": [
 "دارچین سیلان",
 "Ceylon Cinnamon"
+],
+"ceylonese-clove": [
+"میخک سیلانی",
+"Ceylonese Clove"
+],
+"ceylonese-sandalwood": [
+"صندل سیلانی",
+"Ceylonese Sandalwood"
 ],
 "chamomile": [
 "بابونه",
@@ -445,13 +877,53 @@ export const NOTE_NAMES = {
 "شکوفهٔ گیلاس",
 "Cherry Blossom"
 ],
+"cherry-leaf": [
+"گیلاس برگ",
+"Cherry Leaf"
+],
+"cherry-wood": [
+"گیلاس چوب",
+"Cherry Wood"
+],
 "chili": [
 "فلفل تند",
 "Chili"
 ],
+"chinese-cassia": [
+"دارچین چینی چینی",
+"Chinese Cassia"
+],
+"chinese-cedar": [
+"سدر چینی",
+"Chinese Cedar"
+],
 "chinese-ginger": [
 "زنجبیل چینی",
 "Chinese Ginger"
+],
+"chinese-jasmine": [
+"یاس چینی",
+"Chinese Jasmine"
+],
+"chinese-magnolia": [
+"مگنولیا چینی",
+"Chinese Magnolia"
+],
+"chinese-myrrh": [
+"مُر چینی",
+"Chinese Myrrh"
+],
+"chinese-orange": [
+"پرتقال چینی",
+"Chinese Orange"
+],
+"chinese-oud": [
+"عود چینی",
+"Chinese Oud"
+],
+"chinese-pink-pepper": [
+"فلفل صورتی چینی",
+"Chinese Pink Pepper"
 ],
 "chlorine": [
 "کلر",
@@ -461,6 +933,18 @@ export const NOTE_NAMES = {
 "شکلات",
 "Chocolate"
 ],
+"chocolate-cake": [
+"شکلات کیک",
+"Chocolate Cake"
+],
+"chocolate-flower": [
+"شکلات گل",
+"Chocolate Flower"
+],
+"christmas-rose": [
+"رز کریسمس",
+"Christmas Rose"
+],
 "cinnamon": [
 "دارچین",
 "Cinnamon"
@@ -468,6 +952,10 @@ export const NOTE_NAMES = {
 "cinnamon-leaf": [
 "برگ دارچین",
 "Cinnamon Leaf"
+],
+"cinnamon-wood": [
+"دارچین چوب",
+"Cinnamon Wood"
 ],
 "cistus": [
 "سیستوس",
@@ -484,6 +972,10 @@ export const NOTE_NAMES = {
 "citrus-fruits": [
 "مرکبات",
 "Citrus Fruits"
+],
+"citrus-fruits-absolute": [
+"مرکبات مطلق",
+"Citrus Fruits Absolute"
 ],
 "citrus-leaf": [
 "برگ مرکبات",
@@ -505,6 +997,10 @@ export const NOTE_NAMES = {
 "مریم‌گلی رومی",
 "Clary Sage"
 ],
+"clary-sage-absolute": [
+"مریم‌گلی مطلق",
+"Clary Sage Absolute"
+],
 "clearwoodtm": [
 "کلیروود",
 "Clearwood"
@@ -513,6 +1009,10 @@ export const NOTE_NAMES = {
 "کلمانتین",
 "Clementine"
 ],
+"clementine-peel": [
+"کلمانتین پوست",
+"Clementine Peel"
+],
 "clove": [
 "میخک",
 "Clove"
@@ -520,6 +1020,10 @@ export const NOTE_NAMES = {
 "clover": [
 "شبدر",
 "Clover"
+],
+"clover-blossom": [
+"شبدر شکوفه",
+"Clover Blossom"
 ],
 "cocoa": [
 "کاکائو",
@@ -533,9 +1037,25 @@ export const NOTE_NAMES = {
 "دانهٔ کاکائو",
 "Cocoa Bean"
 ],
+"cocoa-wood": [
+"کاکائو چوب",
+"Cocoa Wood"
+],
 "coconut": [
 "نارگیل",
 "Coconut"
+],
+"coconut-blossom": [
+"نارگیل شکوفه",
+"Coconut Blossom"
+],
+"coconut-co2": [
+"نارگیل عصارهٔ CO₂",
+"Coconut Co2"
+],
+"coconut-cream": [
+"نارگیل خامه",
+"Coconut Cream"
 ],
 "coconut-milk": [
 "شیر نارگیل",
@@ -549,6 +1069,14 @@ export const NOTE_NAMES = {
 "قهوه",
 "Coffee"
 ],
+"coffee-absolute": [
+"قهوه مطلق",
+"Coffee Absolute"
+],
+"coffee-bean": [
+"قهوه دانه",
+"Coffee Bean"
+],
 "cognac": [
 "کنیاک",
 "Cognac"
@@ -556,6 +1084,18 @@ export const NOTE_NAMES = {
 "comorian-ylang-ylang": [
 "یلانگ‌یلانگ کومور",
 "Comorian Ylang-Ylang"
+],
+"comorian-ylang-ylang-orpur": [
+"یلانگ‌یلانگ کومور",
+"Comorian Ylang Ylang Orpur®"
+],
+"coniferous-woods": [
+"چوب‌ها سوزنی‌برگ",
+"Coniferous Woods"
+],
+"copaiba-balsam": [
+"بلسان کوپایبا",
+"Copaiba Balsam"
 ],
 "coriander": [
 "گشنیز",
@@ -565,6 +1105,18 @@ export const NOTE_NAMES = {
 "دانهٔ گشنیز",
 "Coriander Seed"
 ],
+"corn-mint": [
+"نعنا ذرت",
+"Corn Mint"
+],
+"corn-rose": [
+"رز ذرت",
+"Corn Rose"
+],
+"corsican-citron": [
+"بالنگ کورسی",
+"Corsican Citron"
+],
 "cotton": [
 "پنبه",
 "Cotton"
@@ -572,6 +1124,10 @@ export const NOTE_NAMES = {
 "cotton-candy": [
 "پشمک",
 "Cotton Candy"
+],
+"cotton-flower": [
+"پنبه گل",
+"Cotton Flower"
 ],
 "coumarin": [
 "کومارین",
@@ -581,9 +1137,29 @@ export const NOTE_NAMES = {
 "کرن‌بری",
 "Cranberry"
 ],
+"crimean-coriander": [
+"گشنیز",
+"Crimean Coriander"
+],
+"cripps-pink-apple": [
+"سیب کریپس صورتی",
+"Cripps Pink Apple"
+],
+"crystal-amber": [
+"آمبر کریستالی",
+"Crystal Amber"
+],
 "crystal-musk": [
 "مشک کریستالی",
 "Crystal Musk"
+],
+"crystallised-moss": [
+"خزه کریستالی",
+"Crystallised Moss"
+],
+"cuban-cedar": [
+"سدر کوبایی",
+"Cuban Cedar"
 ],
 "cucumber": [
 "خیار",
@@ -597,6 +1173,18 @@ export const NOTE_NAMES = {
 "انگورفرنگی",
 "Currant"
 ],
+"currant-bud": [
+"انگورفرنگی جوانه",
+"Currant Bud"
+],
+"currant-leaf": [
+"انگورفرنگی برگ",
+"Currant Leaf"
+],
+"currant-sorbet": [
+"انگورفرنگی شربت یخی",
+"Currant Sorbet"
+],
 "cyclamen": [
 "سیکلامن",
 "Cyclamen"
@@ -604,6 +1192,10 @@ export const NOTE_NAMES = {
 "cypress": [
 "سرو",
 "Cypress"
+],
+"cypress-leaf": [
+"سرو برگ",
+"Cypress Leaf"
 ],
 "cypress-wood": [
 "چوب سرو",
@@ -621,6 +1213,10 @@ export const NOTE_NAMES = {
 "مطلق گل محمدی",
 "Damask Rose Absolute"
 ],
+"darjeeling-tea": [
+"چای دارجیلینگ",
+"Darjeeling Tea"
+],
 "dark-chocolate": [
 "شکلات تلخ",
 "Dark Chocolate"
@@ -637,9 +1233,17 @@ export const NOTE_NAMES = {
 "داوانا",
 "Davana"
 ],
+"dog-rose": [
+"رز وحشی",
+"Dog Rose"
+],
 "dragee": [
 "دراژه",
 "Dragée"
+],
+"dried-apricot": [
+"زردآلو خشک",
+"Dried Apricot"
 ],
 "dried-fruits": [
 "میوه‌های خشک",
@@ -653,17 +1257,49 @@ export const NOTE_NAMES = {
 "چوب‌های خشک",
 "Dry Woods"
 ],
+"dyer-s-broom": [
+"گل جارو رنگرزی",
+"Dyer's Broom"
+],
+"earl-grey-tea": [
+"چای ارل خاکستری",
+"Earl Grey Tea"
+],
 "earthy-notes": [
 "نت‌های خاکی",
 "Earthy Notes"
+],
+"east-indian-patchouli": [
+"پچولی هندی شرقی",
+"East Indian Patchouli"
 ],
 "ebony": [
 "آبنوس",
 "Ebony"
 ],
+"ecuadorian-ambrette-seed": [
+"دانهٔ مشک‌دانه",
+"Ecuadorian Ambrette Seed"
+],
+"eglantine-rose": [
+"رز نسترن",
+"Eglantine Rose"
+],
+"egyptian-basil": [
+"ریحان مصری",
+"Egyptian Basil"
+],
+"egyptian-cumin": [
+"زیره مصری",
+"Egyptian Cumin"
+],
 "egyptian-geranium": [
 "ژرانیوم مصری",
 "Egyptian Geranium"
+],
+"egyptian-geranium-orpur": [
+"ژرانیوم مصری",
+"Egyptian Geranium Orpur®"
 ],
 "egyptian-jasmine": [
 "یاس مصری",
@@ -673,6 +1309,10 @@ export const NOTE_NAMES = {
 "مطلق یاس مصری",
 "Egyptian Jasmine Absolute"
 ],
+"egyptian-orange-blossom-absolute": [
+"مطلق شکوفهٔ پرتقال مصری",
+"Egyptian Orange Blossom Absolute"
+],
 "egyptian-rose": [
 "رز مصری",
 "Egyptian Rose"
@@ -681,13 +1321,45 @@ export const NOTE_NAMES = {
 "صمغ اِلِمی",
 "Elemi Resin"
 ],
+"english-garden-rose": [
+"رز انگلیسی باغی",
+"English Garden Rose"
+],
+"english-rose": [
+"رز انگلیسی",
+"English Rose"
+],
+"ethiopian-frankincense": [
+"کُندر اتیوپیایی",
+"Ethiopian Frankincense"
+],
+"ethiopian-myrrh": [
+"مُر اتیوپیایی",
+"Ethiopian Myrrh"
+],
 "eucalyptus": [
 "اکالیپتوس",
 "Eucalyptus"
 ],
+"eucalyptus-acorn": [
+"اکالیپتوس",
+"Eucalyptus Acorn"
+],
+"eucalyptus-tree": [
+"اکالیپتوس درختی",
+"Eucalyptus Tree"
+],
+"european-white-water-lily": [
+"نیلوفر آبی اروپایی سفید",
+"European White Water Lily"
+],
 "everlasting-flower": [
 "گل همیشه‌بهار",
 "Everlasting Flower"
+],
+"exotic-blossoms": [
+"شکوفه‌ها گرمسیری",
+"Exotic Blossoms"
 ],
 "exotic-fruits": [
 "میوه‌های گرمسیری",
@@ -696,6 +1368,10 @@ export const NOTE_NAMES = {
 "exotic-woods": [
 "چوب‌های گرمسیری",
 "Exotic Woods"
+],
+"false-sandalwood": [
+"صندل کاذب",
+"False Sandalwood"
 ],
 "fennel": [
 "رازیانه",
@@ -720,6 +1396,14 @@ export const NOTE_NAMES = {
 "fig-leaf": [
 "برگ انجیر",
 "Fig Leaf"
+],
+"fig-nectar": [
+"انجیر شهد",
+"Fig Nectar"
+],
+"fig-tree-bark": [
+"انجیر درختی پوست",
+"Fig Tree Bark"
 ],
 "fig-wood": [
 "چوب انجیر",
@@ -753,6 +1437,22 @@ export const NOTE_NAMES = {
 "زنبق فلورانس",
 "Florentine Iris"
 ],
+"florentine-iris-absolute": [
+"زنبق فلورانس مطلق",
+"Florentine Iris Absolute"
+],
+"florida-orange": [
+"پرتقال فلوریدایی",
+"Florida Orange"
+],
+"forest-lilac": [
+"یاس بنفش جنگلی",
+"Forest Lilac"
+],
+"forest-raspberry": [
+"تمشک جنگلی",
+"Forest Raspberry"
+],
 "fougere-notes": [
 "نت‌های فوژر",
 "Fougère Notes"
@@ -761,9 +1461,21 @@ export const NOTE_NAMES = {
 "فرانجی‌پانی",
 "Frangipani"
 ],
+"frangipani-absolute": [
+"فرانجی‌پانی مطلق",
+"Frangipani Absolute"
+],
 "frankincense": [
 "کُندر",
 "Frankincense"
+],
+"frankincense-co2": [
+"کُندر عصارهٔ CO₂",
+"Frankincense Co2"
+],
+"frankincense-co2-absolute": [
+"کُندر عصارهٔ CO₂ مطلق",
+"Frankincense Co2 Absolute"
 ],
 "frankincense-resin": [
 "صمغ کُندر",
@@ -773,9 +1485,53 @@ export const NOTE_NAMES = {
 "فریزیا",
 "Freesia"
 ],
+"french-blackcurrant": [
+"انگورفرنگی سیاه فرانسوی",
+"French Blackcurrant"
+],
+"french-clary-sage": [
+"مریم‌گلی رومی فرانسوی",
+"French Clary Sage"
+],
+"french-coriander": [
+"گشنیز فرانسوی",
+"French Coriander"
+],
+"french-jasmine": [
+"یاس فرانسوی",
+"French Jasmine"
+],
+"french-labdanum": [
+"لادَن فرانسوی",
+"French Labdanum"
+],
 "french-lavender": [
 "اسطوخودوس فرانسوی",
 "French Lavender"
+],
+"french-lavender-absolute": [
+"اسطوخودوس مطلق فرانسوی",
+"French Lavender Absolute"
+],
+"french-magnolia": [
+"مگنولیا فرانسوی",
+"French Magnolia"
+],
+"french-neroli": [
+"نرولی فرانسوی",
+"French Neroli"
+],
+"french-sage": [
+"مریم‌گلی فرانسوی",
+"French Sage"
+],
+"french-spike-lavender": [
+"اسطوخودوس فرانسوی سنبله‌ای",
+"French Spike Lavender"
+],
+"french-vanilla": [
+"وانیل فرانسوی",
+"French Vanilla"
 ],
 "fresh-notes": [
 "نت‌های تازه",
@@ -789,13 +1545,25 @@ export const NOTE_NAMES = {
 "نت‌های میوه‌ای",
 "Fruity Notes"
 ],
+"fujian-cypress": [
+"سرو فوجیانی",
+"Fujian Cypress"
+],
 "gaiac-wood": [
 "چوب گایاک",
 "Gaiac Wood"
 ],
+"gala-apple": [
+"سیب گالا",
+"Gala Apple"
+],
 "galbanum": [
 "باریجه",
 "Galbanum"
+],
+"garden-rose": [
+"رز باغی",
+"Garden Rose"
 ],
 "gardenia": [
 "گاردنیا",
@@ -805,9 +1573,17 @@ export const NOTE_NAMES = {
 "ژرانیوم",
 "Geranium"
 ],
+"geranium-absolute": [
+"ژرانیوم مطلق",
+"Geranium Absolute"
+],
 "geranium-leaf": [
 "برگ ژرانیوم",
 "Geranium Leaf"
+],
+"gianduia-chocolate": [
+"شکلات جاندویا",
+"Gianduia Chocolate"
 ],
 "gianduja-cream": [
 "خامهٔ جاندوجا",
@@ -816,6 +1592,10 @@ export const NOTE_NAMES = {
 "gin": [
 "جین",
 "Gin"
+],
+"gin-fizz": [
+"جین گازدار",
+"Gin Fizz"
 ],
 "gin-tonic": [
 "جین‌تونیک",
@@ -829,9 +1609,21 @@ export const NOTE_NAMES = {
 "گل زنجبیل",
 "Ginger Flower"
 ],
+"ginseng-tea": [
+"چای",
+"Ginseng Tea"
+],
 "glycyrrhiza-glabra": [
 "شیرین‌بیان",
 "Glycyrrhiza Glabra"
+],
+"golden-delicious-apple": [
+"سیب طلایی دلیشز",
+"Golden Delicious Apple"
+],
+"golden-kiwi": [
+"کیوی طلایی",
+"Golden Kiwi"
 ],
 "gourmand-notes": [
 "نت‌های خوراکی",
@@ -844,6 +1636,14 @@ export const NOTE_NAMES = {
 "grapefruit": [
 "گریپ‌فروت",
 "Grapefruit"
+],
+"grapefruit-blossom": [
+"گریپ‌فروت شکوفه",
+"Grapefruit Blossom"
+],
+"grapefruit-sorbet": [
+"گریپ‌فروت شربت یخی",
+"Grapefruit Sorbet"
 ],
 "grapefruit-zest": [
 "پوست گریپ‌فروت",
@@ -865,21 +1665,53 @@ export const NOTE_NAMES = {
 "سیب سبز",
 "Green Apple"
 ],
+"green-bell-pepper": [
+"فلفل دلمه‌ای سبز",
+"Green Bell Pepper"
+],
 "green-cardamom": [
 "هل سبز",
 "Green Cardamom"
+],
+"green-fig": [
+"انجیر سبز",
+"Green Fig"
+],
+"green-geranium": [
+"ژرانیوم سبز",
+"Green Geranium"
+],
+"green-grapefruit": [
+"گریپ‌فروت سبز",
+"Green Grapefruit"
 ],
 "green-leaves": [
 "برگ‌های سبز",
 "Green Leaves"
 ],
+"green-lemon": [
+"لیمو سبز",
+"Green Lemon"
+],
+"green-lilac": [
+"یاس بنفش سبز",
+"Green Lilac"
+],
 "green-mandarin-orange": [
 "نارنگی سبز",
 "Green Mandarin"
 ],
+"green-mango": [
+"انبه سبز",
+"Green Mango"
+],
 "green-notes": [
 "نت‌های سبز",
 "Green Notes"
+],
+"green-orange": [
+"پرتقال سبز",
+"Green Orange"
 ],
 "green-pear": [
 "گلابی سبز",
@@ -889,9 +1721,21 @@ export const NOTE_NAMES = {
 "فلفل سبز",
 "Green Pepper"
 ],
+"green-pineapple": [
+"آناناس سبز",
+"Green Pineapple"
+],
+"green-tangerine": [
+"نارنگی تانجرین سبز",
+"Green Tangerine"
+],
 "green-tea": [
 "چای سبز",
 "Green Tea"
+],
+"grey-musk": [
+"مشک خاکستری",
+"Grey Musk"
 ],
 "guarana": [
 "گوارانا",
@@ -905,6 +1749,14 @@ export const NOTE_NAMES = {
 "گواوا",
 "Guava"
 ],
+"guava-blossom": [
+"گواوا شکوفه",
+"Guava Blossom"
+],
+"guinea-pepper": [
+"فلفل گینه‌ای",
+"Guinea Pepper"
+],
 "gurjum-balsam": [
 "بلسان گورجوم",
 "Gurjum Balsam"
@@ -912,6 +1764,18 @@ export const NOTE_NAMES = {
 "haitian-vetiver": [
 "وتیور هائیتی",
 "Haitian Vetiver"
+],
+"haitian-vetiver-orpur": [
+"وتیور هائیتی",
+"Haitian Vetiver Orpur®"
+],
+"hassaku-orange": [
+"پرتقال هاساکو",
+"Hassaku Orange"
+],
+"hawaiian-jasmine": [
+"یاس هاوایی",
+"Hawaiian Jasmine"
 ],
 "hawthorn": [
 "ولیک",
@@ -921,9 +1785,17 @@ export const NOTE_NAMES = {
 "یونجهٔ خشک",
 "Hay"
 ],
+"hay-absolute": [
+"یونجهٔ خشک مطلق",
+"Hay Absolute"
+],
 "hazelnut": [
 "فندق",
 "Hazelnut"
+],
+"hazelnut-leaf": [
+"فندق برگ",
+"Hazelnut Leaf"
 ],
 "hedione": [
 "هِدیون",
@@ -933,6 +1805,10 @@ export const NOTE_NAMES = {
 "هلیوتروپ",
 "Heliotrope"
 ],
+"heliotrope-absolute": [
+"هلیوتروپ مطلق",
+"Heliotrope Absolute"
+],
 "herbaceous-notes": [
 "نت‌های علفی",
 "Herbaceous Notes"
@@ -941,13 +1817,29 @@ export const NOTE_NAMES = {
 "گل ختمی",
 "Hibiscus"
 ],
+"hibiscus-seed": [
+"گل ختمی دانه",
+"Hibiscus Seed"
+],
 "himalaya-cedar": [
 "سدر هیمالیا",
 "Himalaya Cedar"
 ],
+"himalayan-tea": [
+"چای هیمالیایی",
+"Himalayan Tea"
+],
+"hinoki-cypress": [
+"سرو هینوکی",
+"Hinoki Cypress"
+],
 "hinoki-wood": [
 "چوب هینوکی",
 "Hinoki Wood"
+],
+"holy-basil": [
+"ریحان مقدس",
+"Holy Basil"
 ],
 "honey": [
 "عسل",
@@ -961,6 +1853,10 @@ export const NOTE_NAMES = {
 "طالبی عسلی",
 "Honeydew Melon"
 ],
+"honeyed-tobacco": [
+"توتون عسلی",
+"Honeyed Tobacco"
+],
 "honeysuckle": [
 "پیچ امین‌الدوله",
 "Honeysuckle"
@@ -973,21 +1869,85 @@ export const NOTE_NAMES = {
 "نت یخ",
 "Ice Accord"
 ],
+"iced-tea": [
+"چای یخی",
+"Iced Tea"
+],
 "immortelle": [
 "گل جاودان",
 "Immortelle"
+],
+"indian-cardamom": [
+"هل هندی",
+"Indian Cardamom"
+],
+"indian-cardamom-orpur": [
+"هل هندی",
+"Indian Cardamom Orpur®"
+],
+"indian-ginger": [
+"زنجبیل هندی",
+"Indian Ginger"
+],
+"indian-ginger-orpur": [
+"زنجبیل هندی",
+"Indian Ginger Orpur®"
+],
+"indian-oud": [
+"عود هندی",
+"Indian Oud"
+],
+"indian-patchouli": [
+"پچولی هندی",
+"Indian Patchouli"
 ],
 "indian-sandalwood": [
 "صندل هندی",
 "Indian Sandalwood"
 ],
+"indian-vetiver": [
+"وتیور هندی",
+"Indian Vetiver"
+],
+"indonesian-cinnamon": [
+"دارچین اندونزیایی",
+"Indonesian Cinnamon"
+],
+"indonesian-clove": [
+"میخک اندونزیایی",
+"Indonesian Clove"
+],
+"indonesian-nutmeg": [
+"جوز هندی اندونزیایی",
+"Indonesian Nutmeg"
+],
+"indonesian-oud": [
+"عود اندونزیایی",
+"Indonesian Oud"
+],
 "indonesian-patchouli": [
 "پچولی اندونزی",
 "Indonesian Patchouli"
 ],
+"indonesian-patchouli-orpur": [
+"پچولی اندونزی",
+"Indonesian Patchouli Orpur®"
+],
+"indonesian-sandalwood": [
+"صندل اندونزیایی",
+"Indonesian Sandalwood"
+],
 "iris": [
 "زنبق",
 "Iris"
+],
+"iris-tingitana": [
+"زنبق تینگیتانا",
+"Iris Tingitana"
+],
+"irish-moss": [
+"خزه ایرلندی",
+"Irish Moss"
 ],
 "iso-e-super": [
 "ایزو‌ای‌سوپر",
@@ -997,9 +1957,37 @@ export const NOTE_NAMES = {
 "برگاموت ایتالیایی",
 "Italian Bergamot"
 ],
+"italian-bergamot-orpur": [
+"برگاموت ایتالیایی",
+"Italian Bergamot Orpur®"
+],
 "italian-bitter-orange": [
 "نارنج ایتالیایی",
 "Italian Bitter Orange"
+],
+"italian-citron": [
+"بالنگ ایتالیایی",
+"Italian Citron"
+],
+"italian-citrus-zest": [
+"پوست مرکبات ایتالیایی",
+"Italian Citrus Zest"
+],
+"italian-grapefruit": [
+"گریپ‌فروت ایتالیایی",
+"Italian Grapefruit"
+],
+"italian-green-mandarin-orange": [
+"نارنگی سبز ایتالیایی",
+"Italian Green Mandarin Orange"
+],
+"italian-iris": [
+"زنبق ایتالیایی",
+"Italian Iris"
+],
+"italian-juniper": [
+"سرو کوهی ایتالیایی",
+"Italian Juniper"
 ],
 "italian-leather": [
 "چرم ایتالیایی",
@@ -1009,13 +1997,53 @@ export const NOTE_NAMES = {
 "لیموی ایتالیایی",
 "Italian Lemon"
 ],
+"italian-lemon-orpur": [
+"لیموی ایتالیایی",
+"Italian Lemon Orpur®"
+],
+"italian-lime": [
+"لایم ایتالیایی",
+"Italian Lime"
+],
+"italian-lime-orpur": [
+"لایم ایتالیایی",
+"Italian Lime Orpur®"
+],
 "italian-mandarin-orange": [
 "نارنگی ایتالیایی",
 "Italian Mandarin"
 ],
+"italian-mint": [
+"نعنا ایتالیایی",
+"Italian Mint"
+],
+"italian-orange": [
+"پرتقال ایتالیایی",
+"Italian Orange"
+],
+"italian-petitgrain": [
+"پتی‌گرِن ایتالیایی",
+"Italian Petitgrain"
+],
+"italian-primofiore-lemon": [
+"لیمو پریموفیوره ایتالیایی",
+"Italian Primofiore Lemon"
+],
+"italian-rose": [
+"رز ایتالیایی",
+"Italian Rose"
+],
 "ivy": [
 "پاپیتال",
 "Ivy"
+],
+"jamaican-pepper": [
+"فلفل جامائیکایی",
+"Jamaican Pepper"
+],
+"japanese-yuzu": [
+"یوزو ژاپنی",
+"Japanese Yuzu"
 ],
 "jasmine": [
 "یاس",
@@ -1024,6 +2052,10 @@ export const NOTE_NAMES = {
 "jasmine-absolute": [
 "مطلق یاس",
 "Jasmine Absolute"
+],
+"jasmine-leaf": [
+"یاس برگ",
+"Jasmine Leaf"
 ],
 "jasmine-sambac": [
 "یاس سامباک",
@@ -1041,9 +2073,17 @@ export const NOTE_NAMES = {
 "یاس اوریکولاتوم",
 "Jasminum Auriculatum"
 ],
+"jasminum-auriculatum-absolute": [
+"یاس اوریکولاتوم مطلق",
+"Jasminum Auriculatum Absolute"
+],
 "jasminum-grandiflorum": [
 "یاس گراندیفلوروم",
 "Jasminum Grandiflorum"
+],
+"jasminum-grandiflorum-absolute": [
+"یاس گراندیفلوروم مطلق",
+"Jasminum Grandiflorum Absolute"
 ],
 "java-vetiver": [
 "وتیور جاوه",
@@ -1056,6 +2096,26 @@ export const NOTE_NAMES = {
 "juniper-berry": [
 "دانهٔ سرو کوهی",
 "Juniper Berry"
+],
+"juniper-wood": [
+"سرو کوهی چوب",
+"Juniper Wood"
+],
+"kaffir-lime": [
+"لایم کافیر",
+"Kaffir Lime"
+],
+"kahili-ginger": [
+"زنجبیل کاهیلی",
+"Kahili Ginger"
+],
+"kashmiri-musk": [
+"مشک",
+"Kashmiri Musk"
+],
+"kenyan-pink-pepper": [
+"فلفل صورتی کنیایی",
+"Kenyan Pink Pepper"
 ],
 "key-lime": [
 "لایم کی",
@@ -1073,9 +2133,33 @@ export const NOTE_NAMES = {
 "کامکوات",
 "Kumquat"
 ],
+"la-reunion-pink-pepper": [
+"فلفل صورتی رئونیون",
+"La Réunion Pink Pepper"
+],
+"la-reunion-vanilla": [
+"وانیل رئونیون",
+"La Réunion Vanilla"
+],
+"la-reunion-vetiver": [
+"وتیور رئونیون",
+"La Réunion Vetiver"
+],
 "labdanum": [
 "لادَن",
 "Labdanum"
+],
+"laotian-cinnamon-orpur": [
+"دارچین لائوسی",
+"Laotian Cinnamon Orpur®"
+],
+"laotian-oud": [
+"عود لائوسی",
+"Laotian Oud"
+],
+"lapsang-souchong-tea": [
+"چای",
+"Lapsang Souchong Tea"
 ],
 "laurel": [
 "برگ بو",
@@ -1084,6 +2168,14 @@ export const NOTE_NAMES = {
 "lavender": [
 "اسطوخودوس",
 "Lavender"
+],
+"lavender-absolute": [
+"اسطوخودوس مطلق",
+"Lavender Absolute"
+],
+"lavender-water": [
+"اسطوخودوس آب",
+"Lavender Water"
 ],
 "leaf-green": [
 "سبزِ برگ",
@@ -1113,13 +2205,33 @@ export const NOTE_NAMES = {
 "شکوفهٔ لیمو",
 "Lemon Blossom"
 ],
+"lemon-grass": [
+"لیمو علف",
+"Lemon Grass"
+],
 "lemon-leaf": [
 "برگ لیمو",
 "Lemon Leaf"
 ],
+"lemon-mousse": [
+"لیمو موس",
+"Lemon Mousse"
+],
+"lemon-tree": [
+"لیمو درختی",
+"Lemon Tree"
+],
+"lemon-tree-bark": [
+"لیمو درختی پوست",
+"Lemon Tree Bark"
+],
 "lemon-vervain": [
 "به‌لیمو",
 "Lemon Verbena"
+],
+"lemon-water": [
+"لیمو آب",
+"Lemon Water"
 ],
 "lemon-zest": [
 "پوست لیمو",
@@ -1140,6 +2252,18 @@ export const NOTE_NAMES = {
 "lime": [
 "لایم",
 "Lime"
+],
+"lime-juice": [
+"لایم آب",
+"Lime Juice"
+],
+"lime-leaf": [
+"لایم برگ",
+"Lime Leaf"
+],
+"lime-zest": [
+"لایم پوست",
+"Lime Zest"
 ],
 "linden-blossom": [
 "شکوفهٔ نمدار",
@@ -1169,21 +2293,45 @@ export const NOTE_NAMES = {
 "پوست جوز هندی",
 "Mace"
 ],
+"madagascan-cinnamon": [
+"دارچین ماداگاسکاری",
+"Madagascan Cinnamon"
+],
 "madagascan-geranium": [
 "ژرانیوم ماداگاسکار",
 "Madagascan Geranium"
+],
+"madagascan-ginger": [
+"زنجبیل ماداگاسکاری",
+"Madagascan Ginger"
+],
+"madagascan-mandarin-orange": [
+"نارنگی ماداگاسکاری",
+"Madagascan Mandarin Orange"
 ],
 "madagascan-pepper": [
 "فلفل ماداگاسکار",
 "Madagascan Pepper"
 ],
+"madagascan-pink-pepper": [
+"فلفل صورتی ماداگاسکاری",
+"Madagascan Pink Pepper"
+],
 "madagascan-vetiver": [
 "وتیور ماداگاسکار",
 "Madagascan Vetiver"
 ],
+"madagascan-ylang-ylang": [
+"یلانگ‌یلانگ ماداگاسکاری",
+"Madagascan Ylang Ylang"
+],
 "madagascar-pepper": [
 "فلفل ماداگاسکار",
 "Madagascar Pepper"
+],
+"madonna-lily": [
+"سوسن مادونا",
+"Madonna Lily"
 ],
 "magnolia": [
 "مگنولیا",
@@ -1192,6 +2340,10 @@ export const NOTE_NAMES = {
 "mahogany": [
 "ماهاگونی",
 "Mahogany"
+],
+"mahogany-wood": [
+"ماهاگونی چوب",
+"Mahogany Wood"
 ],
 "mandarin-orange": [
 "نارنگی",
@@ -1205,6 +2357,10 @@ export const NOTE_NAMES = {
 "برگ نارنگی",
 "Mandarin Leaf"
 ],
+"mandarin-orange-nectar": [
+"نارنگی شهد",
+"Mandarin Orange Nectar"
+],
 "mandarin-orange-zest": [
 "پوست نارنگی",
 "Mandarin Zest"
@@ -1212,6 +2368,18 @@ export const NOTE_NAMES = {
 "mango": [
 "انبه",
 "Mango"
+],
+"mango-blossom": [
+"انبه شکوفه",
+"Mango Blossom"
+],
+"mango-leaf-absolute": [
+"انبه برگ مطلق",
+"Mango Leaf Absolute"
+],
+"mango-sorbet": [
+"انبه شربت یخی",
+"Mango Sorbet"
 ],
 "marine-notes": [
 "نت‌های دریایی",
@@ -1229,17 +2397,53 @@ export const NOTE_NAMES = {
 "مصطکی",
 "Mastic"
 ],
+"mastic-absolute": [
+"مصطکی مطلق",
+"Mastic Absolute"
+],
 "mate": [
 "ماته",
 "Maté"
+],
+"mate-tea": [
+"ماته چای",
+"Maté Tea"
 ],
 "may-rose": [
 "رز ماه مه",
 "May Rose"
 ],
+"may-rose-absolute": [
+"مطلق رز ماه مه",
+"May Rose Absolute"
+],
+"mediterranean-woods": [
+"چوب‌ها مدیترانه‌ای",
+"Mediterranean Woods"
+],
 "melon": [
 "طالبی",
 "Melon"
+],
+"melon-blossom": [
+"طالبی شکوفه",
+"Melon Blossom"
+],
+"melon-sorbet": [
+"طالبی شربت یخی",
+"Melon Sorbet"
+],
+"mexican-chocolate": [
+"شکلات مکزیکی",
+"Mexican Chocolate"
+],
+"mexican-orange": [
+"پرتقال مکزیکی",
+"Mexican Orange"
+],
+"mexican-tuberose": [
+"گل مریم مکزیکی",
+"Mexican Tuberose"
 ],
 "milk": [
 "شیر",
@@ -1248,6 +2452,10 @@ export const NOTE_NAMES = {
 "mimosa": [
 "میموزا",
 "Mimosa"
+],
+"mimosa-absolute": [
+"میموزا مطلق",
+"Mimosa Absolute"
 ],
 "mineral-amber": [
 "آمبر معدنی",
@@ -1265,9 +2473,57 @@ export const NOTE_NAMES = {
 "آلوی میرابل",
 "Mirabelle Plum"
 ],
+"mock-orange": [
+"پرتقال بدلی",
+"Mock Orange"
+],
+"moldy-leather": [
+"چرم",
+"Moldy Leather"
+],
+"moroccan-artemisia": [
+"آرتمیزیا مراکشی",
+"Moroccan Artemisia"
+],
+"moroccan-grapefruit": [
+"گریپ‌فروت مراکشی",
+"Moroccan Grapefruit"
+],
+"moroccan-jasmine": [
+"یاس مراکشی",
+"Moroccan Jasmine"
+],
+"moroccan-lemon": [
+"لیمو مراکشی",
+"Moroccan Lemon"
+],
+"moroccan-mimosa": [
+"میموزا مراکشی",
+"Moroccan Mimosa"
+],
+"moroccan-mugwort": [
+"درمنه مراکشی",
+"Moroccan Mugwort"
+],
+"moroccan-neroli": [
+"نرولی مراکشی",
+"Moroccan Neroli"
+],
+"moroccan-oakmoss": [
+"خزهٔ بلوط مراکشی",
+"Moroccan Oakmoss"
+],
+"moroccan-orange": [
+"پرتقال مراکشی",
+"Moroccan Orange"
+],
 "moroccan-rose": [
 "رز مراکشی",
 "Moroccan Rose"
+],
+"morrocan-orange-blossom": [
+"شکوفهٔ پرتقال مراکشی",
+"Morrocan Orange Blossom"
 ],
 "moss": [
 "خزه",
@@ -1309,9 +2565,17 @@ export const NOTE_NAMES = {
 "ناگارموتا",
 "Nagarmotha"
 ],
+"nana-mint": [
+"نعنا نعناعی",
+"Nana Mint"
+],
 "narcissus": [
 "نرگس",
 "Narcissus"
+],
+"narcissus-absolute": [
+"نرگس مطلق",
+"Narcissus Absolute"
 ],
 "nashi-pear": [
 "گلابی ناشی",
@@ -1320,6 +2584,10 @@ export const NOTE_NAMES = {
 "nectarine": [
 "شلیل",
 "Nectarine"
+],
+"nepalese-sichuan-pepper": [
+"فلفل سیچوان نپالی",
+"Nepalese Sichuan Pepper"
 ],
 "neptune-grass": [
 "علف دریایی",
@@ -1337,6 +2605,14 @@ export const NOTE_NAMES = {
 "یاس شب‌بو",
 "Night-Blooming Jasmine"
 ],
+"nootka-cypress": [
+"سرو نوتکا",
+"Nootka Cypress"
+],
+"nut-grass": [
+"علف مغز",
+"Nut Grass"
+],
 "nutmeg": [
 "جوز هندی",
 "Nutmeg"
@@ -1344,6 +2620,10 @@ export const NOTE_NAMES = {
 "oak": [
 "بلوط",
 "Oak"
+],
+"oak-bark": [
+"بلوط پوست",
+"Oak Bark"
 ],
 "oak-wood": [
 "چوب بلوط",
@@ -1353,6 +2633,10 @@ export const NOTE_NAMES = {
 "خزهٔ بلوط",
 "Oakmoss"
 ],
+"oakmoss-absolute": [
+"خزهٔ بلوط مطلق",
+"Oakmoss Absolute"
+],
 "olive-blossom": [
 "شکوفهٔ زیتون",
 "Olive Blossom"
@@ -1360,6 +2644,22 @@ export const NOTE_NAMES = {
 "olive-wood": [
 "چوب زیتون",
 "Olive Wood"
+],
+"omani-cistus": [
+"سیستوس عمانی",
+"Omani Cistus"
+],
+"omani-frankincense": [
+"کُندر عمانی",
+"Omani Frankincense"
+],
+"omani-green-frankincense": [
+"کُندر عمانی سبز",
+"Omani Green Frankincense"
+],
+"omanian-ambergris": [
+"عنبر عمانی",
+"Omanian Ambergris"
 ],
 "operanide": [
 "اوپرانید",
@@ -1373,6 +2673,10 @@ export const NOTE_NAMES = {
 "پرتقال",
 "Orange"
 ],
+"orange-absolute": [
+"پرتقال مطلق",
+"Orange Absolute"
+],
 "orange-blossom": [
 "شکوفهٔ پرتقال",
 "Orange Blossom"
@@ -1380,6 +2684,14 @@ export const NOTE_NAMES = {
 "orange-blossom-absolute": [
 "مطلق شکوفهٔ پرتقال",
 "Orange Blossom Absolute"
+],
+"orange-brandy": [
+"پرتقال براندی",
+"Orange Brandy"
+],
+"orange-jessamine": [
+"پرتقال یاسمن",
+"Orange Jessamine"
 ],
 "orange-leaf": [
 "برگ پرتقال",
@@ -1405,6 +2717,22 @@ export const NOTE_NAMES = {
 "شربت بادام",
 "Orgeat Syrup"
 ],
+"oriental-lily": [
+"سوسن شرقی",
+"Oriental Lily"
+],
+"oriental-rose": [
+"رز شرقی",
+"Oriental Rose"
+],
+"oriental-spices": [
+"ادویه‌ها شرقی",
+"Oriental Spices"
+],
+"oriental-woods": [
+"چوب‌ها شرقی",
+"Oriental Woods"
+],
 "orris-absolute": [
 "مطلق زنبق",
 "Orris Absolute"
@@ -1420,6 +2748,10 @@ export const NOTE_NAMES = {
 "osmanthus": [
 "اسمانتوس",
 "Osmanthus"
+],
+"osmanthus-absolute": [
+"اسمانتوس مطلق",
+"Osmanthus Absolute"
 ],
 "oud": [
 "عود",
@@ -1441,9 +2773,21 @@ export const NOTE_NAMES = {
 "پاپیروس",
 "Papyrus"
 ],
+"paraguayan-bitter-orange": [
+"نارنج پاراگوئه‌ای",
+"Paraguayan Bitter Orange"
+],
+"paraguayan-gaiac-wood": [
+"چوب گایاک پاراگوئه‌ای",
+"Paraguayan Gaiac Wood"
+],
 "paraguayan-petigrain": [
 "پتی‌گرِن پاراگوئه",
 "Paraguayan Petitgrain"
+],
+"parma-violet": [
+"بنفشه پارمایی",
+"Parma Violet"
 ],
 "passion-flower": [
 "گل پشن",
@@ -1457,13 +2801,25 @@ export const NOTE_NAMES = {
 "پچولی",
 "Patchouli"
 ],
+"patchouli-orpur": [
+"پچولی",
+"Patchouli Orpur®"
+],
 "peach": [
 "هلو",
 "Peach"
 ],
+"peach-aldehyde": [
+"هلو آلدهید",
+"Peach Aldehyde"
+],
 "peach-blossom": [
 "شکوفهٔ هلو",
 "Peach Blossom"
+],
+"peach-juice": [
+"هلو آب",
+"Peach Juice"
 ],
 "peach-nectar": [
 "شهد هلو",
@@ -1476,6 +2832,18 @@ export const NOTE_NAMES = {
 "pear": [
 "گلابی",
 "Pear"
+],
+"pear-juice": [
+"گلابی آب",
+"Pear Juice"
+],
+"pear-leaf": [
+"گلابی برگ",
+"Pear Leaf"
+],
+"pear-nectar": [
+"گلابی شهد",
+"Pear Nectar"
 ],
 "pear-sorbet": [
 "شربت گلابی",
@@ -1513,9 +2881,17 @@ export const NOTE_NAMES = {
 "فلفل پیمنتو",
 "Pimento"
 ],
+"pimento-leaf": [
+"فلفل پیمنتو برگ",
+"Pimento Leaf"
+],
 "pine": [
 "کاج",
 "Pine"
+],
+"pine-balsam": [
+"بلسان کاج",
+"Pine Balsam"
 ],
 "pine-needle": [
 "سوزن کاج",
@@ -1525,9 +2901,25 @@ export const NOTE_NAMES = {
 "آناناس",
 "Pineapple"
 ],
+"pineapple-creme": [
+"آناناس خامه",
+"Pineapple Creme"
+],
 "pineapple-leaf": [
 "برگ آناناس",
 "Pineapple Leaf"
+],
+"pink-apple": [
+"سیب صورتی",
+"Pink Apple"
+],
+"pink-champagne": [
+"شامپاین صورتی",
+"Pink Champagne"
+],
+"pink-cyclamen": [
+"سیکلامن صورتی",
+"Pink Cyclamen"
 ],
 "pink-freesia": [
 "فریزیای صورتی",
@@ -1537,6 +2929,26 @@ export const NOTE_NAMES = {
 "گریپ‌فروت صورتی",
 "Pink Grapefruit"
 ],
+"pink-grapefruit-zest": [
+"گریپ‌فروت صورتی پوست",
+"Pink Grapefruit Zest"
+],
+"pink-guava": [
+"گواوا صورتی",
+"Pink Guava"
+],
+"pink-hibiscus": [
+"گل ختمی صورتی",
+"Pink Hibiscus"
+],
+"pink-lily-of-the-valley": [
+"سوسن صورتی",
+"Pink Lily Of The Valley"
+],
+"pink-orchid": [
+"ارکیده صورتی",
+"Pink Orchid"
+],
 "pink-peony": [
 "گل صدتومانی صورتی",
 "Pink Peony"
@@ -1545,9 +2957,41 @@ export const NOTE_NAMES = {
 "فلفل صورتی",
 "Pink Pepper"
 ],
+"pink-pepper-co2": [
+"فلفل صورتی عصارهٔ CO₂",
+"Pink Pepper Co2"
+],
+"pink-rose": [
+"رز صورتی",
+"Pink Rose"
+],
+"pink-tulip": [
+"لاله صورتی",
+"Pink Tulip"
+],
+"pipe-tobacco": [
+"توتون پیپ",
+"Pipe Tobacco"
+],
 "plum": [
 "آلو",
 "Plum"
+],
+"plum-blossom": [
+"آلو شکوفه",
+"Plum Blossom"
+],
+"plum-liqueur": [
+"آلو لیکور",
+"Plum Liqueur"
+],
+"plum-wood": [
+"آلو چوب",
+"Plum Wood"
+],
+"polynesian-vanilla": [
+"وانیل پلینزی",
+"Polynesian Vanilla"
 ],
 "pomarose": [
 "پومارز",
@@ -1556,6 +3000,10 @@ export const NOTE_NAMES = {
 "pomegranate": [
 "انار",
 "Pomegranate"
+],
+"pomegranate-blossom": [
+"انار شکوفه",
+"Pomegranate Blossom"
 ],
 "pot-marigold": [
 "همیشه‌بهار",
@@ -1573,13 +3021,53 @@ export const NOTE_NAMES = {
 "چوب‌های گران‌بها",
 "Precious Woods"
 ],
+"prickly-pear": [
+"گلابی خاردار",
+"Prickly Pear"
+],
+"primofiore-lemon": [
+"لیمو پریموفیوره",
+"Primofiore Lemon"
+],
+"provencal-blue-cedar": [
+"سدر پروانسی آبی",
+"Provençal Blue Cedar"
+],
 "provencal-lavender": [
 "اسطوخودوس پروانس",
 "Provençal Lavender"
 ],
+"provencal-lavender-absolute": [
+"اسطوخودوس پروانس مطلق",
+"Provençal Lavender Absolute"
+],
+"provencal-lavender-orpur": [
+"اسطوخودوس پروانس",
+"Provençal Lavender Orpur®"
+],
+"provencal-mimosa-absolute": [
+"میموزا پروانسی مطلق",
+"Provençal Mimosa Absolute"
+],
+"purple-basil": [
+"ریحان بنفش",
+"Purple Basil"
+],
 "purple-freesia": [
 "فریزیای بنفش",
 "Purple Freesia"
+],
+"purple-lilac": [
+"یاس بنفش بنفش",
+"Purple Lilac"
+],
+"purple-orchid": [
+"ارکیده بنفش",
+"Purple Orchid"
+],
+"purple-peony": [
+"گل صدتومانی بنفش",
+"Purple Peony"
 ],
 "quince": [
 "به",
@@ -1601,21 +3089,69 @@ export const NOTE_NAMES = {
 "برگ تمشک",
 "Raspberry Leaf"
 ],
+"raspberry-liqueur": [
+"تمشک لیکور",
+"Raspberry Liqueur"
+],
+"raspberry-macaron": [
+"تمشک ماکارون",
+"Raspberry Macaron"
+],
+"raspberry-sorbet": [
+"تمشک شربت یخی",
+"Raspberry Sorbet"
+],
 "red-apple": [
 "سیب سرخ",
 "Red Apple"
+],
+"red-bell-pepper": [
+"فلفل دلمه‌ای سرخ",
+"Red Bell Pepper"
 ],
 "red-berries": [
 "توت‌های سرخ",
 "Red Berries"
 ],
+"red-cedar": [
+"سدر سرخ",
+"Red Cedar"
+],
+"red-chili": [
+"فلفل تند سرخ",
+"Red Chili"
+],
 "red-currant": [
 "انگورفرنگی سرخ",
 "Red Currant"
 ],
+"red-delicious-apple": [
+"سیب سرخ دلیشز",
+"Red Delicious Apple"
+],
+"red-freesia": [
+"فریزیا سرخ",
+"Red Freesia"
+],
 "red-fruits": [
 "میوه‌های سرخ",
 "Red Fruits"
+],
+"red-ginger": [
+"زنجبیل سرخ",
+"Red Ginger"
+],
+"red-grapefruit": [
+"گریپ‌فروت سرخ",
+"Red Grapefruit"
+],
+"red-mandarin-orange": [
+"نارنگی سرخ",
+"Red Mandarin Orange"
+],
+"red-peach": [
+"هلو سرخ",
+"Red Peach"
 ],
 "red-peony": [
 "گل صدتومانی سرخ",
@@ -1629,6 +3165,10 @@ export const NOTE_NAMES = {
 "رز سرخ",
 "Red Rose"
 ],
+"red-thyme": [
+"آویشن سرخ",
+"Red Thyme"
+],
 "reseda": [
 "رزدا",
 "Reseda"
@@ -1641,9 +3181,33 @@ export const NOTE_NAMES = {
 "ریواس",
 "Rhubarb"
 ],
+"rhubarb-leaf": [
+"ریواس برگ",
+"Rhubarb Leaf"
+],
+"roasted-almond": [
+"بادام برشته",
+"Roasted Almond"
+],
+"roasted-apple": [
+"سیب برشته",
+"Roasted Apple"
+],
 "roasted-cocoa": [
 "کاکائوی برشته",
 "Roasted Cocoa"
+],
+"roasted-tonka-bean": [
+"دانهٔ تونکا برشته",
+"Roasted Tonka Bean"
+],
+"rock-sugar": [
+"شکر صخره‌ای",
+"Rock Sugar"
+],
+"roman-chamomile": [
+"بابونه رومی",
+"Roman Chamomile"
 ],
 "rosa-centifolia": [
 "رز صدپر",
@@ -1661,6 +3225,10 @@ export const NOTE_NAMES = {
 "مطلق رز",
 "Rose Absolute"
 ],
+"rose-attar": [
+"رز عطر",
+"Rose Attar"
+],
 "rose-hip": [
 "میوهٔ نسترن",
 "Rose Hip"
@@ -1668,6 +3236,14 @@ export const NOTE_NAMES = {
 "rose-leaf": [
 "برگ رز",
 "Rose Leaf"
+],
+"rose-milk": [
+"رز شیر",
+"Rose Milk"
+],
+"rose-oxide": [
+"رز اکسید",
+"Rose Oxide"
 ],
 "rose-water": [
 "گلاب",
@@ -1681,6 +3257,10 @@ export const NOTE_NAMES = {
 "رزماری",
 "Rosemary"
 ],
+"rosemary-blossom": [
+"رزماری شکوفه",
+"Rosemary Blossom"
+],
 "rosewood": [
 "چوب رز",
 "Rosewood"
@@ -1688,6 +3268,26 @@ export const NOTE_NAMES = {
 "rum": [
 "رام",
 "Rum"
+],
+"rum-absolute": [
+"رام مطلق",
+"Rum Absolute"
+],
+"rum-co2": [
+"رام عصارهٔ CO₂",
+"Rum Co2"
+],
+"rum-ether": [
+"رام اتر",
+"Rum Ether"
+],
+"russian-coriander": [
+"گشنیز روسی",
+"Russian Coriander"
+],
+"russian-leather": [
+"چرم روسی",
+"Russian Leather"
 ],
 "saffron": [
 "زعفران",
@@ -1701,9 +3301,17 @@ export const NOTE_NAMES = {
 "مریم‌گلی",
 "Sage"
 ],
+"sage-absolute": [
+"مریم‌گلی مطلق",
+"Sage Absolute"
+],
 "salt": [
 "نمک",
 "Salt"
+],
+"salted-caramel": [
+"کارامل نمکی",
+"Salted Caramel"
 ],
 "salty-notes": [
 "نت‌های شور",
@@ -1712,6 +3320,10 @@ export const NOTE_NAMES = {
 "sandalwood": [
 "صندل",
 "Sandalwood"
+],
+"scottish-pine": [
+"کاج اسکاتلندی",
+"Scottish Pine"
 ],
 "sea-breeze": [
 "نسیم دریا",
@@ -1741,6 +3353,18 @@ export const NOTE_NAMES = {
 "چوب سکویا",
 "Sequoia Wood"
 ],
+"sharry-baby-orchid": [
+"ارکیده شری کوچک",
+"Sharry Baby Orchid"
+],
+"siberian-stone-pine": [
+"کاج چتری سیبریایی",
+"Siberian Stone Pine"
+],
+"siberian-stone-pine-needle": [
+"کاج چتری سیبریایی سوزن",
+"Siberian Stone Pine Needle"
+],
 "sichuan-pepper": [
 "فلفل سیچوان",
 "Sichuan Pepper"
@@ -1757,21 +3381,69 @@ export const NOTE_NAMES = {
 "نارنگی سیسیلی",
 "Sicilian Mandarin"
 ],
+"sicilian-neroli": [
+"نرولی سیسیلی",
+"Sicilian Neroli"
+],
+"sicilian-orange": [
+"پرتقال سیسیلی",
+"Sicilian Orange"
+],
 "silver-birch": [
 "توس نقره‌ای",
 "Silver Birch"
+],
+"silver-sage": [
+"مریم‌گلی نقره‌ای",
+"Silver Sage"
 ],
 "smoke": [
 "دود",
 "Smoke"
 ],
+"smoked-leather": [
+"چرم دودی",
+"Smoked Leather"
+],
+"smoked-tea": [
+"چای دودی",
+"Smoked Tea"
+],
 "smoky-notes": [
 "نت‌های دودی",
 "Smoky Notes"
 ],
+"soft-woods": [
+"چوب‌ها نرم",
+"Soft Woods"
+],
 "solar-note": [
 "نت آفتابی",
 "Solar Note"
+],
+"somalian-frankincense": [
+"کُندر سومالیایی",
+"Somalian Frankincense"
+],
+"sour-milk": [
+"شیر",
+"Sour Milk"
+],
+"southern-magnolia": [
+"مگنولیا جنوبی",
+"Southern Magnolia"
+],
+"spanish-cistus": [
+"سیستوس اسپانیایی",
+"Spanish Cistus"
+],
+"spanish-cypress": [
+"سرو اسپانیایی",
+"Spanish Cypress"
+],
+"spanish-orange-blossom-absolute": [
+"مطلق شکوفهٔ پرتقال اسپانیایی",
+"Spanish Orange Blossom Absolute"
 ],
 "spearmint": [
 "نعنا سبز",
@@ -1785,13 +3457,37 @@ export const NOTE_NAMES = {
 "نت‌های ادویه‌ای",
 "Spicy Notes"
 ],
+"spike-lavender": [
+"اسطوخودوس سنبله‌ای",
+"Spike Lavender"
+],
 "spruce": [
 "نراد",
 "Spruce"
 ],
+"spruce-balsam": [
+"نراد بلسان",
+"Spruce Balsam"
+],
+"spruce-needle": [
+"نراد سوزن",
+"Spruce Needle"
+],
+"sri-lankan-nutmeg": [
+"جوز هندی سری لانکایی",
+"Sri Lankan Nutmeg"
+],
+"sri-lankan-vetiver": [
+"وتیور سری لانکایی",
+"Sri Lankan Vetiver"
+],
 "star-anise": [
 "بادیان",
 "Star Anise"
+],
+"star-jasmine": [
+"یاس ستاره‌ای",
+"Star Jasmine"
 ],
 "starfruit": [
 "کارامبولا",
@@ -1804,6 +3500,10 @@ export const NOTE_NAMES = {
 "stone-pine": [
 "کاج چتری",
 "Stone Pine"
+],
+"stone-pine-needle": [
+"سوزن کاج سنگی",
+"Stone Pine Needle"
 ],
 "strawberry": [
 "توت‌فرنگی",
@@ -1821,9 +3521,25 @@ export const NOTE_NAMES = {
 "شکر",
 "Sugar"
 ],
+"sugar-cane": [
+"شکر نیشکر",
+"Sugar Cane"
+],
+"sumatra-benzoin": [
+"بنزوئین سوماترایی",
+"Sumatra Benzoin"
+],
+"sumatra-nutmeg": [
+"جوز هندی سوماترایی",
+"Sumatra Nutmeg"
+],
 "sunflower": [
 "آفتابگردان",
 "Sunflower"
+],
+"sweet-acacia": [
+"اقاقیا شیرین",
+"Sweet Acacia"
 ],
 "sweet-notes": [
 "نت‌های شیرین",
@@ -1837,6 +3553,14 @@ export const NOTE_NAMES = {
 "تاگتس",
 "Tagetes"
 ],
+"tahitian-vanilla": [
+"وانیل تاهیتی",
+"Tahitian Vanilla"
+],
+"tahitian-vetiver": [
+"وتیور تاهیتی",
+"Tahitian Vetiver"
+],
 "taif-rose": [
 "رز طائف",
 "Taif Rose"
@@ -1844,6 +3568,10 @@ export const NOTE_NAMES = {
 "tamarind": [
 "تمر هندی",
 "Tamarind"
+],
+"tamarind-blossom": [
+"تمر هندی شکوفه",
+"Tamarind Blossom"
 ],
 "tangerine": [
 "نارنگی تانجرین",
@@ -1861,6 +3589,10 @@ export const NOTE_NAMES = {
 "چای",
 "Tea"
 ],
+"tea-rose": [
+"رز چای",
+"Tea Rose"
+],
 "teak": [
 "تیک",
 "Teak"
@@ -1873,6 +3605,14 @@ export const NOTE_NAMES = {
 "سدر تگزاس",
 "Texas Cedar"
 ],
+"thai-ginger": [
+"زنجبیل تایلندی",
+"Thai Ginger"
+],
+"thai-oud": [
+"عود تایلندی",
+"Thai Oud"
+],
 "thyme": [
 "آویشن",
 "Thyme"
@@ -1881,9 +3621,25 @@ export const NOTE_NAMES = {
 "تیارِه",
 "Tiaré"
 ],
+"tiger-orchid": [
+"ارکیده ببری",
+"Tiger Orchid"
+],
 "tobacco": [
 "توتون",
 "Tobacco"
+],
+"tobacco-absolute": [
+"توتون مطلق",
+"Tobacco Absolute"
+],
+"tobacco-flower": [
+"توتون گل",
+"Tobacco Flower"
+],
+"tobacco-leaf": [
+"توتون برگ",
+"Tobacco Leaf"
 ],
 "toffee": [
 "تافی",
@@ -1905,9 +3661,29 @@ export const NOTE_NAMES = {
 "مطلق دانهٔ تونکا",
 "Tonka Bean Absolute"
 ],
+"tonka-bean-syrup": [
+"دانهٔ تونکا شربت",
+"Tonka Bean Syrup"
+],
+"tonkin-musk": [
+"مشک تونکن",
+"Tonkin Musk"
+],
+"torch-ginger": [
+"زنجبیل مشعلی",
+"Torch Ginger"
+],
 "tree-moss": [
 "خزهٔ درخت",
 "Tree Moss"
+],
+"tropical-fruits": [
+"میوه‌ها گرمسیری",
+"Tropical Fruits"
+],
+"tropical-woods": [
+"چوب‌ها گرمسیری",
+"Tropical Woods"
 ],
 "true-lavender": [
 "اسطوخودوس اصیل",
@@ -1925,9 +3701,33 @@ export const NOTE_NAMES = {
 "لاله",
 "Tulip"
 ],
+"tulip-tree-wood": [
+"لاله درختی چوب",
+"Tulip Tree Wood"
+],
+"tunisian-neroli": [
+"نرولی تونسی",
+"Tunisian Neroli"
+],
+"tunisian-orange": [
+"پرتقال تونسی",
+"Tunisian Orange"
+],
+"tunisian-orange-blossom": [
+"پرتقال تونسی شکوفه",
+"Tunisian Orange Blossom"
+],
 "tunisian-orange-blossom-absolute": [
 "مطلق شکوفهٔ پرتقال تونسی",
 "Tunisian Orange Blossom Absolute"
+],
+"tunisian-petitgrain": [
+"پتی‌گرِن تونسی",
+"Tunisian Petitgrain"
+],
+"tunisian-rosemary": [
+"رزماری تونسی",
+"Tunisian Rosemary"
 ],
 "turkish-rose": [
 "رز ترکی",
@@ -1937,6 +3737,22 @@ export const NOTE_NAMES = {
 "مطلق رز ترکی",
 "Turkish Rose Absolute"
 ],
+"turkish-rose-otto-absolute": [
+"رز ترکی اتو مطلق",
+"Turkish Rose Otto Absolute"
+],
+"tuscan-cypress": [
+"سرو توسکانی",
+"Tuscan Cypress"
+],
+"tuscan-hyacinth": [
+"سنبل توسکانی",
+"Tuscan Hyacinth"
+],
+"tyrolean-oakmoss": [
+"خزهٔ بلوط تیرولی",
+"Tyrolean Oakmoss"
+],
 "vanilla": [
 "وانیل",
 "Vanilla"
@@ -1945,9 +3761,41 @@ export const NOTE_NAMES = {
 "مطلق وانیل",
 "Vanilla Absolute"
 ],
+"vanilla-blossom": [
+"وانیل شکوفه",
+"Vanilla Blossom"
+],
+"vanilla-cream": [
+"وانیل خامه",
+"Vanilla Cream"
+],
+"vanilla-milk": [
+"وانیل شیر",
+"Vanilla Milk"
+],
 "vanilla-orchid": [
 "ارکیدهٔ وانیل",
 "Vanilla Orchid"
+],
+"vanilla-praline": [
+"وانیل پرالین",
+"Vanilla Praliné"
+],
+"vanilla-sugar": [
+"وانیل شکر",
+"Vanilla Sugar"
+],
+"vanilla-tobacco": [
+"وانیل توتون",
+"Vanilla Tobacco"
+],
+"vanilla-vodka": [
+"وانیل ودکا",
+"Vanilla Vodka"
+],
+"venezuelan-tonka-bean": [
+"دانهٔ تونکا ونزوئلایی",
+"Venezuelan Tonka Bean"
 ],
 "vermouth": [
 "ورموت",
@@ -1960,6 +3808,14 @@ export const NOTE_NAMES = {
 "vetiver": [
 "وتیور",
 "Vetiver"
+],
+"vietnamese-oud": [
+"عود ویتنامی",
+"Vietnamese Oud"
+],
+"viginia-cedar-orpur": [
+"سدر ویرجینیایی",
+"Viginia Cedar Orpur®"
 ],
 "violet": [
 "بنفشه",
@@ -1981,13 +3837,29 @@ export const NOTE_NAMES = {
 "ریشهٔ بنفشه",
 "Violet Root"
 ],
+"violet-wood": [
+"بنفشه چوب",
+"Violet Wood"
+],
 "virginia-cedar": [
 "سدر ویرجینیا",
 "Virginia Cedar"
 ],
+"virginia-tobacco": [
+"توتون ویرجینیایی",
+"Virginia Tobacco"
+],
 "vodka": [
 "ودکا",
 "Vodka"
+],
+"water-hyacinth": [
+"سنبل آب",
+"Water Hyacinth"
+],
+"water-jasmine": [
+"یاس آب",
+"Water Jasmine"
 ],
 "water-lily": [
 "نیلوفر آبی",
@@ -2021,6 +3893,10 @@ export const NOTE_NAMES = {
 "شکوفه‌های سفید",
 "White Blossoms"
 ],
+"white-carnation": [
+"میخک گلی سفید",
+"White Carnation"
+],
 "white-cedar": [
 "سدر سفید",
 "White Cedar"
@@ -2029,9 +3905,29 @@ export const NOTE_NAMES = {
 "چوب سدر سفید",
 "White Cedarwood"
 ],
+"white-chocolate": [
+"شکلات سفید",
+"White Chocolate"
+],
+"white-currant": [
+"انگورفرنگی سفید",
+"White Currant"
+],
+"white-cyclamen": [
+"سیکلامن سفید",
+"White Cyclamen"
+],
+"white-freesia": [
+"فریزیا سفید",
+"White Freesia"
+],
 "white-honey": [
 "عسل سفید",
 "White Honey"
+],
+"white-hyacinth": [
+"سنبل سفید",
+"White Hyacinth"
 ],
 "white-iris": [
 "زنبق سفید",
@@ -2053,6 +3949,10 @@ export const NOTE_NAMES = {
 "سوسن سفید",
 "White Lily"
 ],
+"white-lotus": [
+"نیلوفر سفید",
+"White Lotus"
+],
 "white-moss": [
 "خزهٔ سفید",
 "White Moss"
@@ -2060,6 +3960,18 @@ export const NOTE_NAMES = {
 "white-musk": [
 "مشک سفید",
 "White Musk"
+],
+"white-narcissus": [
+"نرگس سفید",
+"White Narcissus"
+],
+"white-orchid": [
+"ارکیده سفید",
+"White Orchid"
+],
+"white-oud": [
+"عود سفید",
+"White Oud"
 ],
 "white-peach": [
 "هلوی سفید",
@@ -2077,6 +3989,10 @@ export const NOTE_NAMES = {
 "رز سفید",
 "White Rose"
 ],
+"white-rum": [
+"رام سفید",
+"White Rum"
+],
 "white-tea": [
 "چای سفید",
 "White Tea"
@@ -2084,6 +4000,22 @@ export const NOTE_NAMES = {
 "white-thyme": [
 "آویشن سفید",
 "White Thyme"
+],
+"white-tobacco": [
+"توتون سفید",
+"White Tobacco"
+],
+"white-tulip": [
+"لاله سفید",
+"White Tulip"
+],
+"white-vetiver": [
+"وتیور سفید",
+"White Vetiver"
+],
+"white-violet": [
+"بنفشه سفید",
+"White Violet"
 ],
 "white-woods": [
 "چوب‌های سفید",
@@ -2093,13 +4025,29 @@ export const NOTE_NAMES = {
 "توت‌های وحشی",
 "Wild Berries"
 ],
+"wild-jasmine": [
+"یاس وحشی",
+"Wild Jasmine"
+],
+"wild-lavender": [
+"اسطوخودوس وحشی",
+"Wild Lavender"
+],
 "wild-peach": [
 "هلوی وحشی",
 "Wild Peach"
 ],
+"wild-rhubarb": [
+"ریواس وحشی",
+"Wild Rhubarb"
+],
 "wild-rose": [
 "رز وحشی",
 "Wild Rose"
+],
+"williams-pear": [
+"گلابی ویلیامز",
+"Williams Pear"
 ],
 "wisteria": [
 "پیچ گلیسین",
@@ -2117,12 +4065,44 @@ export const NOTE_NAMES = {
 "نت‌های چوبی",
 "Woody Notes"
 ],
+"yellow-apple": [
+"سیب زرد",
+"Yellow Apple"
+],
+"yellow-freesia": [
+"فریزیا زرد",
+"Yellow Freesia"
+],
+"yellow-narcissus": [
+"نرگس زرد",
+"Yellow Narcissus"
+],
+"yellow-peony": [
+"گل صدتومانی زرد",
+"Yellow Peony"
+],
+"yemenite-frankincense": [
+"کُندر",
+"Yemenite Frankincense"
+],
 "ylang-ylang": [
 "یلانگ‌یلانگ",
 "Ylang-Ylang"
 ],
+"yugoslavian-oakmoss": [
+"خزهٔ بلوط یوگسلاوی",
+"Yugoslavian Oakmoss"
+],
 "yuzu": [
 "یوزو",
 "Yuzu"
+],
+"yuzu-zest": [
+"یوزو پوست",
+"Yuzu Zest"
+],
+"zanzibar-black-pepper": [
+"فلفل سیاه زنگباری",
+"Zanzibar Black Pepper"
 ]
 };

@@ -33,6 +33,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEX_PATH = os.path.join(ROOT, "tools", "note_lexicon.json")
+QUAL_PATH = os.path.join(ROOT, "tools", "note_qualifiers.json")
 OUT_DIR = os.path.join(ROOT, "src", "js", "data")
 
 FAMILIES = ["woody", "citrus", "floral", "sweet", "spicy", "oud", "aquatic"]
@@ -118,8 +119,46 @@ def slugify(s):
     return re.sub(r"-{2,}", "-", s)
 
 
-def parse_notes(row, lex):
-    """Return (tiers, kept, dropped) — only whitelisted notes survive."""
+def derive_note(raw, lex, quals, cache):
+    """Admit a variant of a note we already know.
+
+    'lavender absolute', 'italian lime' and 'bourbon vetiver' are the same
+    materials as lavender, lime and vetiver — same family, same allergens —
+    but the whitelist rejected all of them, and they were 62% of every real
+    note it dropped (689 of 1,110 instances). Matching the longest lexicon
+    entry that appears as a whole word recovers them with one rule instead of
+    488 hand-written entries.
+
+    Returns a lexicon-shaped entry [fa, en, family, family2?] or None. The
+    qualifier is translated when known and simply omitted when not: a note
+    reading 'لایم' instead of 'لایم ایتالیایی' is a small loss, dropping the
+    note entirely is a real one.
+    """
+    if raw in cache:
+        return cache[raw]
+    hit = None
+    for base in sorted(lex, key=len, reverse=True):
+        if re.search(r"(^|[ -])" + re.escape(base) + r"($|[ -])", raw):
+            hit = base
+            break
+    if not hit:
+        cache[raw] = None
+        return None
+    entry = lex[hit]
+    rest = re.sub(r"(^|[ -])" + re.escape(hit) + r"($|[ -])", " ", raw).strip()
+    words = [w for w in re.split(r"[ -]+", rest) if w]
+    fa_bits = [quals[w] for w in words if quals.get(w)]
+    fa = (entry[0] + " " + " ".join(fa_bits)).strip() if fa_bits else entry[0]
+    en = " ".join(w.capitalize() for w in re.split(r"[ -]+", raw) if w)
+    out = [fa, en] + list(entry[2:])
+    cache[raw] = out
+    return out
+
+
+def parse_notes(row, lex, quals, cache):
+    """Return (tiers, kept, dropped). Whitelisted notes pass as themselves;
+    variants of whitelisted notes pass through derive_note; anything else —
+    the fabricated tokens and the joke notes — is dropped."""
     tiers, kept, dropped = {}, [], 0
     for key, tier in (("Top_Notes", "top"), ("Middle_Notes", "heart"), ("Base_Notes", "base")):
         v = (row.get(key) or "NA").strip()
@@ -129,6 +168,8 @@ def parse_notes(row, lex):
                 raw = raw.strip().lower()
                 if not raw:
                     continue
+                if raw not in lex and derive_note(raw, lex, quals, cache):
+                    lex[raw] = cache[raw]          # admit it for the rest of the run
                 if raw in lex:
                     if raw not in out:
                         out.append(raw)
@@ -378,6 +419,10 @@ def dedupe_key(brand, name):
 def main(csv_path):
     lex = json.load(open(LEX_PATH, encoding="utf-8"))
     lex.pop("_README", None)
+    authored = len(lex)
+    quals = json.load(open(QUAL_PATH, encoding="utf-8"))
+    quals.pop("_README", None)
+    derived_cache = {}
 
     stats = Counter()
     used_notes = set()
@@ -406,7 +451,7 @@ def main(csv_path):
                 stats["drop_not_perfume"] += 1
                 continue
 
-            tiers, kept, dropped = parse_notes(row, lex)
+            tiers, kept, dropped = parse_notes(row, lex, quals, derived_cache)
             stats["notes_dropped"] += dropped
             if len(kept) < 3:
                 stats["drop_too_few_notes"] += 1
@@ -526,7 +571,9 @@ def main(csv_path):
         f"IMPORTED                    {stats['kept']}",
         f"  recommendable (picks)     {len(picks)}",
         f"  catalogue-only (rest)     {len(rest)}",
-        f"distinct notes used         {len(used_notes)} of {len(lex)} in the lexicon",
+        f"distinct notes used         {len(used_notes)}",
+        f"  authored in the lexicon   {authored}",
+        f"  admitted as variants      {sum(1 for v in derived_cache.values() if v)} (e.g. 'lavender absolute' -> lavender)",
         f"gender split                {Counter(r['gender'] for r in records)}",
         f"season split                {Counter(r['season'] for r in records)}",
         f"strength split              {Counter(r['strength'] for r in records)}",
