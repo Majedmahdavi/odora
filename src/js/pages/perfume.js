@@ -1,10 +1,11 @@
+import { perfumeBottle } from "../ui/perfumeBottle.js";
 import { t, getLang } from "../i18n/index.js";
 import { getPerfumeById } from "../data/perfumes.js";
 import { DESC_EN } from "../data/perfumesEn.js";
 import { getLibraryById, findLibraryById } from "../data/library.js";
 import { noteName } from "../data/noteLabel.js";
 import { FAMILIES } from "../data/families.js";
-import { bottleIcon, heartIcon, giftIcon } from "../ui/icons.js";
+import { heartIcon, giftIcon } from "../ui/icons.js";
 import { perfumeCard, wireFavButtons } from "../ui/perfumeCard.js";
 import { similarTo } from "../matching/index.js";
 import { estimateWearHours } from "../matching/notePhysics.js";
@@ -97,7 +98,7 @@ export async function renderPerfume(view, params) {
       <button class="pd-back" id="pdBack" type="button">‹ ${t("perfume.back")}</button>
 
       <div class="pd-hero">
-        <div class="pd-art">${bottleIcon()}</div>
+        <div class="pd-art">${perfumeBottle(pf, { interactive: true })}</div>
         <div class="pd-head">
           <span class="badge badge-${pf.gender}">${t(`gender.options.${pf.gender}.label`)}</span>
           <h1 class="pd-name latin">${pf.name}</h1>

@@ -1,5 +1,6 @@
+import { perfumeBottle } from "./perfumeBottle.js";
 import { t } from "../i18n/index.js";
-import { bottleIcon, heartIcon } from "./icons.js";
+import { heartIcon } from "./icons.js";
 import { getState, isFavorite, toggleFavorite } from "../state/store.js";
 import { navigate } from "../router.js";
 import { toast } from "./toast.js";
@@ -26,7 +27,7 @@ export function perfumeCard(pf, { fav = true } = {}) {
   return `
     <a class="perfume-card" href="#/perfume/${pf.id}">
       ${heart}
-      <div class="perfume-art">${bottleIcon("bottle-sm")}</div>
+      <div class="perfume-art">${perfumeBottle(pf, { fallbackClass: "bottle-sm" })}</div>
       <div class="perfume-info">
         <h3 class="perfume-name latin">${pf.name}</h3>
         <p class="perfume-brand latin">${pf.brand}</p>

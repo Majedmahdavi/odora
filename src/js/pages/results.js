@@ -1,8 +1,8 @@
+import { perfumeBottle } from "../ui/perfumeBottle.js";
 import { t, getLang } from "../i18n/index.js";
 import { getState, setState } from "../state/store.js";
 import { navigate } from "../router.js";
 import { recommend } from "../matching/index.js";
-import { bottleIcon } from "../ui/icons.js";
 import { toFaDigits } from "../utils/format.js";
 import { buildShareLink, decodeState } from "../utils/share.js";
 import { toast } from "../ui/toast.js";
@@ -186,7 +186,7 @@ function heroCard(item) {
   return `
     <article class="result-hero">
       <span class="result-top-badge">${t("results.topBadge")}</span>
-      <div class="result-hero-art">${bottleIcon("bottle-hero")}</div>
+      <div class="result-hero-art">${perfumeBottle(p, { fallbackClass: "bottle-hero" })}</div>
       <div class="result-hero-info">
         <div class="match-ring" style="--p:${item.percent}">
           <span class="ring-num latin">${toFaDigits(item.percent)}٪</span>
@@ -229,7 +229,7 @@ function resultRow(item, rank) {
   return `
     <a class="result-row" href="#/perfume/${p.id}">
       <span class="result-rank latin">${toFaDigits(rank)}</span>
-      <span class="result-row-art">${bottleIcon("bottle-row")}</span>
+      <span class="result-row-art">${perfumeBottle(p, { small: true, fallbackClass: "bottle-row" })}</span>
       <span class="result-row-info">
         <span class="result-row-name latin">${p.name}</span>
         <span class="result-row-brand latin">${p.brand}</span>

@@ -7,4 +7,9 @@ Desktop.ini
 # Python
 __pycache__/
 *.pyc
+
+# Generated hand-off artefacts — rebuilt on demand, not part of the site
 Odora-test-fork-*.zip
+Odora-Stage3-source.zip
+Odora-*.pdf
+ROBO-Blockers-fa.pdf

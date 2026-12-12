@@ -1,7 +1,7 @@
+import { perfumeBottle } from "../ui/perfumeBottle.js";
 import { t, getLang } from "../i18n/index.js";
 import { getPerfumeById } from "../data/perfumes.js";
 import { DESC_EN } from "../data/perfumesEn.js";
-import { bottleIcon } from "../ui/icons.js";
 import { navigate } from "../router.js";
 import { applyTheme } from "../ui/theme.js";
 
@@ -28,7 +28,7 @@ export function renderGift(view, params) {
         ${payload.m ? `<p class="gift-message">«${payload.m}»</p>` : ""}
 
         <div class="gift-perfume">
-          <div class="gift-art">${bottleIcon()}</div>
+          <div class="gift-art">${perfumeBottle(pf)}</div>
           <h2 class="perfume-name latin">${pf.name}</h2>
           <p class="perfume-brand latin">${pf.brand}</p>
           <p class="gift-desc">${desc}</p>

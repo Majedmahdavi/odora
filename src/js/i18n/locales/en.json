@@ -1,4 +1,5 @@
 {
+  "bottle": {"play": "Start rotation", "pause": "Pause rotation", "angle": "Bottle angle"},
   "meta": {
     "title": "Odora — Discover Your Scent"
   },
