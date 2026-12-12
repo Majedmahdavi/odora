@@ -60,4 +60,5 @@ export const QUIZ = [
     group: "practical",
     options: [{ id: "light" }, { id: "medium" }, { id: "strong" }],
   },
+  { id: "robo", type: "profile", group: "profile" },
 ];

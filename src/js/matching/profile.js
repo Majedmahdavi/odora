@@ -41,5 +41,6 @@ export function buildProfile(state = {}) {
     season: answers.season ?? "all",
     occasion: answers.occasion ?? null,
     strength: answers.strength ?? "medium",
+    robo: answers.robo ?? null,
   };
 }

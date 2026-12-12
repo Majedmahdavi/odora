@@ -1,0 +1,21 @@
+﻿molecule,cid,inchikey,functional_group_examples,boiling_point_c,vapor_pressure_25c_pa,evaporation_half_life_h,retention_index,note_class,note_class_method,source_name,source_url,retrieval_date,confidence
+alpha-terpineol,17100,WUOACPNHFRMFPN-UHFFFAOYSA-N,,219.5,5.3329,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/17100,2026-11-08,0.7
+ambroxide,10857465,YPZUZOLGGMJZJO-LQKXBSAESA-N,,,,,,,no_boiling_point_data,PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/10857465,2026-11-08,0.7
+benzyl acetate,8785,QUKGYYKBILRGFE-UHFFFAOYSA-N,,213.0,133.322,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/8785,2026-11-08,0.7
+beta-ionone,638014,PSQYTAPXSHCGMF-BQYQJAHWSA-N,,271.0,7.1994,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/638014,2026-11-08,0.7
+cinnamaldehyde,637511,KJPRLNWUNMBNBZ-QPJJXVBHSA-N,,253.0,,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/637511,2026-11-08,0.7
+citronellol,8842,QMVPMAAFGQKVCJ-UHFFFAOYSA-N,,224.0,5.3329,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/8842,2026-11-08,0.7
+coumarin,323,ZYGHJZDHTFUPRJ-UHFFFAOYSA-N,,301.71,1.3332,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/323,2026-11-08,0.7
+ethyl maltol,21059,YIKYNHJUKRTCJL-UHFFFAOYSA-N,,289.5,,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/21059,2026-11-08,0.7
+eucalyptol,2758,WEEGYLXZBRQIMU-UHFFFAOYSA-N,,176.0,253.3118,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/2758,2026-11-08,0.7
+eugenol,3314,RRAFCDWBNXTKKO-UHFFFAOYSA-N,,252.5,1.3332,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/3314,2026-11-08,0.7
+galaxolide,91497,ONKNPOPIGWHAQC-UHFFFAOYSA-N,,128.0,0.072,,,,bp_at_reduced_pressure_excluded_from_heuristic,PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/91497,2026-11-08,0.7
+geraniol,637566,GLZPCOQZEFWAFX-JXMROGBWSA-N,,230.0,3.9997,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/637566,2026-11-08,0.7
+heliotropin,8438,SATCULPHIDQDRE-UHFFFAOYSA-N,,263.0,133.322,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/8438,2026-11-08,0.7
+limonene,22311,XMGQYMWWDOXHJM-UHFFFAOYSA-N,,175.5,206.6491,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/22311,2026-11-08,0.7
+linalool,6549,CDOSHBSSFJOMGT-UHFFFAOYSA-N,,198.0,21.3315,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/6549,2026-11-08,0.7
+linalyl acetate,8294,UWKAYLJWKGQEPM-UHFFFAOYSA-N,,221.0,14.6654,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/8294,2026-11-08,0.7
+menthol,1254,NOOLISFMXDJSKH-UHFFFAOYSA-N,,214.6,133.322,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/1254,2026-11-08,0.7
+methyl dihydrojasmonate,102861,KVWWIYGFBYDJQC-UHFFFAOYSA-N,,110.5,,,,,bp_at_reduced_pressure_excluded_from_heuristic,PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/102861,2026-11-08,0.7
+phenylethyl alcohol,6054,WRMNZCZEMHIOCP-UHFFFAOYSA-N,,218.2,10.6658,,,heart,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/6054,2026-11-08,0.7
+vanillin,1183,MWOOGOJBHIARFG-UHFFFAOYSA-N,,285.0,133.322,,,base,"derived_heuristic_bp_threshold(<160 top,160-250 heart,>250 base)",PubChem,https://pubchem.ncbi.nlm.nih.gov/compound/1183,2026-11-08,0.7

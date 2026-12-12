@@ -1,0 +1,5 @@
+﻿matrix_id,row_feature,col_stimulus_dim,weight,alias_derivation,derivation,confidence,status,retrieval_date
+M_S_v0_aliased,amber,audio_pitch,-0.5,alias of warmth→amber (profile.SENSORY_FEATURE_ALIASES),lesson_example_doc03 C1 direction prior,0.3,PENDING_CALIBRATION,2026-11-10
+M_S_v0_aliased,amber,color_hue_red,0.5,alias of warmth→amber,lesson_example_doc03 C1,0.3,PENDING_CALIBRATION,2026-11-10
+M_S_v0_aliased,fresh,audio_pitch,0.5,alias of coolness→fresh,lesson_example_doc03 C1,0.3,PENDING_CALIBRATION,2026-11-10
+M_S_v0_aliased,fresh,color_hue_red,-0.3,inferred cool↔non-red; authored sign only,project team; no doc03 row — weakest prior,0.2,PENDING_CALIBRATION,2026-11-10

@@ -1,0 +1,11 @@
+﻿source_name,content,url,license_note,status,retrieval_date
+PubChem PUG REST + PUG View,"molecular properties, VP, BP",https://pubchem.ncbi.nlm.nih.gov/,public domain,ACTIVE-used-today,2026-11-08
+Parfumo via TidyTuesday 2024-12-10,"perfume catalog, accords, notes, ratings",https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-12-10,no explicit license; cite TidyTuesday+Parfumo,ACTIVE-used-today,2026-11-08
+NCBI E-utilities PubMed,literature abstracts,https://eutils.ncbi.nlm.nih.gov/,public,ACTIVE-used-today,2026-11-08
+Open-Meteo Archive API (ERA5),hourly historical weather,https://open-meteo.com/,CC BY 4.0 (attribution required),ACTIVE-used-today,2026-11-08
+NIST Chemistry WebBook,"Antoine constants, VP curves",https://webbook.nist.gov/chemistry/,public (NIST data is public domain; cite),CANDIDATE-for-DS-B1-extension,2026-11-08
+The Good Scents Company,odor descriptors per molecule,http://www.thegoodscentscompany.com/,check ToS before bulk use,CANDIDATE-for-DS-A4/A5,2026-11-08
+EUR-Lex 1223/2009 Annex III,EU fragrance allergens,https://eur-lex.europa.eu/,"official journal, reusable with attribution",ACTIVE-used-today,2026-11-08
+IFRA Standards,restricted materials,https://ifrafragrance.org/,free registration required,CANDIDATE-for-DS-A4 ifra_flag,2026-11-08
+FragDB / Hugging Face,143k perfume records,https://huggingface.co/datasets/FragDBnet/fragrance-database,check license,CANDIDATE-for-DS-A1-expansion,2026-11-08
+ORDB / OdorDB,odor receptor mapping,http://senselab.med.yale.edu/,academic,CANDIDATE-phase3-DS-H2,2026-11-08

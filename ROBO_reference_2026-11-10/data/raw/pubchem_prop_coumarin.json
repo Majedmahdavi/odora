@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 323,
+        "MolecularFormula": "C9H6O2",
+        "MolecularWeight": "146.14",
+        "ConnectivitySMILES": "C1=CC=C2C(=C1)C=CC(=O)O2",
+        "InChIKey": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N",
+        "XLogP": 1.4,
+        "TPSA": 26.3
+      }
+    ]
+  }
+}

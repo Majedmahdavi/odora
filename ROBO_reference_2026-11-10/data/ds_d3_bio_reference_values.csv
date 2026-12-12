@@ -1,0 +1,5 @@
+﻿bio_param,statistic,value,sd,n,citation,pmid,retrieval_date,confidence
+skin_ph,multicentre mean after 24h no cosmetics,4.93,0.45,330.0,Lambers H et al. (2006). Natural skin surface pH is on average below 5. Int J Cosmet Sci.,18489300,2026-11-08,0.8
+skin_ph,multicentre mean with cosmetic use,5.12,0.56,330.0,Lambers H et al. (2006),18489300,2026-11-08,0.8
+skin_ph,estimated natural skin surface pH,4.7,,330.0,Lambers H et al. (2006),18489300,2026-11-08,0.8
+skin_ph,literature range,,,,"Lambers 2006 review: reported values span pH 4.0-7.0, all acidic",18489300,2026-11-08,0.7

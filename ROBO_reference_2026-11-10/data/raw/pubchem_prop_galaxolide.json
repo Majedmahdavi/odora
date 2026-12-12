@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 91497,
+        "MolecularFormula": "C18H26O",
+        "MolecularWeight": "258.4",
+        "ConnectivitySMILES": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "InChIKey": "ONKNPOPIGWHAQC-UHFFFAOYSA-N",
+        "XLogP": 4.8,
+        "TPSA": 9.2
+      }
+    ]
+  }
+}

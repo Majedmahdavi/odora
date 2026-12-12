@@ -1,0 +1,64 @@
+{
+  "avoidance": {
+    "uncalibrated_seed": 3,
+    "N/A_pending_measurement": 7
+  },
+  "allergens": {
+    "scored_catalog": 39987,
+    "raw_note_pyramids": 29143,
+    "with_inferred_signal": 29099,
+    "limonene_flagged": 27899,
+    "label_verified": 0,
+    "unknown_policy": "No inference provides no ingredient clearance."
+  },
+  "context": {
+    "shape": [
+      2830,
+      7,
+      3
+    ],
+    "labels": [
+      "daily",
+      "party",
+      "work"
+    ],
+    "seasons": {
+      "all": 1304,
+      "cold": 725,
+      "warm": 801
+    },
+    "cp_error_by_component_bound": [
+      {
+        "components_at_most": 3,
+        "relative_error": 0.4856777092433118
+      },
+      {
+        "components_at_most": 6,
+        "relative_error": 0.3632760913570154
+      },
+      {
+        "components_at_most": 9,
+        "relative_error": 0.29317544411857777
+      },
+      {
+        "components_at_most": 12,
+        "relative_error": 0.21995428325740987
+      },
+      {
+        "components_at_most": 15,
+        "relative_error": 0.13069119490597933
+      }
+    ],
+    "exact_cp_error": 0.0,
+    "provenance": "Existing Odora library tags and seven family scores; suitability proxy, not context-specific wearer measurements."
+  },
+  "temperature_calibration": {
+    "rows": 0,
+    "complete_rows": 0,
+    "cold_or_ref": 0,
+    "warm": 0,
+    "design_rank_of_four": 0,
+    "passes_input_screen": false,
+    "purpose": "Necessary data checks for a subsequent fit; predictive validity needs held-out observations."
+  }
+}

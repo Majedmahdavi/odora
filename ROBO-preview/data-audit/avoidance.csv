@@ -1,0 +1,11 @@
+selection,label,status
+hospital_clinical,بیمارستان/محیط درمانی,uncalibrated_seed
+chlorine_detergent,کلر/شوینده,uncalibrated_seed
+soap_antiseptic,صابون/ضدعفونی,uncalibrated_seed
+smoke_burn,دود/سوختگی,N/A_pending_measurement
+medicine,دارو/سیرруп,N/A_pending_measurement
+insecticide_pest,سم/حشره‌کش,N/A_pending_measurement
+sour_milk,شیر ترش,N/A_pending_measurement
+moist_mold,رطوبت/کپک,N/A_pending_measurement
+fuel_solvent,بنزین/حلال,N/A_pending_measurement
+old_powder,پودر کهنه/نوستالژی منفی,N/A_pending_measurement

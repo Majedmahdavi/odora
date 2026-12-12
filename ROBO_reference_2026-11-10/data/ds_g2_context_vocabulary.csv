@@ -1,0 +1,7 @@
+﻿occasion,name_fa,default_daypart,season,social_proximity,context_id,typical_t_env_c,typical_humidity_pct,source_name,retrieval_date
+party,مهمانی,night,,close,1,,,authored from doc03 DS-G2 enums,2026-11-08
+work,محیط کار,day,,public,2,,,authored from doc03 DS-G2 enums,2026-11-08
+sport,ورزش,day,,public,3,,,authored from doc03 DS-G2 enums,2026-11-08
+casual,روزمره,day,,public,4,,,authored from doc03 DS-G2 enums,2026-11-08
+date,قرار,night,,intimate,5,,,authored from doc03 DS-G2 enums,2026-11-08
+funeral,رسمی/سوگ,day,,public,6,,,authored from doc03 DS-G2 enums,2026-11-08

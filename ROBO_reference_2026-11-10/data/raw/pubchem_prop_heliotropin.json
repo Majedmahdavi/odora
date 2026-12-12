@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 8438,
+        "MolecularFormula": "C8H6O3",
+        "MolecularWeight": "150.13",
+        "ConnectivitySMILES": "C1OC2=C(O1)C=C(C=C2)C=O",
+        "InChIKey": "SATCULPHIDQDRE-UHFFFAOYSA-N",
+        "XLogP": 1.1,
+        "TPSA": 35.5
+      }
+    ]
+  }
+}

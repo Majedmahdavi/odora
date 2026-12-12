@@ -1,0 +1,64 @@
+{
+  "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 637511,
+    "RecordTitle": "Cinnamaldehyde",
+    "Section": [
+      {
+        "TOCHeading": "Chemical and Physical Properties",
+        "Description": "Various chemical and physical properties that are experimentally determined for this compound.  See also the Safety and Hazard Properties section (if available), which has additional properties pertinent to chemical safety and hazards.",
+        "Section": [
+          {
+            "TOCHeading": "Experimental Properties",
+            "Description": "Various experimentally determined properties for this compound.  See also the Safety and Hazard Properties section (if available), which has additional properties pertinent to chemical safety and hazards.",
+            "Section": [
+              {
+                "TOCHeading": "Vapor Pressure",
+                "Description": "Vapor pressure (or equilibrium vapor pressure) is the pressure of a vapor in thermodynamic equilibrium with its condensed phases in a closed system.",
+                "URL": "https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_(Brown_et_al.)/11%3A_Liquids_and_Intermolecular_Forces/11.05%3A_Vapor_Pressure",
+                "Information": [
+                  {
+                    "ReferenceNumber": 83,
+                    "Description": "PEER REVIEWED",
+                    "Reference": [
+                      "Perry RH, Green D; Perry's Chemical Handbook. Physical and Chemical data. NY, NY: McGraw-Hill 6th ed (1984)"
+                    ],
+                    "ExtendedReference": [
+                      {
+                        "Citation": "Perry RH, Green D; Perry's Chemical Handbook. Physical and Chemical data. NY, NY: McGraw-Hill 6th ed (1984)",
+                        "Matched": {
+                          "PCLID": 900150794,
+                          "Citation": "Perry RH, Green D; Perry's Chemical Handbook. Physical and Chemical data. NY, NY: McGraw-Hill 6th ed (1984)"
+                        }
+                      }
+                    ],
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "2.89X10-2 mm Hg at 25 °C"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Reference": [
+      {
+        "ReferenceNumber": 83,
+        "SourceName": "Hazardous Substances Data Bank (HSDB)",
+        "SourceID": "209",
+        "Name": "CINNAMALDEHYDE",
+        "Description": "The Hazardous Substances Data Bank (HSDB) is a toxicology database that focuses on the toxicology of potentially hazardous chemicals. It provides information on human exposure, industrial hygiene, emergency handling procedures, environmental fate, regulatory requirements, nanomaterials, and related areas. The information in HSDB has been assessed by a Scientific Review Panel.",
+        "URL": "https://pubchem.ncbi.nlm.nih.gov/source/hsdb/209",
+        "LicenseURL": "https://www.nlm.nih.gov/web_policies.html",
+        "IsToxnet": true,
+        "ANID": 168
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+﻿question_id,question_fa,option_id,option_fa,numeric_value,value_semantics,consumer_matrix,derivation,confidence,status,retrieval_date
+Q1_audio,صدای خوشایند؟,bass,هم بم و عمیق,0.25,matched_frequency_norm_0_1,M_S (audio_pitch col),ad-hoc operator mapping made explicit 2026-11-10; TO BE REPLACED by matched-stimulus protocol per ds_c2 testdef,0.3,PENDING_CALIBRATION,2026-11-10
+Q1_audio,صدای خوشایند؟,mid,میانه,0.5,matched_frequency_norm_0_1,M_S (audio_pitch col),same as above,0.3,PENDING_CALIBRATION,2026-11-10
+Q1_audio,صدای خوشایند؟,high,زیر و روشن,0.75,matched_frequency_norm_0_1,M_S (audio_pitch col),same as above,0.3,PENDING_CALIBRATION,2026-11-10
+Q2_color,رنگ حالِ تو؟,blue_teal,آبی/فیروزه‌ای,0.15,matched_hue_norm_0_1 (hue_deg≈54/ s70 l50 wheel),M_S (color_hue_red col),ad-hoc mapping; red-anchor convention: 1=red,0.3,PENDING_CALIBRATION,2026-11-10
+Q2_color,رنگ حالِ تو؟,green,سبز,0.3,matched_hue_norm_0_1 (hue≈108),M_S,same,0.3,PENDING_CALIBRATION,2026-11-10
+Q2_color,رنگ حالِ تو؟,violet_pink,بنفش/صورتی,0.65,matched_hue_norm (hue≈234/330 blend),M_S,same,0.3,PENDING_CALIBRATION,2026-11-10
+Q2_color,رنگ حالِ تو؟,orange_red,نارنجی/قرمز,0.85,matched_hue_norm (hue≈306/0),M_S,same,0.3,PENDING_CALIBRATION,2026-11-10
+Q3_mood,حالت امروز؟,calm,آرامش,1,concept selector,QUALITATIVE_MAPPING (ds_c5),doc03 DS-C5 table,0.3,PENDING_SURVEY,2026-11-10
+Q3_mood,حالت امروز؟,energy,انرژی,1,concept selector,QUALITATIVE_MAPPING (ds_c5),doc03 DS-C5 table,0.3,PENDING_SURVEY,2026-11-10
+Q4_btype,مزاج؟,warm,گرمایی,1.3,"B_type in [0,2], 1=neutral",W_phys synergy term,traditional-iranian concept; anchors 0.7/1.0/1.3 ad-hoc; ML-calibratable,0.3,PENDING_CALIBRATION,2026-11-10
+Q4_btype,مزاج؟,neutral,معتدل,1.0,B_type neutral,W_phys,same,0.5,PENDING_CALIBRATION,2026-11-10
+Q4_btype,مزاج؟,cool,سرمایی,0.7,"B_type in [0,2]",W_phys,same,0.3,PENDING_CALIBRATION,2026-11-10
+Q5_diet,رژیم غالب؟,balanced,متعادل,0.0,diet offset,M_B (ds_d7 stub),Fialová 2016 direction only,0.3,PENDING,2026-11-10
+Q5_diet,رژیم غالب؟,protein,پروتئین‌محور,0.5,diet offset,M_B (ds_d7 stub),Fialová 2016 direction only,0.3,PENDING,2026-11-10
+Q5_diet,رژیم غالب؟,plant,گیاه‌محور,-0.5,diet offset,M_B (ds_d7 stub),Fialová 2016 direction only,0.3,PENDING,2026-11-10
+Q6_activity,فعالیت بدنی؟,low,کم,0.2,activity_norm_0_1,M_B (ds_d7 stub),ad-hoc anchors 0.2/0.5/0.8,0.3,PENDING,2026-11-10
+Q6_activity,فعالیت بدنی؟,medium,متوسط,0.5,activity_norm_0_1,M_B,same,0.3,PENDING,2026-11-10
+Q6_activity,فعالیت بدنی؟,high,زیاد,0.8,activity_norm_0_1,M_B,same,0.3,PENDING,2026-11-10

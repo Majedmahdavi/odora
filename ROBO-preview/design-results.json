@@ -1,0 +1,101 @@
+{
+  "input_directions_before_clipping": {
+    "rank": 6,
+    "accords": 24,
+    "interpretation": "Available linear seed directions cannot identify 24 independent preference coefficients."
+  },
+  "two_by_two_paired_design": [
+    {
+      "sd": 1.5,
+      "correlation": 0.3,
+      "effect": 0.5,
+      "paired_participants": 380,
+      "sufficient_at_300": false
+    },
+    {
+      "sd": 1.5,
+      "correlation": 0.3,
+      "effect": 1.0,
+      "paired_participants": 95,
+      "sufficient_at_300": true
+    },
+    {
+      "sd": 1.5,
+      "correlation": 0.6,
+      "effect": 0.5,
+      "paired_participants": 217,
+      "sufficient_at_300": true
+    },
+    {
+      "sd": 1.5,
+      "correlation": 0.6,
+      "effect": 1.0,
+      "paired_participants": 55,
+      "sufficient_at_300": true
+    },
+    {
+      "sd": 2.0,
+      "correlation": 0.3,
+      "effect": 0.5,
+      "paired_participants": 675,
+      "sufficient_at_300": false
+    },
+    {
+      "sd": 2.0,
+      "correlation": 0.3,
+      "effect": 1.0,
+      "paired_participants": 169,
+      "sufficient_at_300": true
+    },
+    {
+      "sd": 2.0,
+      "correlation": 0.6,
+      "effect": 0.5,
+      "paired_participants": 386,
+      "sufficient_at_300": false
+    },
+    {
+      "sd": 2.0,
+      "correlation": 0.6,
+      "effect": 1.0,
+      "paired_participants": 97,
+      "sufficient_at_300": true
+    }
+  ],
+  "synthetic_subsystem_weight_recovery": {
+    "truth": [
+      0.5,
+      0.2,
+      0.3
+    ],
+    "fit": [
+      0.501968579164159,
+      0.19725059673073275,
+      0.3007808241051082
+    ],
+    "observations": 10000,
+    "noise_sd": 2,
+    "scale": "unbounded continuous latent score"
+  },
+  "simulated_prior_transfer_mse": {
+    "prior": 0.040630206386413396,
+    "local": 0.013499312681203088,
+    "pooled": 0.010249722946569211
+  },
+  "avoidance_planning": {
+    "conservative_n_per_category_for_95pct_halfwidth_0.10": 97,
+    "assumption": "Independent participants; approximate simple random sample. Opt-in estimates apply to respondents.",
+    "hypothetical_prevalences": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "decisions_by_misfit_cost": {
+      "5": "static",
+      "10": "kronecker",
+      "25": "kronecker",
+      "100": "kronecker",
+      "200": "full"
+    }
+  }
+}

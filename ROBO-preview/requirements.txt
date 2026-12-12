@@ -1,0 +1,9 @@
+numpy==2.5.5
+pandas==2.3.0
+scipy==1.18.1
+scikit-learn==1.9.1
+tensorly==0.10.0
+rdkit==2026.9.2
+sympy==1.14.0
+pytest==9.0.2
+jdk4py==25.0.5.1

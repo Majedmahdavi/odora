@@ -9,6 +9,7 @@ import { loadLocale, t, getLang } from "./i18n/index.js";
 import { getState, setState } from "./state/store.js";
 import { register, setNotFound, startRouter, resolve } from "./router.js";
 import { applyTheme, getMode, toggleMode } from "./ui/theme.js";
+import { setMatcher } from "./matching/index.js";
 import { sunIcon, moonIcon, heartIcon, userIcon } from "./ui/icons.js";
 
 import { renderHome } from "./pages/home.js";
@@ -17,6 +18,7 @@ import { renderContact } from "./pages/contact.js";
 import { renderGender } from "./pages/gender.js";
 import { renderQuiz } from "./pages/quiz.js";
 import { renderResults } from "./pages/results.js";
+import { renderSignature } from "./pages/signature.js";
 import { renderCatalog } from "./pages/catalog.js";
 import { renderPerfume } from "./pages/perfume.js";
 import { renderFavorites } from "./pages/favorites.js";
@@ -148,6 +150,7 @@ function page(renderFn, scope = "general") {
 
 async function boot() {
   const { lang } = getState();
+  setMatcher("scentmatrix"); // ROBO Stage 1: temperature-aware + interpretable brain
   applyTheme("default"); // general palette + current mode; router sets per-route
   await loadLocale(lang);
 
@@ -167,6 +170,7 @@ async function boot() {
   register("/gender", page(renderGender, "gender"));
   register("/quiz", page(renderQuiz, "gender"));
   register("/results", page(renderResults, "gender"));
+  register("/signature", page(renderSignature, "gender"));
   register("/perfume/:id", page(renderPerfume, "self"));
   setNotFound(page(renderHome, "general"));
 

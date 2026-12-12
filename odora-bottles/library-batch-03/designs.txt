@@ -1,0 +1,201 @@
+# index | form | glass palette | cap | cap color | finish | short label
+0|rect|pale|round|grey|clear|POUR MONSIEUR
+1|round|blue|round|white|frost|LIGHT BLUE ITALIAN LOVE
+2|wide|pale|dome|navy|fluted|JAÏPUR HOMME
+3|wide|amber|round|gold|horse|EQUUS
+4|venice|sky|dome|clear|medallion|LA FENICE
+5|issey|amber|block|black|clear|NOIR AMBRÉ
+6|clive|black|crown|gold|gold-ink|X
+7|clive|green|crown|gold|gold-ink|1872
+8|wide|black|block|wood|leaf|LA YUQAWAM
+9|am-man|black|amouage|silver|silver-ink|MEMOIR
+10|roja|amber|jewel|gold|green-label|HARRODS
+11|kl|amber|block|black|clear|KL HOMME
+12|wide|red|block|black|dark-ink|FEELING MAN
+13|am-man|red|amouage|gold|gold-ink|JOURNEY
+14|prada|sky|round|silver|blue-floral|L’HOMME WATER SPLASH
+15|am-man|pale|amouage|silver|dark-ink|DIA
+16|rect|amber|block|black|dark-ink|WOMAN III
+17|round|silver|round|black|bands|RIVE GAUCHE
+18|ideal|amber|round|black|black-label|L’HOMME IDÉAL L’INTENSE
+19|clive|brown|crown|gold|gold-ink|L
+20|xerjoff|amber|spire|gold|gold-ink|HOMME
+21|rect|pale|round|taupe|dark-ink|ALLURE HOMME
+22|rect|pale|round|silver|green-label|CHOCOLATE MAN
+23|shl|black|minaret|gold|gold-ink|2022 GENERATION
+24|round|sky|round|gold|gold-ink|LIGHT BLUE FOREVER
+25|wide|sky|block|gold|dark-ink|POUR HOMME II
+26|ideal|pale|round|silver|paper|L’HOMME IDÉAL COLOGNE
+27|rect|white|round|white|dark-ink|ALLURE HOMME ÉDITION BLANCHE
+28|ysl|smoke|hex|black|silver-ink|LA NUIT FROZEN COLOGNE
+29|clive|brown|crown|gold|silver-ink|C
+30|flask|black|round|black|gold-ink|POUR HOMME PARFUM
+31|clive|gold|crown|gold|dark-ink|No.1
+32|rect|pale|block|silver|dark-ink|ORMONDE MAN
+33|am-woman|red|dome|silver|silver-ink|LYRIC
+34|rect|brown|block|black|gold-ink|POUR HOMME
+35|wide|amber|block|black|fluted|FENDI UOMO
+36|am-man|pale|amouage|white|fern|BRACKEN
+37|rect|clear|round|silver|dark-ink|ALLURE HOMME SPORT
+38|am-man|pale|amouage|gold|dark-ink|BELOVED
+39|ysl|smoke|hex|silver|dark-ink|L’HOMME ULTIME
+40|rect|sky|block|black|v-mark|V
+41|rect|amber|block|gold|black-label|POUR HOMME
+42|am-man|peach|amouage|copper|frost|OVERTURE
+43|rect|black|block|black|yellow-frame|MAN ABSOLUTE
+44|flask|amber|round|gold|fluted|ESCADA POUR HOMME
+45|armaf|black|block|gold|chain|CLUB DE NUIT INTENSE
+46|wide|green|round|silver|double-g|GUILTY ELIXIR
+47|am-man|yellow|amouage|white|sun|SUNSHINE
+48|prada|lavender|round|silver|silver-label|AMBER POUR HOMME
+49|rect|amber|block|brown|tartan|LONDON
+50|rect|amber|block|wood|wood-frame|CHAMADE HOMME
+51|tall|pale|block|black|dark-ink|CAPUCCI POUR HOMME
+52|faceted|pale|block|black|dark-ink|LANVIN FOR MEN
+53|versace|smoke|round|black|medallion|OUD NOIR
+54|ideal|mint|round|silver|paper|L’HOMME IDÉAL COOL
+55|clive|gold|crown|gold|dark-ink|No.1
+56|roja|amber|jewel|gold|gold-label|BERGDORF
+57|ysl|brown|hex|black|silver-ink|LA NUIT LE PARFUM
+58|roja|pale|jewel|gold|gold-label|DANGER
+59|boss-her|amber|block|gold|dark-ink|THE SCENT PRIVATE ACCORD
+60|rect|pink|block|black|dark-ink|FOR HER MUSC NOIR
+61|flask|pale|round|black|base-ribs|EAU POUR HOMME
+62|am-woman|green|dome|gold|gold-ink|EPIC
+63|can|black|round|black|silver-label|THE MAN SILVER
+64|issey|navy|block|black|gold-ink|OR ENCENS
+65|round|amber|round|silver|dark-ink|LOEWE POUR HOMME
+66|valentino|black|round|black|studs-gold|UOMO NOIR ABSOLU
+67|dior|pale|block|clear|stem|HOMME COLOGNE
+68|wide|amber|block|gold|black-frame|FERRÉ FOR MAN
+69|boss-her|brown|block|copper|silver-ink|THE SCENT ABSOLUTE
+70|round|pale|dome|black|paper|ROSE OF NO MAN’S LAND
+71|clive|green|crown|gold|gold-ink|1872
+72|rect|blue|block|black|sport|FILA FOR MEN
+73|faceted|mint|round|silver|dark-ink|BOGNER MAN
+74|flask|pale|round|silver|fluted-crest|GIORGIO FOR MEN
+75|am-man|violet|amouage|gold|gold-ink|MYTHS
+76|wide|green|block|silver|silver-ink|COVERI POUR HOMME
+77|wide|black|round|gold|leather|TRUSSARDI UOMO
+78|wide|pale|round|gold|lion|LALIQUE POUR HOMME
+79|tall|brown|round|gold|silver-ink|POUR FEMME INTENSE
+80|am-woman|pearl|dome|gold|iridescent|FATE
+81|valentino|amber|round|gold|studs-gold|UOMO
+82|flask|black|round|black|yellow-ink|HOMME ABSOLUTE
+83|flask|pale|round|silver|metal-base|CACHAREL POUR L’HOMME
+84|am-man|red|amouage|silver|silver-ink|LYRIC
+85|rect|cream|block|navy|marble-cap|BALENCIAGA POUR HOMME
+86|roja|amber|jewel|gold|green-label|H THE EXCLUSIVE
+87|am-man|pale|amouage|white|fern|BEACH HUT
+88|flask|pink|round|black|flame|HOMME HOT CONTACT
+89|asymmetric|pale|spray|silver|dark-ink|HOMME
+90|bvlgari|black|block|copper|gold-ink|MAN BLACK ORIENT
+91|ultra|red|integrated|silver|metal-frame|ULTRARED MAN
+92|wide|amber|round|black|black-label|ICEBERG MAN
+93|valentino|black|round|black|studs-gold|DONNA NOIR ABSOLU
+94|flask|yellow|round|silver|fluted|LAUDER FOR MEN
+95|rect|yellow|block|gold|red-ink|ORMONDE WOMAN
+96|roja|amber|jewel|gold|gold-label|RECKLESS
+97|bvlgari|black|block|gold|tribal|MAN IN BLACK ESSENCE
+98|roja|amber|jewel|gold|gold-label|51 POUR HOMME
+99|asymmetric|brown|spray|silver|silver-ink|HOMME PARFUM
+100|slender-round|pale|round|black|dark-ink|YOHJI HOMME
+101|asymmetric|blue|dome|grey|silver-ink|ARBEL POUR HOMME
+102|roja|pale|jewel|gold|gold-label|SCANDAL
+103|flask|black|round|gold|red-leather|CH MEN
+104|faceted|amber|round|silver|swirl|CLASSIC BLEND
+105|round|amber|round|black|paper|POUR HOMME
+106|tall|black|block|navy|gold-ink|VERSUS UOMO
+107|flask|amber|round|black|paper|WOW!
+108|roja|amber|jewel|gold|gold-label|FETISH
+109|rect|amber|block|black|embossed|NINO CERRUTI
+110|can|white|integrated|white|dark-ink|EMPORIO ARMANI WHITE
+111|rect|amber|block|red|silver-ink|POUR HOMME
+112|disc|white|round|white|star|UNE HISTOIRE DE FEMME
+113|valentino|red-black|round|black|studs-pink|UOMO BORN IN ROMA INTENSE
+114|rect|pale|round|silver|silver-label|LE 3e HOMME
+115|flask|blue|round|gold|rope|SET SAIL ST. BARTS
+116|faceted|pale|round|silver|ripple|EAU DE ROCHAS HOMME
+117|am-woman|pale|dome|gold|dark-ink|BELOVED
+118|rect|amber|slant|silver|dark-ink|MOODS UOMO
+119|flask|black|spray|black|neon|CK ONE SHOCK
+120|faceted|amber|block|black|dark-ink|AZZARO POUR HOMME
+121|can|white|integrated|white|dark-ink|EMPORIO ARMANI WHITE
+122|rect|amber|block|black|black-label|MAN CLASSIC
+123|flask|amber|round|silver|dark-ink|BURBERRY FOR MEN
+124|rect|pale|round|silver|paper|PATCHOULI HOMME
+125|rect|navy|block|navy|silver-ink|FOR HIM BLEU NOIR
+126|wide|amber|block|brown|gucci-band|GUCCI POUR HOMME
+127|oval|mint|dome|red|coil|ROMEO GIGLI
+128|am-woman|pearl|dome|silver|iridescent|PORTRAYAL
+129|xerjoff|black|spire|gold|gold-fleck|HOMME ANNIVERSARY
+130|rect|pale|block|black|fluted-paper|SPECIAL FOR GENTLEMEN
+131|bvlgari|black|block|gold|tribal|MAN IN BLACK
+132|capsule|silver|dome|silver|dark-ink|212 VIP MEN
+133|shl|white|minaret|gold|gold-ink|2022 GENERATION
+134|wide|brown|block|brown|silver-ink|EUPHORIA AMBER GOLD
+135|wide|clear|block|silver|dark-ink|POUR HOMME EXTRÊME
+136|faceted|amber|block|copper|gold-label|SIGNATURE POUR HOMME
+137|wide|pale|round|silver|chambers|GOOD LIFE
+138|rect|turquoise|block|clear|dark-ink|ARCIPELAGO DONNA
+139|am-woman|mint|dome|silver|dark-ink|CIEL
+140|drop|pale|spray|silver|dark-ink|ALEGRIA
+141|flask|amber|block|brown|horseshoe|SUPER FRAGRANCE
+142|rect|amber|block|white|frost|WOMAN PURE
+143|issey|blue|block|silver|silver-ink|L’EAU BLEUE D’ISSEY
+144|wide|amber|star|copper|kajal|KAJAL HOMME
+145|flask|pale|zebra|white|dark-ink|KENZO JUNGLE
+146|flask|pale|round|silver|dark-ink|UOMO?
+147|oil|pale|round|silver|gold-label|LE PARFAIT
+148|wide|pale|round|silver|dark-ink|TIFFANY FOR MEN
+149|wide|clear|block|silver|steps|HOMMAGE À L’HOMME
+150|flask|pale|round|silver|fluted|HERRERA FOR MEN
+151|oval|amber|loop|silver|dark-ink|VENDETTA
+152|flask|mint|block|silver|dark-ink|DUNE POUR HOMME
+153|rect|grey|block|brown|fluted|LAPIDUS POUR HOMME
+154|wide|mint|block|silver|dark-ink|HOMME L’EAU
+155|armaf|smoke|block|black|chain|URBAN MAN ELIXIR
+156|wide|amber|block|black|fendi-frame|FAN DI FENDI ASSOLUTO
+157|venice|black|dome|gold|mosaic|VENEZIA ESSENZA
+158|ysl|brown|hex|black|silver-ink|LA NUIT L’INTENSE
+159|flask|orange|integrated|orange|star-window|A*MEN ULTRA ZEST
+160|rect|pale|block|black|dark-ink|CARVEN HOMME
+161|sail|clear|sail|silver|dark-ink|SCULPTURE
+162|rect|amber|block|cream|dark-ink|WOMAN TWO
+163|clive|black|crown|gold|gold-ink|X
+164|can|black|round|black|blue-label|THE MAN COBALT
+165|wide|pale|block|gold|dark-ink|POUR FEMME
+166|faceted|brown|block|black|silver-ink|GINGER LOVER
+167|rect|pale|block|black|paper|PATCHOULI INTENSE
+168|dior|mint|block|clear|stem-red|HOMME SPORT
+169|rect|peach|block|black|paper|AVA FEMME
+170|waisted|navy|block|black|floral|CODE ULTIMATE
+171|rect|amber|round|gold|portrait|L’HOMME AUX GANTS
+172|wide|amber|round|gold|cut-glass|SAFARI
+173|cone|pink|integrated|silver|metal-base|ROCHAS MAN
+174|rect|amber|block|wood|leather|LADY CANNABIS
+175|faceted|amber|block|clear|frost|BOGNER WOMAN
+176|roja|amber|jewel|gold|gold-label|CREATION-R
+177|rect|blue|block|clear|silver-ink|BLU UOMO
+178|prada|navy|round|silver|saffiano|L’HOMME ABSOLU
+179|wide|amber|block|black|fendi-frame|FAN DI FENDI
+180|armaf|pink|block|gold|chain|CLUB DE NUIT WOMAN
+181|rect|amber|round|white|dark-ink|WOMAN No.1
+182|flask|amber|round|red|dark-ink|YSL POUR HOMME
+183|wave|violet|block|clear|silver-ink|EAU INDIGO
+184|flask|green|block|black|silver-ink|PACO RABANNE POUR HOMME
+185|flask|smoke|round|black|silver-ink|POUR HOMME
+186|round|amber|round|wood|gold-label|OUDH POUR FEMME
+187|wide|brown|block|black|gold-label|ENTEBAA
+188|rect|clear|block|black|dark-ink|CHIC FOR MEN
+189|wide|amber|block|black|black-frame|UOMO
+190|flask|gold|round|gold|dark-ink|JUST CAVALLI GOLD
+191|faceted|black|block|silver|silver-ink|NO ORDINARY MAN
+192|wide|white|integrated|white|dark-ink|GUCCI RUSH FOR MEN
+193|rect|pale|block|black|dark-ink|VERSACE L’HOMME
+194|rect|clear|block|brown|dark-ink|EVENTO UOMO
+195|faceted|pearl|block|black|white-base|UPPER TEN FOR HER
+196|rect|amber|block|black|paper|CUIRON
+197|oval|pale|round|silver|dark-ink|KITON MEN
+198|wide|yellow|round|navy|gold-ink|BOUCHERON POUR HOMME
+199|am-woman|gold|dome|gold|dark-ink|GOLD

@@ -1,0 +1,133 @@
+{
+  "training_molecules": 3523,
+  "fingerprint_bits": 1024,
+  "tuning": {
+    "split": "Murcko scaffold groups including one acyclic group",
+    "validation_mse_by_alpha": [
+      [
+        0.0268868403382057,
+        1.0
+      ],
+      [
+        0.017053952301425628,
+        10.0
+      ],
+      [
+        0.014810966693124202,
+        100.0
+      ]
+    ],
+    "chosen_alpha": 100.0
+  },
+  "lexicon": {
+    "unmapped_descriptors": [
+      "aldehydic",
+      "alliaceous",
+      "aromatic",
+      "beefy",
+      "brothy",
+      "cabbage",
+      "catty",
+      "cheesy",
+      "chicken",
+      "coumarinic",
+      "cucumber",
+      "dry",
+      "fatty",
+      "fermented",
+      "garlic",
+      "gasoline",
+      "hay",
+      "horseradish",
+      "ketonic",
+      "malty",
+      "meaty",
+      "metallic",
+      "odorless",
+      "oily",
+      "onion",
+      "popcorn",
+      "potato",
+      "radish",
+      "ripe",
+      "savory",
+      "sour",
+      "sulfurous",
+      "tomato",
+      "vegetable",
+      "waxy"
+    ],
+    "n_mapped": 78,
+    "explicit_local_aliases": {
+      "grassy": "green",
+      "plum": "fruity",
+      "orris": "powdery"
+    }
+  },
+  "same_independent_dream_group_baseline": {
+    "mean_r": 0.19211932941661308,
+    "per_descriptor": {
+      "Ammonia": 0.10926213515951329,
+      "Bakery": -0.13045400605105026,
+      "Burnt": 0.4303248493370186,
+      "Chemical": -0.19776110238474212,
+      "Cold": 0.2778808533688914,
+      "Decayed": 0.37317309045992164,
+      "Fish": 0.11727368998090795,
+      "Flower": 0.15262841511213876,
+      "Fruit": 0.48054808490371903,
+      "Grass": 0.1741756523472986,
+      "Musky": -0.027518126094033965,
+      "Spices": 0.43900425863665804,
+      "Sweaty": 0.3311631577397831,
+      "Sweet": 0.323317026624487,
+      "Warm": 0.21592024152975317,
+      "Wood": 0.004971049995544715
+    },
+    "n": 44
+  },
+  "reference_group_baseline_dream": {
+    "mean_r": 0.15710750926134953,
+    "evaluation": "Reference evaluator includes overlapping entities"
+  },
+  "fingerprint_dream": {
+    "n": 44,
+    "excluded_training_entities": 435,
+    "mean_r": 0.25555929242440323,
+    "per_descriptor": {
+      "Ammonia": 0.2714471774254974,
+      "Bakery": -0.03349906802190168,
+      "Burnt": 0.4365803179857175,
+      "Chemical": -0.04783557875398149,
+      "Cold": 0.05989960906080079,
+      "Decayed": 0.378461698833803,
+      "Fish": 0.26343098333862364,
+      "Flower": 0.16625745128192504,
+      "Fruit": 0.5833025233166359,
+      "Grass": 0.1373809430855429,
+      "Musky": 0.05283755535833324,
+      "Spices": 0.5738362320398954,
+      "Sweaty": 0.41623080396517265,
+      "Sweet": 0.5266744154954678,
+      "Warm": 0.12753406227445907,
+      "Wood": 0.17640955210446035
+    },
+    "molecule_bootstrap_95_mean_r": [
+      0.1522086214279951,
+      0.3222429178010536
+    ],
+    "molecule_bootstrap_95_gain_over_group_baseline": [
+      -0.028271526656654413,
+      0.1522336523864524
+    ],
+    "passes_reference_target": false
+  },
+  "goodscents": {
+    "n_structures_with_independent_labels": 25,
+    "per_accord": {
+      "sweet": 0.3916413405408331,
+      "floral": 0.6469330414495572
+    },
+    "coverage": "Available CID intersection only. DREAM structures reused; labels from GoodScents."
+  }
+}

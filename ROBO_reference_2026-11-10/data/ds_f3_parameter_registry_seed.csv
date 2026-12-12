@@ -1,0 +1,3 @@
+﻿param_id,matrix_id,indices,value,ci_low,ci_high,optimizer,training_dataset_refs,objective_value,version,trained_at,owner,retrieval_date,provenance
+alpha_env_body,W_int,"(0,1)",0.5,,,none_yet,,,v0-lesson-starting-point,,ML,2026-11-08,"lesson_example_doc03 (alpha=0.5 is prescribed STARTING point, not a result)"
+beta_body_env,W_int,"(1,0)",0.5,,,none_yet,,,v0-lesson-starting-point,,ML,2026-11-08,lesson_example_doc03 (starting point)

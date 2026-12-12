@@ -1,0 +1,5 @@
+﻿trauma_type_id,feature,mask_weight,mask_weight_sd,n_sample,derivation,confidence,status,retrieval_date,source_name
+chlorine_detergent,cold_aromatic,0.1,,,"lesson_example_doc03 (DS-E1/DS-C5 prescribed values; soft-suppression=0.1, removal=0.0)",0.3,PENDING_SURVEY_CALIBRATION,2026-11-08,docs/03_DATA_REQUIREMENTS.md (master conversation examples)
+soap_antiseptic,soapy,0.0,,,"lesson_example_doc03 (DS-E1/DS-C5 prescribed values; soft-suppression=0.1, removal=0.0)",0.3,PENDING_SURVEY_CALIBRATION,2026-11-08,docs/03_DATA_REQUIREMENTS.md (master conversation examples)
+hospital_clinical,metallic,0.7,,,"lesson_example_doc03 (DS-E1/DS-C5 prescribed values; soft-suppression=0.1, removal=0.0)",0.3,PENDING_SURVEY_CALIBRATION,2026-11-08,docs/03_DATA_REQUIREMENTS.md (master conversation examples)
+hospital_clinical,antiseptic,0.5,,,"lesson_example_doc03 (DS-E1/DS-C5 prescribed values; soft-suppression=0.1, removal=0.0)",0.3,PENDING_SURVEY_CALIBRATION,2026-11-08,docs/03_DATA_REQUIREMENTS.md (master conversation examples)

@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 21059,
+        "MolecularFormula": "C7H8O3",
+        "MolecularWeight": "140.14",
+        "ConnectivitySMILES": "CCC1=C(C(=O)C=CO1)O",
+        "InChIKey": "YIKYNHJUKRTCJL-UHFFFAOYSA-N",
+        "XLogP": 0.8,
+        "TPSA": 46.5
+      }
+    ]
+  }
+}

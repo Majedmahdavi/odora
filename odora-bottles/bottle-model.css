@@ -1,0 +1,275 @@
+@import url('./library-batch-03/library-model.css');
+/* Finishes restricted to profiles compared against reference photos. */
+.finish-dior-stem .library-body .surface {background:linear-gradient(90deg,transparent 43%,#191918 44% 56%,transparent 57%),linear-gradient(#a9771d,#e3c777);border:3px solid #d4d6c799;}
+.finish-dior-stem .library-label {background:#151717;color:#dadbd3;}
+.finish-explorer-review .library-body .cylinder-side {background:linear-gradient(#b4bdb7 0 3%,#191e1d 4% 81%,#a1aaa4 82% 86%,#c4cec5 88%);}
+.finish-fahrenheit-review .library-body .library-lathe-face {background-image:linear-gradient(#25141b 0%,#7e1422 40%,#bb2925 65%,#edc03d 94%)!important;}
+.finish-carbon-review .library-body .surface {background:linear-gradient(90deg,transparent 42%,#a91e26 43% 57%,transparent 58%),linear-gradient(#657171 0 53%,#15191c 54%);}
+.finish-carbon-review .library-label {color:#eee;max-width:70px;}
+.finish-opium-review .library-body .surface {background:radial-gradient(#acabb459 .5px,transparent 1px) 0 0/4px 4px,#15141b;}
+.finish-opium-review .library-label {border:4px solid #be8c91;border-radius:50%;background:#e6bcb9;color:#40363a;padding:3px;}
+.finish-rouge-review .library-label {background:#7d1923;color:#dbc68b;border:1px solid #c7a756;}
+.finish-wanted-review .library-body .cylinder-side {background:linear-gradient(#b1b8b5 0 58%,#808985 59% 63%,#d7b65c 64% 92%,#dde1d0 93%);}
+.finish-spice-review .library-body .surface {background:linear-gradient(#b9c2b6 0 12%,#434c42 13% 18%,#a6b0a0 19% 32%,#1e2420 33% 63%,#c0c9b7 64% 78%,#4e594a 79% 84%,#b0b8a5 85%);}
+.finish-asad-review .library-body .surface {background:linear-gradient(#ba9c4d 0 2%,#111414 3% 19%,#c8a853 20% 23%,#101313 24% 44%,#bd9b4d 45% 49%,#121514 50% 57%,#c1a14f 58% 63%,#141715 64%);}
+.finish-fantasy-review .library-body .library-lathe-face {background-image:radial-gradient(#e8cf88 .8px,transparent 1.2px),linear-gradient(var(--color),var(--light));}
+.finish-angels-review .library-cap .cylinder-side {background:linear-gradient(135deg,#e9ede3,#a4b2a7 45%,#ecede6 47%,#b0bdb4);}
+.finish-angels-review .library-label {background:#b29551;color:#f0e7c8;}
+.model {
+  position:relative;
+  width:140px;
+  height:210px;
+  transform-style:preserve-3d;
+  transform:rotateX(-8deg) rotateY(-18deg);
+  animation:spin 24s linear infinite;
+  animation-play-state:paused
+}
+.running .visible .model {
+  animation-play-state:running
+}
+@keyframes spin {
+  from {
+  transform:rotateX(-8deg) rotateY(-18deg)
+}
+to {
+  transform:rotateX(-8deg) rotateY(342deg)
+}
+
+}
+.part {
+  position:absolute;
+  inset:0;
+  transform-style:preserve-3d
+}
+.surface,.edge,.cylinder-side,.disc {
+  position:absolute;
+  backface-visibility:hidden
+}
+.surface {
+  background:linear-gradient(115deg,#ffffff65,transparent 20%,#0003 48%,#ffffff25 70%,#0004),linear-gradient(var(--color),var(--light));
+  border:1px solid #ffffff40
+}
+.edge {
+  background:linear-gradient(90deg,var(--light),var(--color));
+  transform-origin:0 0;
+  backface-visibility:visible
+}
+.cylinder-side {
+  background:linear-gradient(var(--color),var(--light));
+  border-top:1px solid #ffffff40;
+  border-bottom:3px solid #ffffff35
+}
+.disc {
+  border-radius:50%;
+  background:var(--color);
+  border:1px solid #ffffff35
+}
+.bottle-label {
+  position:absolute;
+  left:25px;
+  top:100px;
+  width:90px;
+  text-align:center;
+  font:9px Georgia;
+  color:#f5efe1;
+  backface-visibility:hidden;
+  direction:ltr;
+  padding:7px 3px;
+  overflow-wrap:anywhere
+}
+.bottle-label strong {
+  display:block;
+  font-size:11px;
+  line-height:1.4;
+  margin:4px 0
+}
+.bottle-label small {
+  font-size:6px
+}
+.paper .bottle-label,.replica .bottle-label {
+  background:#eee9dc;
+  color:#292c29;
+  border:1px solid #7776
+}
+.band .bottle-label {
+  background:#161a19;
+  color:#e8e4d7
+}
+.burgundy .bottle-label {
+  background:#6e1c29;
+  color:#e3c88c
+}
+.red .bottle-label {
+  background:#952e25;
+  color:white
+}
+.gold .bottle-label,.ornament .bottle-label {
+  border:1px solid #c3a357;
+  color:#ead49b
+}
+.oval .bottle-label {
+  border:3px double #1d2520;
+  border-radius:50%;
+  background:#ebe8da;
+  color:#1d2520
+}
+.window .bottle-label {
+  border-radius:50%;
+  background:#c18b80;
+  width:66px;
+  height:66px;
+  left:37px;
+  padding-top:16px
+}
+.stripes .surface {
+  background:repeating-linear-gradient(0deg,transparent 0 19px,#d7efdf99 20px 24px),linear-gradient(var(--color),var(--light))
+}
+.greek .surface {
+  border:5px double #9cd5c080
+}
+.jewels .surface {
+  background:radial-gradient(circle,#e9d891 1px,transparent 2px) 0 0/20px 22px,linear-gradient(var(--color),var(--light))
+}
+.corset .surface {
+  background:repeating-linear-gradient(90deg,transparent 0 13px,#eee6d366 14px 15px),linear-gradient(var(--color),var(--light))
+}
+.fluted .cylinder-side {
+  border-inline-start:1px solid #fff6
+}
+.bow-decoration {
+  position:absolute;
+  left:33px;
+  top:52px;
+  width:74px;
+  height:27px;
+  background:#c4b7aa;
+  clip-path:polygon(0 0,50% 35%,100% 0,100% 100%,50% 65%,0 100%);
+  transform:translateZ(27px)
+}
+.flower {
+  position:absolute;
+  width:31px;
+  height:31px;
+  background:#f6f0d8;
+  border-radius:40%;
+  border:8px dotted white;
+  top:20px;
+  left:55px;
+  transform:translateZ(19px)
+}
+.flower:nth-last-child(2) {
+  left:28px;
+  top:32px;
+  rotate:-25deg
+}
+.flower:last-child {
+  left:81px;
+  top:30px;
+  rotate:25deg
+}
+.y-decoration {
+  position:absolute;
+  left:37px;
+  top:87px;
+  font:70px Georgia;
+  color:#c6ac6b;
+  transform:translateZ(29px);
+  backface-visibility:hidden
+}
+.leaf-decoration {
+  position:absolute;
+  left:58px;
+  top:154px;
+  width:30px;
+  height:27px;
+  background:#cfb762;
+  border-radius:0 80%;
+  transform:translateZ(27px)
+}
+.label-strip {
+  position: absolute;
+  overflow: hidden;
+  backface-visibility: hidden;
+  direction: ltr;
+}
+.bottle-label.fitted-label {
+  top: 0;
+  padding: 7px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font: 6px/1.3 Arial, sans-serif;
+  overflow: hidden;
+  overflow-wrap: normal;
+  border-radius: 0;
+}
+.bottle-label.fitted-label strong {
+  font: 8px/1.3 Georgia, serif;
+  margin: 4px 0 0;
+  max-width: 100%;
+  text-wrap: balance;
+}
+.bottle-label.fitted-label span {
+  max-width: 100%;
+  text-wrap: balance;
+}
+.bottle-label.laboratory-label {
+  align-items: flex-start;
+  text-align: left;
+  padding: 6px;
+  font-family: monospace;
+}
+.bottle-label.laboratory-label strong {
+  font: bold 8px/1.2 monospace;
+  border-top: 1px solid #34382e;
+  padding-top: 5px;
+}
+.bottle-label.kilian-label {
+  background: #211a11;
+  color: #e8cf8a;
+  border: 1px solid #c6a765;
+}
+.bottle-label.ford-label {
+  background: #b89b58;
+  color: #241a11;
+  border: 1px solid #e4cf91;
+  font-size: 7px;
+}
+.bottle-label.ford-label strong {
+  font: 7px/1.4 Arial, sans-serif;
+  letter-spacing: .4px;
+}
+.shoe-trim {
+  position: absolute;
+  left: 23px;
+  top: 163px;
+  font: 12px Georgia, serif;
+  color: #d6b55f;
+  transform: translateZ(18.2px) rotateZ(-20deg);
+  backface-visibility: hidden;
+}
+.shoe-opening {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 23px;
+  height: 26px;
+  border: 3px solid #253755;
+  border-radius: 50%;
+  background: #030711;
+  transform-origin: center;
+}
+.bottle-label.compact-label {
+  padding: 5px 2px;
+  font-size: 5px;
+}
+.bottle-label.compact-label strong {
+  font-size: 6px;
+}
+.smooth-shoe .edge {
+  background: var(--color);
+}
+.smooth-shoe .surface {
+  border: 0;
+}

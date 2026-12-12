@@ -1,0 +1,16 @@
+﻿ref_id,pmid,citation,topic_tags,fills_which_matrix,abstract_fetched,source_url,retrieval_date
+1,21264748.0,Spence C. (2011). Crossmodal correspondences: a tutorial review. Atten Percept Psychophys 73:971-995.,crossmodal; M_S priors,"DS-C1, DS-C4",True,https://pubmed.ncbi.nlm.nih.gov/21264748/,2026-11-08
+2,21852708.0,"Crisinel AS, Spence C. (2012). A fruity note: crossmodal associations between odors and musical notes. Chem Senses.",odor-pitch,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/21852708/,2026-11-08
+3,23118203.0,"Hanson-Vaux G, Crisinel AS, Spence C. (2013). Smelling shapes. Chem Senses.",odor-shape,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/23118203/,2026-11-08
+4,23463615.0,"Crisinel AS, Spence C. (2013). Odors, musical notes, and geometrical shapes. Psychon Bull Rev.",review odor correspondences,"DS-C1, DS-C4",True,https://pubmed.ncbi.nlm.nih.gov/23463615/,2026-11-08
+5,8837406.0,"Gilbert AN, Martin R, Kemp SE. (1996). Cross-modal correspondence between vision and olfaction: the color of smells. Am J Psychol.",odor-color,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/8837406/,2026-11-08
+6,9100340.0,"Kemp SE, Gilbert AN. (1997). Odor intensity and color lightness. Am J Psychol.",odor intensity-color lightness,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/9100340/,2026-11-08
+7,21163913.0,Seo HS et al. (2011). Auditory-olfactory integration. Chem Senses.,sound-odor hedonics,"DS-C1, DS-C2 design",True,https://pubmed.ncbi.nlm.nih.gov/21163913/,2026-11-08
+8,24368256.0,Seo HS et al. (2014). Congruent sound can modulate odor pleasantness. Chem Senses.,sound-odor congruency,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/24368256/,2026-11-08
+9,25506332.0,Velasco C et al. (2014). Crossmodal effect of music and odor pleasantness. Front Psychol.,music-odor quality,DS-C1,True,https://pubmed.ncbi.nlm.nih.gov/25506332/,2026-11-08
+10,18489300.0,Lambers H et al. (2006). Natural skin surface pH is on average below 5. Int J Cosmet Sci.,skin pH reference values,DS-D3,True,https://pubmed.ncbi.nlm.nih.gov/18489300/,2026-11-08
+11,26551789.0,Fialová J et al. (2016). Garlic and axillary body odour hedonics. Appetite.,diet-body odor,"DS-D1, DS-D2",True,https://pubmed.ncbi.nlm.nih.gov/26551789/,2026-11-08
+12,31130296.0,(2019). Complete caloric restriction and body odour quality. Physiol Behav.,diet-body odor,DS-D2,True,https://pubmed.ncbi.nlm.nih.gov/31130296/,2026-11-08
+13,,Strang G. (2019). Linear Algebra and Learning from Data. Wellesley-Cambridge.,"SVD, normalization",methodology all matrices,False,,2026-11-08
+14,,"Buck LB, Axel R. (1991; Nobel 2004). Combinatorial odor coding by olfactory receptors. Cell.",OR coding,"DS-H2, DS-D5",False,,2026-11-08
+15,,Axler S. Linear Algebra Done Right. Springer.,"subspaces, projections","framework ⊕, P=A(AᵀA)⁻¹Aᵀ",False,,2026-11-08

@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "command": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "ROBO_reference_2026-11-10/tests",
+        "--tb=line"
+      ],
+      "exit_code": 0,
+      "stdout": "........................................................................ [ 37%]\n........................................................................ [ 75%]\n..............................................                           [100%]\n190 passed in 5.59s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/smoke.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS: 39,987 perfumes, 24 accords\nWarm / calm\n  Cara — Farmacia SS. Annunziata: 0.6596\n  Olfactories - Babylon — Prada: 0.5480\n  Sweet Agarwood — Duftanker MGO Duftmanufaktur: 0.5168\nBright / cool\n  Fraîcheur Lavande — Parfums Christine Darvin: 0.5820\n  Love Rock! — Shakira: 0.5789\n  Bohemian Spirit — Lurker & Strange: 0.5749\nBright / cool, soap avoidance\n  Sheer — Skinn by Titan: 0.3283\n  Potion Dsquared² 2011 After Shave — Dsquared²: 0.3252\n  La Baguette — Fendi: 0.3221\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/verify_study.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS: 20 stimuli, 21 questions, 4 models, 2929 current Odora IDs, deduplicated feedback\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/molecular_ml.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS execution; DREAM mean r 0.25555929242440323 target met False GoodScents structures 25\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/predict_molecule.py",
+        "CCO"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"canonical_smiles\": \"CCO\",\n  \"raw_accord_predictions\": {\n    \"sweet\": 0.10274517475018348,\n    \"spicy\": 0.011852346910486256,\n    \"floral\": 0.022792598921163358,\n    \"woody\": 0.01200276933238245,\n    \"fresh\": 0.03969273432015738,\n    \"fruity\": 0.12835902649908698,\n    \"citrus\": 0.031362773669345846,\n    \"green\": 0.10355769583518888,\n    \"powdery\": -0.0015862716976586739,\n    \"synthetic\": 0.13727925448163963,\n    \"oriental\": 0.0,\n    \"gourmand\": 0.12215086624286936,\n    \"creamy\": 0.033376286023467094,\n    \"resinous\": -0.006309191539545519,\n    \"aquatic\": 0.0,\n    \"smoky\": 0.04661972856767432,\n    \"leathery\": 0.0037873141697450595,\n    \"earthy\": 0.042540639091085714,\n    \"animal\": 0.04539592847898221,\n    \"chypre\": 0.0,\n    \"fougere\": 0.0,\n    \"musky\": -0.005537336498613115,\n    \"amber\": -7.451590595527568e-05,\n    \"vanillic\": 0.0161116642691008\n  },\n  \"status\": \"Experimental prediction; compound and mixture measurements pending\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/virtual_profiles.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Computed 3 targets from 3523 molecules\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/design_analysis.py"
+      ],
+      "exit_code": 0,
+      "stdout": "C:\\Users\\PCMOD\\Desktop\\perfume_test1\\ROBO-preview\\design-results.json input rank 6 synthetic fitted weights [0.50196858 0.1972506  0.30078082]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/catalog_migration.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS: CQL sigma migration preserved 5 real catalog keys: ['1', '2', '3', '4', '5']\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/algebra_checks.py"
+      ],
+      "exit_code": 0,
+      "stdout": "PASS: three exact symbolic checks\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ROBO-preview/data-audit/build.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"avoidance\": {\n    \"uncalibrated_seed\": 3,\n    \"N/A_pending_measurement\": 7\n  },\n  \"allergens\": {\n    \"scored_catalog\": 39987,\n    \"raw_note_pyramids\": 29143,\n    \"with_inferred_signal\": 29099,\n    \"limonene_flagged\": 27899,\n    \"label_verified\": 0,\n    \"unknown_policy\": \"No inference provides no ingredient clearance.\"\n  },\n  \"context\": {\n    \"shape\": [\n      2830,\n      7,\n      3\n    ],\n    \"labels\": [\n      \"daily\",\n      \"party\",\n      \"work\"\n    ],\n    \"seasons\": {\n      \"all\": 1304,\n      \"cold\": 725,\n      \"warm\": 801\n    },\n    \"cp_error_by_component_bound\": [\n      {\n        \"components_at_most\": 3,\n        \"relative_error\": 0.4856777092433118\n      },\n      {\n        \"components_at_most\": 6,\n        \"relative_error\": 0.3632760913570154\n      },\n      {\n        \"components_at_most\": 9,\n        \"relative_error\": 0.29317544411857777\n      },\n      {\n        \"components_at_most\": 12,\n        \"relative_error\": 0.21995428325740987\n      },\n      {\n        \"components_at_most\": 15,\n        \"relative_error\": 0.13069119490597933\n      }\n    ],\n    \"exact_cp_error\": 0.0,\n    \"provenance\": \"Existing Odora library tags and seven family scores; suitability proxy, not context-specific wearer measurements.\"\n  },\n  \"temperature_calibration\": {\n    \"rows\": 0,\n    \"complete_rows\": 0,\n    \"cold_or_ref\": 0,\n    \"warm\": 0,\n    \"design_rank_of_four\": 0,\n    \"passes_input_screen\": false,\n    \"purpose\": \"Necessary data checks for a subsequent fit; predictive validity needs held-out observations.\"\n  }\n}\n",
+      "stderr": ""
+    }
+  ],
+  "website_data_sha256": {
+    "src\\js\\data\\allergenMap.json": "eabc6b2d08cc4eeb09ee801c2b4ebe1c485ce6f7027dd1436a2543686cb25fac",
+    "src\\js\\data\\allergens.js": "b2e89e5a24bde809b85aab81909e207c50b1203f194ce85bc93bb3c26936a340",
+    "src\\js\\data\\archetypes.js": "05cd8298c01ddf0b9988e924370b07d429ff075db8b486fa1f01c3672bcaa5f7",
+    "src\\js\\data\\families.js": "f9c5186fa4deeb76d8fdd5b5df41f51e0e2c1e61a26b1e007b5043e3b45dabff",
+    "src\\js\\data\\feedback.js": "84dc46d9dd6652c38746d29b9d41bb186d2d1cf33645cd9a102f275429aae689",
+    "src\\js\\data\\library-picks.json": "b41e502be9e1d4ec4709a59191f5209e3311636864096d774c721eccbb163438",
+    "src\\js\\data\\library-rest.json": "b09af78760c619a133a905d364df45c62eb1c5502a880520ccee9f0801248712",
+    "src\\js\\data\\library.js": "3ddc4ed2abea7fe3e65dde4c1a0630444c66ec6df8fa30ca054124fd2c8b2776",
+    "src\\js\\data\\noteLabel.js": "10e4898d5cecf5bf8041bab3e59c87ed084986a2da46c706557cae115cb81c18",
+    "src\\js\\data\\noteNames.js": "f4623badf87400424d67f066dfd055262edd8c6887400dc69f50a1a11097145b",
+    "src\\js\\data\\perfumes.js": "4d5c8a757be217db58c1055e64b69d71734128e95fe31e7cceb9d6de7da39777",
+    "src\\js\\data\\perfumesEn.js": "362a13c69f8f8f1e11b1a853451fab1d772b42187f4366bdeaa1c2e7b61fdff6"
+  }
+}

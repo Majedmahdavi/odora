@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 22311,
+        "MolecularFormula": "C10H16",
+        "MolecularWeight": "136.23",
+        "ConnectivitySMILES": "CC1=CCC(CC1)C(=C)C",
+        "InChIKey": "XMGQYMWWDOXHJM-UHFFFAOYSA-N",
+        "XLogP": 3.4,
+        "TPSA": 0
+      }
+    ]
+  }
+}

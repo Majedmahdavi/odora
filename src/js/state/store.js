@@ -17,6 +17,14 @@ const defaultState = {
   user: null, // server account { token, name, email, since } — set by pages/account.js
   giftMode: null, // surprise gift test { id, n: sender name } — set by #/gtest
   myGifts: [], // pre-account gift links { id, secret, createdAt } (legacy, still readable)
+  weatherCity: null, // chosen city id for live-weather ranking (ROBO Stage 1.5)
+  weatherTempC: null, // last fetched real temperature °C (null → fall back to season)
+  weatherSource: null, // "city" | "geo" — how the location was set (Stage 1.6)
+  weatherCoords: null, // { lat, lon } used for background refresh
+  weatherAt: null, // timestamp of the last fetch (TTL freshness)
+  avoidAllergens: [], // EU Annex III allergen ids the visitor wants kept out
+  feedbackQueue: [], // recommendation ratings waiting to reach the server (DS-F2)
+  feedbackGiven: {}, // perfumeId → "up" | "down", so the UI can show its state
 };
 
 function load() {

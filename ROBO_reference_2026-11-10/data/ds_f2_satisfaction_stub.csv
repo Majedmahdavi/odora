@@ -1,0 +1,1 @@
+recommendation_id,user_id,perfume_id,served_score_S,served_score_E,user_feedback,feedback_likert_0_10,weighted_distance_error,ab_test_cell,timestamp,retrieval_date

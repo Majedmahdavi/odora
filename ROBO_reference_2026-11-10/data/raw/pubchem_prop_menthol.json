@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 1254,
+        "MolecularFormula": "C10H20O",
+        "MolecularWeight": "156.26",
+        "ConnectivitySMILES": "CC1CCC(C(C1)O)C(C)C",
+        "InChIKey": "NOOLISFMXDJSKH-UHFFFAOYSA-N",
+        "XLogP": 3,
+        "TPSA": 20.2
+      }
+    ]
+  }
+}

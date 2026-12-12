@@ -1,0 +1,21 @@
+﻿stimulus_id,modality,param,value_raw,value_norm,expected_response,source_name,retrieval_date
+1,audio,frequency_hz,125,0.0,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+2,audio,frequency_hz,250,0.1429,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+3,audio,frequency_hz,500,0.2857,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+4,audio,frequency_hz,1000,0.4286,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+5,audio,frequency_hz,2000,0.5714,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+6,audio,frequency_hz,4000,0.7143,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+7,audio,frequency_hz,8000,0.8571,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+8,audio,frequency_hz,16000,1.0,"odor analog rating 0-10 (which of 10 reference odors does this sound ""smell like"")",authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+9,visual_color,hue_deg_s70_l50,0,0.0,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+10,visual_color,hue_deg_s70_l50,30,0.0833,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+11,visual_color,hue_deg_s70_l50,60,0.1667,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+12,visual_color,hue_deg_s70_l50,90,0.25,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+13,visual_color,hue_deg_s70_l50,120,0.3333,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+14,visual_color,hue_deg_s70_l50,150,0.4167,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+15,visual_color,hue_deg_s70_l50,180,0.5,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+16,visual_color,hue_deg_s70_l50,210,0.5833,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+17,visual_color,hue_deg_s70_l50,240,0.6667,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+18,visual_color,hue_deg_s70_l50,270,0.75,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+19,visual_color,hue_deg_s70_l50,300,0.8333,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08
+20,visual_color,hue_deg_s70_l50,330,0.9167,odor analog rating 0-10,authored instrument (2D pilot per doc03 DS-C2),2026-11-08

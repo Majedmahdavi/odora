@@ -1,0 +1,22 @@
+﻿concept_a,concept_b,item_id,scale_type,status,source_name,retrieval_date
+blue_color,coolness_odor,1,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+low_pitch_sound,powdery_odor,2,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+red_color,warmth_odor,3,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+yellow_color,citrus_odor,4,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+green_color,green_odor,5,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+purple_color,floral_odor,6,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+high_pitch,fresh_odor,7,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+low_pitch,woody_odor,8,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+loud_sound,intense_odor,9,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+soft_sound,powdery_odor,10,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+angular_shape,spicy_odor,11,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+round_shape,sweet_odor,12,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+bright_color,light_odor,13,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+dark_color,heavy_odor,14,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+cold_touch,minty_odor,15,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+warm_touch,amber_odor,16,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+fast_music,energetic_odor,17,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+slow_music,calm_odor,18,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+sour_taste,citrus_odor,19,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+bitter_taste,woody_odor,20,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08
+sweet_taste,vanillic_odor,21,likert_0_10,PENDING_COLLECTION,authored item bank anchored to doc03 DS-C3 + verified DS-C1 correspondences,2026-11-08

@@ -10,6 +10,9 @@ server-backed features (gift tests) work in local development too.
 import http.server
 import socketserver
 import urllib.request
+import json
+from pathlib import Path
+import sys
 
 PORT = 5500
 API_UPSTREAM = "http://84.32.10.66"  # production API behind nginx /api
@@ -56,9 +59,38 @@ class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
         super().do_GET()
 
     def do_POST(self):
+        if self.path == "/__robo/recommend":
+            return self.robo_recommend()
         if self.path.startswith("/api/"):
             return self.proxy_api()
         self.send_error(501)
+
+    def robo_recommend(self):
+        try:
+            length = int(self.headers.get("Content-Length", "0"))
+            if self.headers.get_content_type() != "application/json" or not 0 < length <= 262144:
+                raise ValueError("Invalid request")
+            request = json.loads(self.rfile.read(length))
+            root = Path(__file__).resolve().parent
+            for directory in (root / ".robo-preview-deps",
+                              root / "ROBO_reference_2026-11-10/src", root / "ROBO-preview"):
+                path = str(directory)
+                if path not in sys.path:
+                    sys.path.insert(0, path)
+            from site_api import recommend
+            payload = recommend(request)
+            status = 200
+        except (ValueError, TypeError, KeyError):
+            payload, status = {"error": "invalid-profile"}, 400
+        except Exception as error:
+            print(f"ROBO local engine unavailable: {type(error).__name__}", flush=True)
+            payload, status = {"error": "profile-engine-unavailable"}, 503
+        body = json.dumps(payload, ensure_ascii=False, allow_nan=False).encode("utf-8")
+        self.send_response(status)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
 
     def do_PUT(self):
         if self.path.startswith("/api/"):

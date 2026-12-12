@@ -1,0 +1,71 @@
+==============================================================================
+SCENT-MATRIX SYNTHESIS — DATA VALIDATION REPORT (doc03 global rules)
+Generated: 2026-11-08   Validator: data/validate.py
+==============================================================================
+
+--- Family A: catalog, feature dictionary, matrix A ---
+  [PASS] DS-A1 provenance: provenance complete
+  [PASS] DS-A1: 58825 perfumes; 0 bad launch_year rows; concentration enum ok=True; price/gender honestly NULL (not in source)=True; dedup on (brand,name) applied
+  [PASS] DS-A2: 40 features defined (24 active in A v0.1, 16 PENDING panel/lab); unique ids=True; all have 0/1 anchors + min/max refs
+  [PASS] DS-A3(R1 range): 192161 observed entries; value_norm within [0,1]: True; min=0.0182 max=1.0000
+  [PASS] DS-A3(NULL policy): duplicate (perfume,feature) keys: 0; unobserved cells are ABSENT rows (NULL), not zero-filled in the long store
+  [PASS] DS-A3(FK): perfume_id all resolve to DS-A1: True
+  [PASS] DS-A3-wide(R1): 39987 perfumes x 24 active features; all cells in [0,1]: True; sparsity=80.0% (absent top-5 accords stored as 0, documented modeling choice)
+  [PASS] DS-A3-wide(R2 injectivity): rank=24/24 cond=6.78e+00; zero-variance columns: none; near-duplicate feature pairs |r|>0.98: 0 ; near-duplicate perfume pairs (cos>0.999, sample 4000): 0.58% (46767 pairs) = "ambiguity zone" size
+  [INFO] SVD: top-3 eigen-perfumes capture 43.0% of variance; effective rank 24/24
+
+--- Family B: evaporation physics (temperature operators) ---
+  [PASS] DS-B1 provenance: provenance complete
+  [PASS] DS-B1: 42 (molecule,T,vp) observations from PubChem experimental headings, all in Pa; plausible T range ok=True
+  [PASS] DS-B2: 20 molecules (linalool, vanillin, geraniol, limonene, ...); 19 with atmospheric BP, 16 with VP at ref T, 17 with note_class hint; reduced-pressure BPs excluded from heuristic; missing molecules NULL not invented
+
+--- Family C: crossmodal psychophysics ---
+  [PASS] DS-C1: 19 literature-anchored correspondences; every row cites a fetched PubMed abstract; effect_size_r honestly NULL (abstracts give directions, not r) ok=True
+  [PASS] DS-C2: 20 rows; value_norm in [0,1] ok=True
+  [PASS] DS-C2: empty stub (headers only) — no data, nothing imputed
+  [PASS] DS-C3: provenance complete
+  [PASS] DS-C3: empty stub (headers only) — no data, nothing imputed
+  [PASS] DS-C4: 9 M_S registry rows; signs from literature, magnitudes NULL PENDING calibration ok=True
+  [PASS] DS-C5: 8 concept-feature entries; means in [0,1]; all flagged lesson_example (not survey data) ok=True
+
+--- Families D-I ---
+  [PASS] DS-D1: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-D2: provenance complete
+  [PASS] DS-D2: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-D3: provenance complete
+  [INFO] DS-D3 reference values kept in RAW units (pH), not forced to [0,1] — normalization applied at matrix-assembly time per doc03 Appendix 1 rule 3
+  [PASS] DS-D3: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-D4: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-D5: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-D6: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-E1: provenance complete
+  [PASS] DS-E1: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-E2: provenance complete
+  [PASS] DS-E2(R1): mask weights in [0,1]: True (values are lesson-prescribed seeds, flagged low confidence)
+  [PASS] DS-E3: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-E4: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-F1: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-F2: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-F3: provenance complete
+  [PASS] DS-F4: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-G2: provenance complete
+  [PASS] DS-G3: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-H1: provenance complete
+  [PASS] DS-H1(R1): default mask=1.0 conservative for all 25 allergens: True
+  [PASS] DS-H2: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-I1: provenance complete
+  [PASS] DS-I2: provenance complete
+  [PASS] DS-A4: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-A6: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-A5: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-B3: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-B4: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-B5: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-B6: stub schema delivered (0 rows) — PENDING acquisition, no fabricated rows
+  [PASS] DS-G1: 336 hourly records (Tehran 2026-10-25..11-07, Open-Meteo/ERA5); t_env_norm=[0,1] via min-max on [-10,+45] per doc03 Appendix1: True
+
+==============================================================================
+SUMMARY: 46 PASS / 0 FAIL over 46 checks
+Global rules: R1 normalization [0,1] | R2 injectivity/rank | R3 NULL policy | R4 provenance
+OVERALL VALIDATION VERDICT: PASS
+==============================================================================

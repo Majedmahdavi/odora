@@ -1,0 +1,197 @@
+{
+  "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 1254,
+    "RecordTitle": "Menthol",
+    "Section": [
+      {
+        "TOCHeading": "Chemical and Physical Properties",
+        "Description": "Various chemical and physical properties that are experimentally determined for this compound.  See also the Safety and Hazard Properties section (if available), which has additional properties pertinent to chemical safety and hazards.",
+        "Section": [
+          {
+            "TOCHeading": "Experimental Properties",
+            "Description": "Various experimentally determined properties for this compound.  See also the Safety and Hazard Properties section (if available), which has additional properties pertinent to chemical safety and hazards.",
+            "Section": [
+              {
+                "TOCHeading": "Boiling Point",
+                "Description": "The temperature at which this compound changes state from liquid to gas at a given atmospheric pressure.",
+                "URL": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/06%3A_Miscellaneous_Techniques/6.02%3A_Boiling_Point",
+                "Information": [
+                  {
+                    "ReferenceNumber": 10,
+                    "Reference": [
+                      "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+                    ],
+                    "ExtendedReference": [
+                      {
+                        "Citation": "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina.",
+                        "Matched": {
+                          "PCLID": 900163266,
+                          "Citation": "National Toxicology Program, Institute of Environmental Health Sciences, National Institutes of Health (NTP). 1992. National Toxicology Program Chemical Repository Database. Research Triangle Park, North Carolina."
+                        }
+                      }
+                    ],
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "421 °F at 760 mmHg (NTP, 1992)"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "ReferenceNumber": 49,
+                    "Description": "PEER REVIEWED",
+                    "Reference": [
+                      "American Conference of Governmental Industrial Hygienists;  2013 Guide to Occupational Exposure Values Cincinnati, OH 2013, p. V3: 2267"
+                    ],
+                    "ExtendedReference": [
+                      {
+                        "Citation": "American Conference of Governmental Industrial Hygienists;  2013 Guide to Occupational Exposure Values Cincinnati, OH 2013, p. V3: 2267",
+                        "Matched": {
+                          "PCLID": 906283077,
+                          "Citation": "American Conference of Governmental Industrial Hygienists;  2013 Guide to Occupational Exposure Values Cincinnati, OH 2013, p. V3: 2267"
+                        }
+                      }
+                    ],
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "214.6 °C"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "ReferenceNumber": 49,
+                    "Description": "PEER REVIEWED",
+                    "Reference": [
+                      "Fahlbusch K-G et al; Flavors and Fragrances. Ullmann's Encyclopedia of Industrial Chemistry 7th ed. (1999-2015) NY, NY: John Wiley & Sons. Online Posting Date: January 15, 2003"
+                    ],
+                    "ExtendedReference": [
+                      {
+                        "Citation": "Fahlbusch K-G et al; Flavors and Fragrances. Ullmann's Encyclopedia of Industrial Chemistry 7th ed. (1999-2015) NY, NY: John Wiley & Sons. Online Posting Date: January 15, 2003",
+                        "Matched": {
+                          "PCLID": 900065286,
+                          "Citation": "Fahlbusch K-G et al; Flavors and Fragrances. Ullmann's Encyclopedia of Industrial Chemistry 7th ed. (1999-2015) NY, NY: John Wiley & Sons. Online Posting Date: January 15, 2003"
+                        }
+                      }
+                    ],
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "BP: 216.5 /menthol/; BP: 218.6 /isomenthol/; BP: 211.7 /neomenthol/; BP: 214.6 /isoneomenthol/",
+                          "Markup": [
+                            {
+                              "Start": 11,
+                              "Length": 7,
+                              "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/menthol",
+                              "Type": "PubChem Internal Link",
+                              "Extra": "CID-1254"
+                            },
+                            {
+                              "Start": 32,
+                              "Length": 10,
+                              "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/isomenthol",
+                              "Type": "PubChem Internal Link",
+                              "Extra": "CID-45056"
+                            },
+                            {
+                              "Start": 56,
+                              "Length": 10,
+                              "URL": "https://pubchem.ncbi.nlm.nih.gov/compound/neomenthol",
+                              "Type": "PubChem Internal Link",
+                              "Extra": "CID-439263"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "ReferenceNumber": 50,
+                    "Reference": [
+                      "The Good Scents Company Information System"
+                    ],
+                    "ExtendedReference": [
+                      {
+                        "Citation": "The Good Scents Company Information System",
+                        "Matched": {
+                          "PCLID": 900178360,
+                          "Citation": "The Good Scents Company Information System"
+                        }
+                      }
+                    ],
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "214.00 to 216.00 °C. @ 760.00 mm Hg"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "ReferenceNumber": 62,
+                    "Value": {
+                      "StringWithMarkup": [
+                        {
+                          "String": "212 °C ((-)-isomer 216.5)"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Reference": [
+      {
+        "ReferenceNumber": 10,
+        "SourceName": "CAMEO Chemicals",
+        "SourceID": "20591",
+        "Name": "D,L-MENTHOL",
+        "Description": "CAMEO Chemicals is a chemical database designed for people who are involved in hazardous material incident response and planning. CAMEO Chemicals contains a library with thousands of datasheets containing response-related information and recommendations for hazardous materials that are commonly transported, used, or stored in the United States. CAMEO Chemicals was developed by the National Oceanic and Atmospheric Administration's Office of Response and Restoration in partnership with the Environmental Protection Agency's Office of Emergency Management.",
+        "URL": "https://cameochemicals.noaa.gov/chemical/20591",
+        "LicenseNote": "CAMEO Chemicals and all other CAMEO products are available at no charge to those organizations and individuals (recipients) responsible for the safe handling of chemicals. However, some of the chemical data itself is subject to the copyright restrictions of the companies or organizations that provided the data.",
+        "LicenseURL": "https://cameochemicals.noaa.gov/help/reference/terms_and_conditions.htm?d_f=false",
+        "ANID": 757695
+      },
+      {
+        "ReferenceNumber": 49,
+        "SourceName": "Hazardous Substances Data Bank (HSDB)",
+        "SourceID": "593",
+        "Name": "MENTHOL",
+        "Description": "The Hazardous Substances Data Bank (HSDB) is a toxicology database that focuses on the toxicology of potentially hazardous chemicals. It provides information on human exposure, industrial hygiene, emergency handling procedures, environmental fate, regulatory requirements, nanomaterials, and related areas. The information in HSDB has been assessed by a Scientific Review Panel.",
+        "URL": "https://pubchem.ncbi.nlm.nih.gov/source/hsdb/593",
+        "LicenseURL": "https://www.nlm.nih.gov/web_policies.html",
+        "IsToxnet": true,
+        "ANID": 528
+      },
+      {
+        "ReferenceNumber": 50,
+        "SourceName": "Human Metabolome Database (HMDB)",
+        "SourceID": "HMDB0035765",
+        "Name": "p-Menthan-3-ol",
+        "Description": "The Human Metabolome Database (HMDB) is a freely available electronic database containing detailed information about small molecule metabolites found in the human body.",
+        "URL": "http://www.hmdb.ca/metabolites/HMDB0035765",
+        "LicenseNote": "HMDB is offered to the public as a freely available resource. Use and re-distribution of the data, in whole or in part, for commercial purposes requires explicit permission of the authors and explicit acknowledgment of the source material (HMDB) and the original publication (see the HMDB citing page). We ask that users who download significant portions of the database cite the HMDB paper in any resulting publications.",
+        "LicenseURL": "https://www.hmdb.ca/citing",
+        "ANID": 2158752
+      },
+      {
+        "ReferenceNumber": 62,
+        "SourceName": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)",
+        "SourceID": "f_432",
+        "Name": "3-p-Menthanol",
+        "Description": "The flavoring agent databse provides the most recent specifications for flavorings evaluated by JECFA.",
+        "URL": "http://www.fao.org/food/food-safety-quality/scientific-advice/jecfa/jecfa-flav/details/en/c/432/",
+        "LicenseNote": "Permission from WHO is not required for the use of WHO materials issued under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Intergovernmental Organization (CC BY-NC-SA 3.0 IGO) licence.",
+        "LicenseURL": "https://www.who.int/about/policies/publishing/copyright",
+        "ANID": 9156385
+      }
+    ]
+  }
+}

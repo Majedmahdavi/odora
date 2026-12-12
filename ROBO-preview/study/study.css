@@ -1,0 +1,17 @@
+:root { color-scheme: dark; font-family: Tahoma, system-ui, sans-serif; color: #f8f2ea; background: #1b1613; }
+body { margin: 0; }
+main { max-width: 52rem; margin: auto; padding: 2rem 1rem; line-height: 1.8; }
+section { background: #27201c; border: 1px solid #584539; border-radius: .75rem; padding: 1rem; margin-block: 1rem; }
+h1, h2, p { margin-block: .4rem .8rem; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: .6rem; margin-block: .8rem; }
+form label { display: block; }
+input, select, button { font: inherit; }
+input:not([type="checkbox"]), select, button { padding: .35rem .65rem; border: 1px solid #8d7159; border-radius: .35rem; }
+label > select, label > input:not([type="checkbox"]) { display: block; }
+button { color: #2b1b0e; background: #f0c797; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+a, summary { color: #f0c797; }
+summary { cursor: pointer; }
+.swatch { width: min(12rem, 100%); height: 6rem; border-radius: .4rem; margin-block: 1rem; border: 1px solid #ac8f75; }
+.recommendation { border-block-start: 1px solid #584539; padding-block: .6rem; }
+.error { color: #ffc0a5; }

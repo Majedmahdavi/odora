@@ -1,0 +1,78 @@
+/* Scoped to batch 03. All surfaces and labels are code-native, no remote assets. */
+.library-model {--ink:#f5ecdb;--accent:#c7aa68;}
+.library-body,.library-cap {transform-style:preserve-3d;}
+.library-lathe-face {position:absolute;backface-visibility:hidden;background:linear-gradient(100deg,var(--color),var(--light));}
+.library-label {position:absolute;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:4px 3px;text-align:center;color:var(--ink);font-family:Arial,sans-serif;backface-visibility:hidden;line-height:1.3;overflow:hidden;direction:ltr;}
+.library-label-strip {position:absolute;overflow:hidden;backface-visibility:hidden;}
+.library-brand,.library-name {max-width:100%;overflow-wrap:anywhere;white-space:normal;text-wrap:balance;}
+.library-brand {letter-spacing:.4px;font-weight:400;}
+.library-name {font-weight:600;}
+.library-jewel {position:absolute;width:10px;height:18px;clip-path:polygon(50% 0,100% 24%,100% 76%,50% 100%,0 76%,0 24%);border:2px solid #8b8580;backface-visibility:hidden;}
+.library-crown-tip {position:absolute;width:12px;background:linear-gradient(90deg,#99702d,#f3da8e,#9d793e);clip-path:polygon(50% 0,70% 25%,100% 30%,80% 60%,85% 100%,15% 100%,20% 60%,0 30%,30% 25%);}
+.library-loop {position:absolute;width:34px;height:28px;border:5px solid #bcc2be;border-radius:50%;}
+.library-ornament {position:absolute;width:34px;height:32px;color:var(--accent);font:28px/32px Georgia,serif;text-align:center;backface-visibility:hidden;text-shadow:0 1px 1px #0008;}
+.ornament-medallion,.ornament-chain {border:2px solid var(--accent);border-radius:50%;font-size:19px;box-shadow:inset 0 0 0 2px #0004;}
+.ornament-chain::before {content:'';position:absolute;width:1px;height:22px;background:var(--accent);left:15px;top:-22px;}
+.ornament-rope {border:3px dashed #e7dcc4;border-radius:50%;height:24px;}
+.ornament-coil {border:3px double #bab8ab;border-radius:50%;height:22px;}
+.ornament-portrait {border:3px double #ad8c4e;background:radial-gradient(ellipse at 50% 30%,#b18a60 0 16%,transparent 18%),radial-gradient(ellipse at 50% 90%,#33291f 0 40%,#918365 43%);}
+.ornament-star-window {color:#cad6cf;font-size:40px;width:44px;text-shadow:1px 2px 3px #111;}
+.form-am-man .library-ornament,.form-am-woman .library-ornament {font-size:31px;}
+.form-clive .library-name {font-family:Georgia,serif;font-size:23px!important;}
+.form-clive .library-label {gap:7px;}
+.form-issey .library-label {padding:2px;}
+.finish-dark-ink {--ink:#20211e;}
+.finish-paper .library-label,.finish-fluted-paper .library-label {background:#e9e5d8;color:#20221e;border:1px solid #b9b3a0;}
+.finish-black-label .library-label {background:#151719;color:#e7dfc7;border:1px solid #77705a;}
+.finish-green-label .library-label {background:#15442b;color:#e5cd81;border:1px solid #c1a356;}
+.finish-blue-label .library-label {background:#19324f;color:#e2e5eb;border:1px solid #7a92b7;}
+.finish-silver-label .library-label {background:linear-gradient(120deg,#7a807d,#e6e7de,#a1a79e);color:#252923;border:1px solid #e6e7d8;}
+.finish-gold-label .library-label,.finish-studs-gold .library-label {background:linear-gradient(110deg,#9f7934,#ead596,#b79243);color:#292013;border:1px solid #e0c578;}
+.finish-studs-pink .library-label {background:#171719;color:#f07fa3;border:1px solid #b6607f;}
+.finish-fluted .library-body .surface,.finish-fluted-crest .library-body .surface,.finish-fluted-paper .library-body .surface {background:repeating-linear-gradient(90deg,#ffffff36 0 2px,transparent 3px 7px,#0002 8px),linear-gradient(var(--glass),var(--glass-light));}
+.finish-studs-gold .library-body .surface,.finish-studs-pink .library-body .surface,.finish-cut-glass .library-body .surface {background:repeating-conic-gradient(from 45deg,#ffffff35 0% 25%,#0005 0% 50%) 0 0/15px 15px,linear-gradient(var(--glass),var(--glass-light));}
+.finish-iridescent .library-body .surface {background:linear-gradient(120deg,#e0dbc1,#d6d5eb 25%,#a6c9c3 43%,#ead0ae 65%,#dbc8e1 85%,#dde9d9);}
+.finish-frost .library-body .surface,.finish-frost .library-body .cylinder-side {background:linear-gradient(110deg,#ffffff55,transparent 60%),linear-gradient(var(--glass),var(--glass-light));}
+.finish-tartan .library-body .surface {background:repeating-linear-gradient(0deg,transparent 0 14px,#b6a58e88 15px 19px,#12121299 20px 23px,transparent 24px 38px),repeating-linear-gradient(90deg,#4c3c2f 0 12px,#8b7961 13px 19px,#29221e 20px 25px,#736049 26px 40px);}
+.finish-tartan .library-label {background:#47362cdd;color:#e3d6bb;}
+.finish-leather .library-body .surface,.finish-red-leather .library-body .surface {background:repeating-linear-gradient(37deg,#ffffff0a 0 1px,transparent 2px 4px),linear-gradient(#22201e,#111312);}
+.finish-red-leather .library-body .surface {border:2px dashed #993e3a;}
+.finish-wood-frame .library-body .surface {border-inline:14px solid #57402b;background:linear-gradient(#b99660,#e4c994);}
+.finish-black-frame .library-body .surface,.finish-fendi-frame .library-body .surface {border-inline:12px solid #171717;}
+.finish-fendi-frame .library-body .surface::after {content:'F';position:absolute;inset:5px;font:bold 95px/1 Arial;color:#171717;}
+.finish-fendi-frame .library-label {background:#d7b56eaa;}
+.finish-metal-frame .library-body .surface {border:9px solid #aeb5b2;}
+.finish-yellow-frame .library-body .surface {border-block:7px solid #c1a13d;}
+.finish-tribal .library-body .surface {background:repeating-conic-gradient(from 45deg,#b89c59 0deg 2deg,transparent 3deg 90deg) 0 0/26px 26px,#161717;}
+.finish-tribal .library-label {background:#121414df;}
+.finish-mosaic .library-body .surface {background:repeating-conic-gradient(#b5974f 0% 25%,#16191a 0% 50%) 0 0/13px 13px;}
+.finish-mosaic .library-label {background:#191c1de8;}
+.finish-gold-fleck .library-body .surface {background:radial-gradient(ellipse at 20% 30%,#d9b559 0 3%,transparent 4%),radial-gradient(ellipse at 80% 60%,#c09c42 0 5%,transparent 6%),radial-gradient(ellipse at 40% 80%,#e0c16a 0 4%,transparent 5%),#151719;}
+.finish-steps .library-body .surface {box-shadow:inset 0 0 0 4px #fff5,inset 0 0 0 9px #0002,inset 0 0 0 14px #fff5,inset 0 0 0 19px #0002;}
+.finish-chambers .library-body .surface {background:repeating-linear-gradient(90deg,#eeead6 0 3px,#a9ae95 4px,#dfdcb3 8px,#dddba4 17px,#6d7461 21px);}
+.finish-ripple .library-body .surface,.finish-swirl .library-body .surface {background:repeating-linear-gradient(122deg,#fff3 0 4px,transparent 5px 12px,#0002 13px 15px),linear-gradient(var(--glass),var(--glass-light));}
+.finish-stem .library-body .surface,.finish-stem-red .library-body .surface {background:linear-gradient(90deg,transparent 44%,#202522bb 45% 55%,transparent 56%),linear-gradient(var(--glass),var(--glass-light));}
+.finish-stem .library-label,.finish-stem-red .library-label {background:#e7e1c57a;color:#252822;}
+.finish-stem-red .library-cap .surface {border-bottom:3px solid #9e2b2a;}
+.finish-bands .library-body .cylinder-side {background:linear-gradient(#9ea7a8 0 12%,#161a1d 12% 34%,#b0b8b9 34% 40%,#17191b 40% 75%,#9da5a6 75%);}
+.finish-bands .library-label {color:#f2eee3;background:#17191bd9;}
+.finish-metal-base .library-body .surface,.finish-base-ribs .library-body .surface {border-bottom:17px solid #a0a9a6;}
+.finish-base-ribs .library-body .surface {border-bottom-color:#1b2020;}
+.finish-white-base .library-body .surface {background:linear-gradient(var(--glass) 0 20%,#eeeee8 65%);}
+.finish-saffiano .library-body .surface {background:repeating-linear-gradient(45deg,transparent 0 3px,#477a8d99 4px 5px),repeating-linear-gradient(-45deg,#142831 0 3px,#284c5c 4px 5px);}
+.finish-blue-floral .library-label {background:repeating-radial-gradient(ellipse at 20% 40%,#22476c 0 2px,#d6e2e2 3px 7px);color:#101f32;text-shadow:0 0 2px white;}
+.finish-floral .library-body .surface {background:radial-gradient(ellipse at 20% 30%,#c9d8e299 0 8%,transparent 9%),radial-gradient(ellipse at 65% 42%,#cedbe299 0 10%,transparent 11%),radial-gradient(ellipse at 37% 55%,#cedbe288 0 8%,transparent 9%),linear-gradient(var(--glass),var(--glass-light));}
+.finish-gucci-band .library-cap .surface {background:linear-gradient(#393127 0 35%,#173f29 35% 47%,#8f2728 47% 57%,#173f29 57% 70%,#393127 70%);}
+.finish-marble-cap .library-cap .surface {background:repeating-linear-gradient(31deg,#1d3349 0 8px,#b39b5e 9px 10px,#233e59 12px 18px);}
+.cap-zebra .library-cap .surface {background:repeating-linear-gradient(115deg,#edeee8 0 8px,#161a1b 9px 13px);}
+.cap-minaret .library-lathe-face {background:repeating-conic-gradient(#d7b36b 0% 25%,#9f793a 0% 50%) 0 0/7px 7px;}
+.form-ideal .library-cap .cylinder-side {background:repeating-linear-gradient(0deg,#ffffff24 0 1px,transparent 2px 3px),var(--color);}
+.finish-neon .library-name {color:#92d727;font-size:15px!important;font-style:italic;}
+.finish-flame .library-name {color:#fff1ea;}
+@media(prefers-reduced-motion:reduce){.library-model{animation:none;}}
+.ultrared-inscription,.ultrared-brand,.ultrared-nozzle {position:absolute;backface-visibility:hidden;}
+.ultrared-inscription {writing-mode:vertical-rl;font:bold 8px/1.2 Arial,sans-serif;color:#d84137;letter-spacing:.5px;max-height:95px;}
+.ultrared-brand {writing-mode:vertical-rl;font:5px Arial,sans-serif;color:#efc7bf;letter-spacing:.5px;}
+.ultrared-nozzle {width:7px;height:7px;border:2px solid #64696b;border-radius:50%;background:#232528;box-shadow:0 0 0 1px #e8ebed;}
+.finish-ysl-frozen .library-body .cylinder-side {background:linear-gradient(#d8dfd7cc,#7b8984 52%,#232c2b);border-bottom:5px solid #c1d0ca88;}
+.finish-ysl-clear .library-body .cylinder-side {background:linear-gradient(110deg,#ffffff70,#b5c7d2aa 40%,#7f9ba8aa);border-bottom:5px solid #d5e3e388;}

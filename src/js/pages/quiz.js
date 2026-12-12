@@ -3,6 +3,7 @@ import { getState, setState } from "../state/store.js";
 import { navigate } from "../router.js";
 import { QUIZ } from "../quiz/questions.js";
 import { toFaDigits } from "../utils/format.js";
+import { ROBO_FIELDS, ROBO_AVOIDANCES, isRoboComplete } from "../quiz/roboProfile.js";
 
 /**
  * تست بویایی (Step 3)
@@ -61,7 +62,7 @@ function paint(view) {
     .replace("{total}", toFaDigits(total));
 
   view.querySelector("#quizBody").innerHTML =
-    q.type === "rating" ? ratingCard(q) : choiceCard(q);
+    q.type === "profile" ? roboCard() : q.type === "rating" ? ratingCard(q) : choiceCard(q);
   wireCard(view, q);
   updateNav(view, q);
 }
@@ -117,7 +118,52 @@ function ratingCard(q) {
 }
 
 /* --- interaction ------------------------------------------------------- */
+function roboCard() {
+  const saved = getState().answers.robo ?? {};
+  const fields = ROBO_FIELDS.map((field) => `
+    <label class="robo-field">
+      <span>${t(`robo.fields.${field.id}.label`)}</span>
+      <select class="filter-select" data-robo-field="${field.id}" ${field.required ? "required" : ""}>
+        <option value="">${t(field.required ? "robo.choose" : "robo.skip")}</option>
+        ${field.options.map((option) => `<option value="${option}" ${saved[field.id] === option ? "selected" : ""}>${t(`robo.fields.${field.id}.options.${option}`)}</option>`).join("")}
+      </select>
+    </label>`).join("");
+  return `<div class="quiz-card">
+    <h2 class="quiz-title">${t("robo.title")}</h2>
+    <p class="quiz-subtitle">${t("robo.subtitle")}</p>
+    <div class="robo-fields">${fields}
+      <label class="robo-field"><span>${t("robo.hours")}</span>
+        <select class="filter-select" data-robo-field="hours">
+          ${[1, 2, 4, 6, 8].map((hours) => `<option value="${hours}" ${(saved.hours ?? 2) === hours ? "selected" : ""}>${toFaDigits(hours)}</option>`).join("")}
+        </select>
+      </label>
+    </div>
+    <fieldset class="robo-avoid">
+      <legend>${t("robo.avoidLabel")}</legend>
+      ${ROBO_AVOIDANCES.map((id) => `<label><input type="checkbox" data-robo-avoid="${id}" ${saved.avoid?.includes(id) ? "checked" : ""}> ${t(`robo.avoid.${id}`)}</label>`).join("")}
+    </fieldset>
+    <p class="muted">${t("robo.seedNote")}</p>
+  </div>`;
+}
+
 function wireCard(view, q) {
+  if (q.type === "profile") {
+    const save = () => {
+      const answers = getState().answers;
+      const robo = { hours: 2, avoid: [] };
+      view.querySelectorAll("[data-robo-field]").forEach((input) => {
+        if (input.value) robo[input.dataset.roboField] =
+          input.dataset.roboField === "hours" ? Number(input.value) : input.value;
+      });
+      robo.avoid = [...view.querySelectorAll("[data-robo-avoid]:checked")]
+        .map((input) => input.dataset.roboAvoid);
+      setState({ answers: { ...answers, robo } });
+      updateNav(view, q);
+    };
+    view.querySelectorAll("[data-robo-field], [data-robo-avoid]").forEach((input) =>
+      input.addEventListener("change", save));
+    return;
+  }
   if (q.type === "rating") {
     view.querySelectorAll(".dot").forEach((dot) => {
       dot.addEventListener("click", () => {
@@ -153,7 +199,8 @@ function updateNav(view, q) {
   const next = view.querySelector("#quizNext");
   next.textContent = isLast ? t("quiz.finish") : t("quiz.next");
 
-  const answered = q.type === "rating" ? true : Boolean(getState().answers[q.id]);
+  const answered = q.type === "profile" ? isRoboComplete(getState().answers.robo)
+    : q.type === "rating" ? true : Boolean(getState().answers[q.id]);
   next.classList.toggle("is-disabled", !answered);
 }
 
@@ -168,7 +215,8 @@ function goBack(view) {
 
 function goNext(view) {
   const q = QUIZ[step];
-  const answered = q.type === "rating" ? true : Boolean(getState().answers[q.id]);
+  const answered = q.type === "profile" ? isRoboComplete(getState().answers.robo)
+    : q.type === "rating" ? true : Boolean(getState().answers[q.id]);
   if (!answered) return;
 
   if (step < QUIZ.length - 1) {

@@ -1,0 +1,11 @@
+﻿trauma_id,checkbox_fa,mask_binding,ds_e2_rows_referenced,derivation,status
+hospital_clinical,بوی بیمارستان/ضدعفونی,"metallic→synthetic(0.7), antiseptic→synthetic(0.5); combined synthetic=0.5",ds_e2 rows 3-4,alias map = profile.TRAUMA_FEATURE_ALIASES + ds_e2,PENDING_SURVEY
+chlorine_detergent,کلر/شوینده,cold_aromatic→fresh(0.1),ds_e2 row 1,same,PENDING_SURVEY
+soap_antiseptic,صابون/ضدعفونی,soapy→fresh(0.0),ds_e2 row 2,same,PENDING_SURVEY
+smoke_burn,دود/سوختگی,(no ds_e2 row yet: smoky not in seed),—,gap flagged 2026-11-10,PENDING_SURVEY
+medicine,دارو,(no ds_e2 row yet: medicinal→synthetic candidate),—,gap flagged,PENDING_SURVEY
+insecticide_pest,سم/حشره‌کش,(no ds_e2 row yet),—,gap flagged,PENDING_SURVEY
+sour_milk,شیر ترش,(no ds_e2 row yet),—,gap flagged,PENDING_SURVEY
+moist_mold,رطوبت/کپک,(no ds_e2 row yet: earthy candidate),—,gap flagged,PENDING_SURVEY
+fuel_solvent,بنزین/حلال,(no ds_e2 row yet: synthetic/synthetic-tar candidate),—,gap flagged,PENDING_SURVEY
+old_powder,پودر کهنه,(no ds_e2 row yet: powdery candidate),—,gap flagged,PENDING_SURVEY

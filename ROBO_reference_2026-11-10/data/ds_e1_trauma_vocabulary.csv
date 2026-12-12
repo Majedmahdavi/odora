@@ -1,0 +1,11 @@
+﻿trauma_type_id,name_fa,typical_trigger_notes,source_name,retrieval_date
+hospital_clinical,بیمارستان/محیط درمانی,"antiseptic, metallic, cold aromatic",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+chlorine_detergent,کلر/شوینده,"chlorine, cold aromatic, aquatic",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+soap_antiseptic,صابون/ضدعفونی,"soapy, aldehydic, antiseptic",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+smoke_burn,دود/سوختگی,"smoky, burnt, tar",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+medicine,دارو/سیرруп,"medicinal, bitter, camphoraceous",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+insecticide_pest,سم/حشره‌کش,"chemical, green-bitter",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+sour_milk,شیر ترش,"sour, lactic, rancid",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+moist_mold,رطوبت/کپک,"moldy, earthy, damp",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+fuel_solvent,بنزین/حلال,"solvent, gasoline, tar",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08
+old_powder,پودر کهنه/نوستالژی منفی,"powdery, musty",authored vocabulary from doc03 DS-E1 examples + project team,2026-11-08

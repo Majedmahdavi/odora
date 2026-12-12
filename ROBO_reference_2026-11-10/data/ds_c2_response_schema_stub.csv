@@ -1,0 +1,1 @@
+session_id,user_id,trial_index,modality,stimulus_params_json,stimulus_norm_json,response_type,response_value,reaction_time_ms,context_randomization_seed,source_name,retrieval_date

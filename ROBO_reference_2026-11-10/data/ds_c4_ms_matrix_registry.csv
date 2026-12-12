@@ -1,0 +1,10 @@
+﻿matrix_id,row_feature,col_stimulus_dim,weight,derivation,confidence_interval,status,source_name,retrieval_date
+M_S_v0_seed,warmth,audio_pitch,-0.5,lesson_example_direction_prior (sign only; magnitude from doc03 C1 discussion),,PENDING_CALIBRATION,docs/03_DATA_REQUIREMENTS.md + DS-C1 directions,2026-11-08
+M_S_v0_seed,warmth,color_hue_red,0.5,lesson_example_direction_prior (sign only; magnitude from doc03 C1 discussion),,PENDING_CALIBRATION,docs/03_DATA_REQUIREMENTS.md + DS-C1 directions,2026-11-08
+M_S_v0_seed,coolness,audio_pitch,0.5,lesson_example_direction_prior (sign only; magnitude from doc03 C1 discussion),,PENDING_CALIBRATION,docs/03_DATA_REQUIREMENTS.md + DS-C1 directions,2026-11-08
+M_S_v0_seed,coolness,color_hue_blue,0.5,lesson_example_direction_prior (sign only; magnitude from doc03 C1 discussion),,PENDING_CALIBRATION,docs/03_DATA_REQUIREMENTS.md + DS-C1 directions,2026-11-08
+M_S_v0_seed,floral,audio_pitch,,literature_direction_only:pleasant/complex odors matched higher pitch (Crisinel 2012),,PENDING_CALIBRATION,data/ds_c1_crossmodal.csv,2026-11-08
+M_S_v0_seed,spicy,visual_shape_angularity,,literature_direction_only:pepper~angular (Hanson-Vaux 2013),,PENDING_CALIBRATION,data/ds_c1_crossmodal.csv,2026-11-08
+M_S_v0_seed,vanillic,visual_shape_roundness,,literature_direction_only:vanilla~rounded (Hanson-Vaux 2013),,PENDING_CALIBRATION,data/ds_c1_crossmodal.csv,2026-11-08
+M_S_v0_seed,citrus,visual_shape_angularity,,literature_direction_only:lemon~angular (Hanson-Vaux 2013),,PENDING_CALIBRATION,data/ds_c1_crossmodal.csv,2026-11-08
+M_S_v0_seed,sweet,auditory_noise,,literature_direction_only:white noise reduces sweetness ratings (Velasco 2014),,PENDING_CALIBRATION,data/ds_c1_crossmodal.csv,2026-11-08

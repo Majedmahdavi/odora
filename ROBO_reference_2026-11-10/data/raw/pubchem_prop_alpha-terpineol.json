@@ -1,0 +1,15 @@
+{
+  "PropertyTable": {
+    "Properties": [
+      {
+        "CID": 17100,
+        "MolecularFormula": "C10H18O",
+        "MolecularWeight": "154.25",
+        "ConnectivitySMILES": "CC1=CCC(CC1)C(C)(C)O",
+        "InChIKey": "WUOACPNHFRMFPN-UHFFFAOYSA-N",
+        "XLogP": 1.8,
+        "TPSA": 20.2
+      }
+    ]
+  }
+}

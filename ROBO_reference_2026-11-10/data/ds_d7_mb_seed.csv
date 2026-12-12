@@ -1,0 +1,6 @@
+﻿bio_var,direction,target_features,weight,unit,derivation,confidence,status,retrieval_date
+diet_protein_offset,+,sweet/animal (heavier base projection),0.1,accord units per unit offset,"Fialová 2016 (Appetite, PMID 26551789) direction only — garlic/protein odor effect; magnitude ad-hoc",0.2,PENDING_CALIBRATION,2026-11-10
+diet_plant_offset,−,sweet/animal (lighter projection),0.1,accord units per unit offset,Fialová 2016 direction only,0.2,PENDING_CALIBRATION,2026-11-10
+activity_high,+,"fresh/citrus (higher turnover, cleanliness preference)",0.05,accord units,Fialová 2016 + project team assumption,0.2,PENDING_CALIBRATION,2026-11-10
+activity_low,−,fresh/citrus,0.05,accord units,same,0.2,PENDING_CALIBRATION,2026-11-10
+bio_default_floor,=,all 24 accords,0.15,accord units,non-informative prior floor (prevents zero-need degeneracy); ad-hoc,0.3,PENDING_CALIBRATION,2026-11-10

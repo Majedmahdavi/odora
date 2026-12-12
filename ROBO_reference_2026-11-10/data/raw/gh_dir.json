@@ -1,0 +1,82 @@
+[
+  {
+    "name": "meta.yaml",
+    "path": "data/2024/2024-12-10/meta.yaml",
+    "sha": "056bb22a7baaa3c859052a7b2daa1f5eb0081831",
+    "size": 1871,
+    "url": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/meta.yaml?ref=main",
+    "html_url": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/meta.yaml",
+    "git_url": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/056bb22a7baaa3c859052a7b2daa1f5eb0081831",
+    "download_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/meta.yaml",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/meta.yaml?ref=main",
+      "git": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/056bb22a7baaa3c859052a7b2daa1f5eb0081831",
+      "html": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/meta.yaml"
+    }
+  },
+  {
+    "name": "parfumo_data_bar.png",
+    "path": "data/2024/2024-12-10/parfumo_data_bar.png",
+    "sha": "30b62cd93706183586719ba272b547f9f1fedde9",
+    "size": 66616,
+    "url": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_bar.png?ref=main",
+    "html_url": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_bar.png",
+    "git_url": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/30b62cd93706183586719ba272b547f9f1fedde9",
+    "download_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_bar.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_bar.png?ref=main",
+      "git": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/30b62cd93706183586719ba272b547f9f1fedde9",
+      "html": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_bar.png"
+    }
+  },
+  {
+    "name": "parfumo_data_clean.csv",
+    "path": "data/2024/2024-12-10/parfumo_data_clean.csv",
+    "sha": "c66150f89a3b77a7ca6eaf167b36679cde081d99",
+    "size": 12795322,
+    "url": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_clean.csv?ref=main",
+    "html_url": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_clean.csv",
+    "git_url": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/c66150f89a3b77a7ca6eaf167b36679cde081d99",
+    "download_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_clean.csv",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_clean.csv?ref=main",
+      "git": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/c66150f89a3b77a7ca6eaf167b36679cde081d99",
+      "html": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_clean.csv"
+    }
+  },
+  {
+    "name": "parfumo_data_scatter.png",
+    "path": "data/2024/2024-12-10/parfumo_data_scatter.png",
+    "sha": "7ed7f267081d648d3a8d3cfaaafe42e8fd9cbbe7",
+    "size": 193932,
+    "url": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_scatter.png?ref=main",
+    "html_url": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_scatter.png",
+    "git_url": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/7ed7f267081d648d3a8d3cfaaafe42e8fd9cbbe7",
+    "download_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/parfumo_data_scatter.png",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/parfumo_data_scatter.png?ref=main",
+      "git": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/7ed7f267081d648d3a8d3cfaaafe42e8fd9cbbe7",
+      "html": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/parfumo_data_scatter.png"
+    }
+  },
+  {
+    "name": "readme.md",
+    "path": "data/2024/2024-12-10/readme.md",
+    "sha": "8c91d1e4b16e992919091dc82d280b5a5f4c318a",
+    "size": 10013,
+    "url": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/readme.md?ref=main",
+    "html_url": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/readme.md",
+    "git_url": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/8c91d1e4b16e992919091dc82d280b5a5f4c318a",
+    "download_url": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2024/2024-12-10/readme.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/rfordatascience/tidytuesday/contents/data/2024/2024-12-10/readme.md?ref=main",
+      "git": "https://api.github.com/repos/rfordatascience/tidytuesday/git/blobs/8c91d1e4b16e992919091dc82d280b5a5f4c318a",
+      "html": "https://github.com/rfordatascience/tidytuesday/blob/main/data/2024/2024-12-10/readme.md"
+    }
+  }
+]

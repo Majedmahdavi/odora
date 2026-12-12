@@ -1,0 +1,158 @@
+{
+  "interpretation": "Functional-group coordinates predicted by the 15-group Leffingwell baseline. The coordinates are a mathematical search result. Mixture perception and physical feasibility require experiments.",
+  "results": {
+    "warm_calm": {
+      "objective": 0.08868417644344119,
+      "abstract_group_coordinates": {
+        "ketone": 0.33004,
+        "aromatic_ring": 0.4,
+        "macrocycle": 0.26996
+      },
+      "model_predicted_accords": {
+        "sweet": 0.16428863940961966,
+        "spicy": 0.03888368315359698,
+        "floral": 0.08087994830356643,
+        "woody": 0.06474881952149492,
+        "fresh": 0.05719131205743938,
+        "fruity": 0.10533362173673311,
+        "citrus": 0.003060130816849084,
+        "green": 0.04979059807892744,
+        "powdery": 0.0,
+        "synthetic": 0.030484283857786874,
+        "oriental": 0.0,
+        "gourmand": 0.06249763659673145,
+        "creamy": 0.040758193391377116,
+        "resinous": 0.03415010103762189,
+        "aquatic": 0.0,
+        "smoky": 0.06677999094552961,
+        "leathery": 0.0018421723535971036,
+        "earthy": 0.04960652960630533,
+        "animal": 0.026438091326495362,
+        "chypre": 0.0,
+        "fougere": 0.0,
+        "musky": 0.10005730071442435,
+        "amber": 0.0119956790014892,
+        "vanillic": 0.011213268090414449
+      },
+      "similar_perfumes": [
+        {
+          "index": 1189,
+          "name": "CK One Shock for Her — Calvin Klein",
+          "cosine": 0.8223010637509065
+        },
+        {
+          "index": 2125,
+          "name": "Magic Woman — Bruno Banani",
+          "cosine": 0.8207562746246166
+        },
+        {
+          "index": 870,
+          "name": "Authentic Moment Woman — Abercrombie & Fitch",
+          "cosine": 0.8197241193108478
+        }
+      ]
+    },
+    "bright_energetic": {
+      "objective": 0.18222799577857615,
+      "abstract_group_coordinates": {
+        "alcohol": 0.4,
+        "aldehyde": 0.2,
+        "ketone": 0.4
+      },
+      "model_predicted_accords": {
+        "sweet": 0.14046101391231383,
+        "spicy": 0.018365551445715694,
+        "floral": 0.07907905124538932,
+        "woody": 0.036800392993753546,
+        "fresh": 0.12041203427124274,
+        "fruity": 0.12504310305571972,
+        "citrus": 0.04277594269580139,
+        "green": 0.11358147595536564,
+        "powdery": 0.0,
+        "synthetic": 0.0704887172063819,
+        "oriental": 0.0,
+        "gourmand": 0.10303741289244794,
+        "creamy": 0.058159674605789934,
+        "resinous": 0.0031842531393128375,
+        "aquatic": 0.0,
+        "smoky": 0.030000858402399206,
+        "leathery": 0.0013837221082627104,
+        "earthy": 0.04099120381707788,
+        "animal": 0.003033056642362707,
+        "chypre": 0.0,
+        "fougere": 0.0,
+        "musky": 0.000866648920204167,
+        "amber": 0.0016910331614248264,
+        "vanillic": 0.010644853529033977
+      },
+      "similar_perfumes": [
+        {
+          "index": 1488,
+          "name": "Eternity Now for Men — Calvin Klein",
+          "cosine": 0.7376378641382572
+        },
+        {
+          "index": 2857,
+          "name": "Villain for Women — Ed Hardy",
+          "cosine": 0.7333628468891791
+        },
+        {
+          "index": 2067,
+          "name": "Light Blue pour Homme Love is Love — Dolce & Gabbana",
+          "cosine": 0.7308068570135005
+        }
+      ]
+    },
+    "bright_energetic_avoids_soap": {
+      "objective": 0.10055396229216812,
+      "abstract_group_coordinates": {
+        "phenol": 0.4,
+        "alkene": 0.2,
+        "aromatic_ring": 0.4
+      },
+      "model_predicted_accords": {
+        "sweet": 0.13695959416907683,
+        "spicy": 0.09502419008324407,
+        "floral": 0.08422586281485811,
+        "woody": 0.03446287390210473,
+        "fresh": 0.01183824145623899,
+        "fruity": 0.08155228083258387,
+        "citrus": 0.01530169952963261,
+        "green": 0.07568401686881468,
+        "powdery": 0.0,
+        "synthetic": 0.0681697390058983,
+        "oriental": 0.0,
+        "gourmand": 0.03356536136372195,
+        "creamy": 0.011687410567476044,
+        "resinous": 0.046154118942412566,
+        "aquatic": 0.0,
+        "smoky": 0.2023852785195666,
+        "leathery": 0.017543189455846524,
+        "earthy": 0.0243150824733084,
+        "animal": 0.015550792967709254,
+        "chypre": 0.0,
+        "fougere": 0.0,
+        "musky": 0.0008873796883050101,
+        "amber": 0.008225817703747598,
+        "vanillic": 0.036467069655453814
+      },
+      "similar_perfumes": [
+        {
+          "index": 816,
+          "name": "Arabia pour Homme — Le Chameau",
+          "cosine": 0.8043129785039862
+        },
+        {
+          "index": 688,
+          "name": "H for Her — Alyssa Ashley",
+          "cosine": 0.7910563453687437
+        },
+        {
+          "index": 528,
+          "name": "Shuhrah pour Homme — Rasasi",
+          "cosine": 0.7654751018939432
+        }
+      ]
+    }
+  }
+}

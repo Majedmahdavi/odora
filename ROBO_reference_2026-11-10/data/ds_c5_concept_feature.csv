@@ -1,0 +1,9 @@
+﻿concept,concept_fa,feature,mean,sd,n,scale,derivation,confidence,status,retrieval_date
+calm,آرامش,spiciness,0.1,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+calm,آرامش,sweetness,0.4,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+calm,آرامش,powdery,0.8,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+energy,انرژی,spiciness,0.9,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+energy,انرژی,sweetness,0.2,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+energy,انرژی,powdery,0.1,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+hospital_trauma,ترومای بیمارستان,metallic,0.7,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08
+hospital_trauma,ترومای بیمارستان,antiseptic,0.5,,,likert,lesson_example_doc03 (section DS-C5 table); survey calibration PENDING,0.3,PENDING_SURVEY,2026-11-08

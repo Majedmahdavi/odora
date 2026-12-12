@@ -1,0 +1,10 @@
+{
+  "id": "bvlgari-aqva-pour-homme",
+  "status": "corrected-stylized-model",
+  "reference": "https://owp.klarna.com/product/640x640/3000091448/Bvlgari-Aqva-Pour-Homme-EdT-100ml.jpg?ph=true",
+  "reference_variant": "100 ml pebble bottle",
+  "changes": ["Replaced rectangular body and separate cap with flattened ellipsoid", "Integrated silver closure follows circular silhouette", "Changed olive glass to teal", "Placed BVLGARI and AQVA POUR HOMME on front"],
+  "checked_views": [0, 65, 180],
+  "limitations": ["Stylized CSS geometry, not a photorealistic replica", "Fine metallic reflections and atomizer details are not reproduced"],
+  "other_catalog_items": "Not certified by this individual review"
+}
