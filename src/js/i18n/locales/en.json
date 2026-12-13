@@ -114,11 +114,16 @@
       }
     ],
     "hero": {
-      "badge": "AI-powered fragrance discovery",
-      "title": "Discover Your Signature Scent",
-      "subtitle": "Answer a few carefully designed questions and let Odora understand your fragrance personality and recommend perfumes that truly match your taste.",
-      "ctaPrimary": "Discover My Scent Signature",
-      "ctaSecondary": "How It Works"
+      "badge": "Fragrance discovery",
+      "title": "Discover your",
+      "accent": "signature scent",
+      "subtitle": "Answer a few simple questions and let Odora find the perfumes that match your taste and mood.",
+      "ctaPrimary": "Take the quiz",
+      "ctaSecondary": "How it works",
+      "previous": "Previous image",
+      "next": "Next image",
+      "scenes": ["Velvet rose", "Sea breeze", "Oud wood"],
+      "scroll": "Explore more"
     },
     "features": {
       "eyebrow": "Why Odora",
