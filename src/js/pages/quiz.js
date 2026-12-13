@@ -68,13 +68,24 @@ function paint(view) {
 }
 
 /* --- cards ------------------------------------------------------------- */
+// Row-major order in moods.webp. The IDs keep the art independent of locale and sorting.
+const moods = [
+  "forest", "cafe", "beach", "library",
+  "morning", "sunset", "midnight", "daily",
+  "work", "party", "warm", "cold",
+  "all", "light", "medium", "strong",
+];
+
 function choiceCard(q) {
   const current = getState().answers[q.id];
   const opts = q.options
     .map((o) => {
       const label = t(`quiz.questions.${q.id}.options.${o.id}`);
       const on = current === o.id ? "is-selected" : "";
-      return `<button class="option ${on}" type="button" data-opt="${o.id}">${label}</button>`;
+      const tile = moods.indexOf(o.id);
+      const photo = tile < 0 ? "" : `<span class="mood" aria-hidden="true"
+        style="background-position:${tile % 4 * 100 / 3}% ${Math.floor(tile / 4) * 100 / 3}%"></span>`;
+      return `<button class="option ${on}" type="button" data-opt="${o.id}" aria-pressed="${!!on}">${photo}${label}</button>`;
     })
     .join("");
 
@@ -187,7 +198,10 @@ function wireCard(view, q) {
       setState({ answers: { ...answers, [q.id]: opt.dataset.opt } });
       view
         .querySelectorAll(".option")
-        .forEach((o) => o.classList.toggle("is-selected", o === opt));
+        .forEach((o) => {
+          o.classList.toggle("is-selected", o === opt);
+          o.setAttribute("aria-pressed", String(o === opt));
+        });
       updateNav(view, q);
       // no auto-advance: the choice stays put; the user taps "بعدی" to continue
     });

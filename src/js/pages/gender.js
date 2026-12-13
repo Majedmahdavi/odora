@@ -1,6 +1,5 @@
 import { t } from "../i18n/index.js";
 import { getState, setState } from "../state/store.js";
-import { bottleIcon } from "../ui/icons.js";
 import { applyTheme } from "../ui/theme.js";
 
 /**
@@ -20,8 +19,6 @@ export function renderGender(view) {
     (key) => `
     <button class="gender-card ${gender === key ? "is-selected" : ""}"
             type="button" data-gender="${key}" aria-pressed="${gender === key}">
-      <span class="g-swatch swatch-${key}" aria-hidden="true"></span>
-      <span class="g-icon icon-${key}" aria-hidden="true">${bottleIcon()}</span>
       <span class="g-label">${t(`gender.options.${key}.label`)}</span>
       <span class="g-desc">${t(`gender.options.${key}.desc`)}</span>
       <span class="g-check" aria-hidden="true">✓</span>

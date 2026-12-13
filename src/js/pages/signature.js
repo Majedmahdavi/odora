@@ -222,7 +222,12 @@ const STEP_WIRERS = {
         ctx.timers.push(setTimeout(() => { if (msgEl) msgEl.textContent = msgs[k]; }, per * k));
       }
     }
-    ctx.timers.push(setTimeout(() => { ctx.step = 1; paint(ctx); }, total + 250));
+    ctx.timers.push(setTimeout(() => {
+      // The visitor may have opened a different page during the animation.
+      if (!msgEl?.isConnected) return;
+      ctx.step = 1;
+      paint(ctx);
+    }, total + 250));
   },
 
   profile(ctx) {

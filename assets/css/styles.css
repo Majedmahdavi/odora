@@ -694,10 +694,14 @@ odora-bottle[size="small"] { min-height: 74px; }
   * { transition: none !important; scroll-behavior: auto !important; }
 }
 
-/* Odora home. Keep the shared header styles exclusive to this route. */
-.app-shell:has(.landing) {
+/* Shared Odora navigation and default palette */
+.app-shell {
   --bar: clamp(76px, 6.1vw, 96px);
   --frame: min(88%, 1480px);
+  background: var(--bg);
+  color: var(--text);
+}
+:is([data-theme=default], [data-theme=unisex]) .app-shell {
   --bg: #100b0c;
   --surface: #1c1415;
   --text: #fff6ec;
@@ -708,10 +712,8 @@ odora-bottle[size="small"] { min-height: 74px; }
   --border: #eac09240;
   --grad-primary: linear-gradient(110deg, #edbb79, #ffe2ae 55%, #edbd80);
   --glow: #ec96443b;
-  background: var(--bg);
-  color: var(--text);
 }
-[data-mode="light"] .app-shell:has(.landing) {
+[data-mode="light"]:is([data-theme=default], [data-theme=unisex]) .app-shell {
   --bg: #fffaf3;
   --surface: #fff;
   --text: #2b1819;
@@ -720,49 +722,49 @@ odora-bottle[size="small"] { min-height: 74px; }
   --primary: #925627;
   --border: #94501b38;
 }
-[data-mode="light"] .app-shell:has(.landing) .site-header { background: #fffaf3f5; }
-.app-shell:has(.landing) .site-header {
+[data-mode="light"] .app-shell .site-header { background: #fffaf3f5; }
+.app-shell .site-header {
   height: var(--bar);
   background: color-mix(in srgb, var(--bg) 78%, transparent);
   border-color: var(--border-soft);
 }
-.app-shell:has(.landing) .header-inner {
+.app-shell .header-inner {
   width: var(--frame); height: 100%; padding: 0;
   display: grid; grid-template-columns: 1fr auto 1fr;
 }
-.app-shell:has(.landing) .brand { color: var(--primary); justify-self: start; }
-.app-shell:has(.landing) .brand-name {
+.app-shell .brand { color: var(--primary); justify-self: start; }
+.app-shell .brand-name {
   font: 400 clamp(1.5rem, 2vw, 2rem) Georgia, serif;
   text-transform: uppercase; letter-spacing: .16em;
 }
-.app-shell:has(.landing) .brand-mark {
+.app-shell .brand-mark {
   width: 42px; height: 44px; font-size: 0; background: currentColor;
   color: inherit; mask: url("../img/home/bloom.svg") center / contain no-repeat;
 }
-.app-shell:has(.landing) .header-actions { justify-self: end; gap: .35rem; }
-.app-shell:has(.landing) :is(.mode-toggle, .lang-toggle, .nav-toggle) {
+.app-shell .header-actions { justify-self: end; gap: .35rem; }
+.app-shell :is(.mode-toggle, .lang-toggle, .nav-toggle) {
   background: none; border: 0; border-radius: 50%; color: var(--text);
 }
-.app-shell:has(.landing) .lang-toggle { font: 500 .9rem "Poppins", "Vazirmatn", sans-serif; }
-.app-shell:has(.landing) .header-actions > :is(:hover, .is-active) { color: var(--primary); background: var(--border-soft); }
-.app-shell:has(.landing) .main-nav a { position: relative; color: var(--text); background: none; }
-.app-shell:has(.landing) .main-nav a:is(:hover, .is-active) { color: var(--primary); }
+.app-shell .lang-toggle { font: 500 .9rem "Poppins", "Vazirmatn", sans-serif; }
+.app-shell .header-actions > :is(:hover, .is-active) { color: var(--primary); background: var(--border-soft); }
+.app-shell .main-nav a { position: relative; color: var(--text); background: none; }
+.app-shell .main-nav a:is(:hover, .is-active) { color: var(--primary); }
 @media (min-width: 761px) {
-  .app-shell:has(.landing) .main-nav { gap: clamp(.25rem, 1.45vw, 2rem); }
-  .app-shell:has(.landing) .main-nav a.is-active::after {
+  .app-shell .main-nav { gap: clamp(.25rem, 1.45vw, 2rem); }
+  .app-shell .main-nav a.is-active::after {
     content: ""; position: absolute; bottom: 0; left: 25%; width: 50%; height: 1px;
     background: linear-gradient(90deg, transparent, currentColor 25% 75%, transparent);
   }
-  .app-shell:has(.landing) .header-actions a:nth-child(2) { position: relative; margin-inline-end: 1.2rem; }
-  .app-shell:has(.landing) .header-actions a:nth-child(2)::after {
+  .app-shell .header-actions a:nth-child(2) { position: relative; margin-inline-end: 1.2rem; }
+  .app-shell .header-actions a:nth-child(2)::after {
     content: ""; position: absolute; inset-inline-end: -.8rem; height: 18px; width: 1px; background: var(--border);
   }
 }
 @media (min-width: 761px) and (max-width: 1030px) {
-  .app-shell:has(.landing) { --frame: 95%; }
-  .app-shell:has(.landing) .main-nav a { padding-inline: .48rem; font-size: .9rem; }
-  .app-shell:has(.landing) .header-actions { gap: 0; }
-  .app-shell:has(.landing) .brand-name { font-size: 1.22rem; }
+  .app-shell { --frame: 95%; }
+  .app-shell .main-nav a { padding-inline: .48rem; font-size: .9rem; }
+  .app-shell .header-actions { gap: 0; }
+  .app-shell .brand-name { font-size: 1.22rem; }
 }
 
 .landing { --lx-gap: clamp(3.5rem, 8vw, 7rem); }
@@ -884,14 +886,14 @@ odora-bottle[size="small"] { min-height: 74px; }
 }
 
 @media (max-width: 760px) {
-  .app-shell:has(.landing) { --frame: 92%; --bar: 64px; }
-  .app-shell:has(.landing) .header-inner { display: flex; gap: .3rem; }
-  .app-shell:has(.landing) .header-actions { gap: 0; }
-  .app-shell:has(.landing) .header-actions > * { min-width: 0; width: clamp(34px, 10vw, 44px); height: 42px; padding: 0; }
-  .app-shell:has(.landing) .brand { gap: .35rem; }
-  .app-shell:has(.landing) .brand-name { font-size: clamp(1.05rem, 4.6vw, 1.5rem); letter-spacing: .11em; }
-  .app-shell:has(.landing) .brand-mark { width: 29px; }
-  .app-shell:has(.landing) .main-nav { background: var(--bg); }
+  .app-shell { --frame: 92%; --bar: 64px; }
+  .app-shell .header-inner { display: flex; gap: .3rem; }
+  .app-shell .header-actions { gap: 0; }
+  .app-shell .header-actions > * { min-width: 0; width: clamp(34px, 10vw, 44px); height: 42px; padding: 0; }
+  .app-shell .brand { gap: .35rem; }
+  .app-shell .brand-name { font-size: clamp(1.05rem, 4.6vw, 1.5rem); letter-spacing: .11em; }
+  .app-shell .brand-mark { width: 29px; }
+  .app-shell .main-nav { background: var(--bg); }
   .lx-hero {
     --visual: clamp(295px, 86vw, 425px);
     padding-top: calc(var(--bar) + var(--visual) - 1rem);
